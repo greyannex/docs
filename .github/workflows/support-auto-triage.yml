@@ -1,10 +1,10 @@
 name: Automated Customer Support Triage & First Response
 
 # Runs automatically 24/7 whenever a customer opens a support ticket on
-# https://github.com/Pureforge-Studio/docs/issues (our official Marketplace
+# https://github.com/greyannex/docs/issues (our official Marketplace
 # Support Tracker URL across all 7 apps).
 #
-# 1. Classifies which of the 7 PureForge-Studio apps the customer is asking about.
+# 1. Classifies which of the 7 Grey Annex apps the customer is asking about.
 # 2. Applies triage labels (support-triage, app slug, severity hint).
 # 3. Posts an immediate, helpful first-response comment with links to the
 #    exact app guide and diagnostic steps so our initial response SLA is met
@@ -56,7 +56,7 @@ jobs:
           ]
 
           matched_label = "support-triage"
-          matched_name = "PureForge-Studio Application Suite"
+          matched_name = "Grey Annex Application Suite"
           matched_guide = "README.md"
           for kw, lbl, name, guide in apps:
               if kw in combined:
@@ -82,14 +82,14 @@ jobs:
 
           reply = f"""Hi @{author},
 
-Thank you for contacting **PureForge-Studio Support**! Your ticket (`#{num}`) has been automatically logged and triaged for **{matched_name}** (`{sev_label}`).
+Thank you for contacting **Grey Annex Support**! Your ticket (`#{num}`) has been automatically logged and triaged for **{matched_name}** (`{sev_label}`).
 
 ### Quick Self-Service Diagnostics While Our Team Reviews Your Ticket
-1. **Documentation & Troubleshooting Guide:** [{matched_name} Guide](https://github.com/Pureforge-Studio/docs/blob/main/{matched_guide})
+1. **Documentation & Troubleshooting Guide:** [{matched_name} Guide](https://github.com/greyannex/docs/blob/main/{matched_guide})
 2. **If you see an `Amber Refusal` banner:** This indicates an expected validation or safety guard (such as an inactive Marketplace trial license, a payload exceeding batch/row caps, or an unconfirmed bulk operation checkbox). The banner text specifies the exact parameter or checkbox needed to proceed.
 3. **If you see a `Red Fault` banner:** Please reply with the exact banner text and whether you are running in **Confluence Cloud** or **Jira Cloud** (please do not paste sensitive company data or credentials).
 
-**SLA Target:** An engineer will review and follow up within **2–3 business days** (Monday–Friday, US Eastern Time) per our [Support SLA Policy](https://github.com/Pureforge-Studio/docs/blob/main/SUPPORT.md).
+**SLA Target:** An engineer will review and follow up within **2–3 business days** (Monday–Friday, US Eastern Time) per our [Support SLA Policy](https://github.com/greyannex/docs/blob/main/SUPPORT.md).
 """
           subprocess.run(
               ["gh", "issue", "comment", num, "--repo", repo, "--body", reply],

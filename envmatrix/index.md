@@ -1,6 +1,6 @@
 # EnvMatrix for JetBrains IDEs — User Guide
 
-**Publisher:** PureForge Studio (`pure-forge`)  
+**Publisher:** Grey Annex  
 **Plugin ID:** `com.envmatrix.plugin`  
 **Compatibility:** IntelliJ IDEA, PyCharm, WebStorm, GoLand, Rider, PhpStorm, DataGrip, CLion (`2025.1+`, single `.zip`)
 
@@ -19,7 +19,7 @@
 | **Pre-commit VCS blocker** (`SECRET_RISK` & `UNDECLARED_USAGE`) | — | **Yes** |
 | **Idempotent 1-click `.env.example` sync** | — | **Yes** |
 | **1-click editor quick-fixes** (mask/replace secret, add to `.env.example`) | — | **Yes** |
-| **`AI Exposure` column** (`.aiexclude` / `.cursorignore` / `.claudeignore` audit) | — | **Yes** (links to [PureForge AI Guard](../ai-guard/)) |
+| **`AI Exposure` column** (`.aiexclude` / `.cursorignore` / `.claudeignore` audit) | — | **Yes** (links to [AgentCurtain](../ai-guard/)) |
 | **Shared `.envmatrix.yml` team policy** | — | **Yes** |
 | **Masked JSON & SARIF v2.1.0 report export** | — | **Yes** |
 
@@ -53,9 +53,9 @@ commitGuard:
 
 ---
 
-## Companion Tool: PureForge AI Guard
+## Companion Tool: AgentCurtain
 
-Even when `.env` is listed in `.gitignore`, local IDE AI assistants can still read unignored workspace files unless excluded via `.aiexclude`, `.cursorignore`, or `.claudeignore`. EnvMatrix's **AI Exposure** column highlights exposed secret/config rows and pairs directly with **[PureForge AI Guard](../ai-guard/)**, which shares the same deterministic local detection core.
+Even when `.env` is listed in `.gitignore`, local IDE AI assistants can still read unignored workspace files unless excluded via `.aiexclude`, `.cursorignore`, or `.claudeignore`. EnvMatrix's **AI Exposure** column highlights exposed secret/config rows and pairs directly with **[AgentCurtain](../ai-guard/)**, which shares the same deterministic local detection core.
 
 ---
 
@@ -63,4 +63,4 @@ Even when `.env` is listed in `.gitignore`, local IDE AI assistants can still re
 
 - [EnvMatrix Privacy Policy](./privacy/)
 - [EnvMatrix End-User License Agreement (EULA)](./eula/)
-- Support: `support@pureforgestudio.com`
+- Support: `support@greyannex.com`

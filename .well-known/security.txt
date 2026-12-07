@@ -1,5 +1,5 @@
-Contact: mailto:security@pureforgestudio.com
+Contact: mailto:security@greyannex.com
 Expires: 2027-11-24T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://pureforgestudio.com/.well-known/security.txt
-Policy: https://github.com/Pureforge-Studio/docs/blob/main/SECURITY.md
+Canonical: https://greyannex.com/.well-known/security.txt
+Policy: https://github.com/greyannex/docs/blob/main/SECURITY.md

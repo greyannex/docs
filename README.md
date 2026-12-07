@@ -1,6 +1,6 @@
-# PureForge-Studio Documentation
+# Grey Annex Documentation
 
-PureForge-Studio makes Confluence and Jira Cloud apps that run entirely on Atlassian Forge. Your data stays in your Atlassian site: the apps have no outbound network access and we run no servers of our own.
+Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian Forge. Your data stays in your Atlassian site: the apps have no outbound network access and we run no servers of our own.
 
 ## Apps
 
@@ -37,7 +37,7 @@ Each guide lists the app's permissions and why it needs them. The [Privacy Polic
 | Tool | Works in | What it does | Guide |
 | --- | --- | --- | --- |
 | EnvMatrix | All JetBrains IDEs (`2025.1+`) | 100% local N-file `.env*`, Docker, YAML, Properties & GitHub Actions drift matrix, code-reference scan, Secret Guard, pre-commit blocker, `.envmatrix.yml` team policy & SARIF export. | [Guide](./envmatrix/) · [Privacy](./envmatrix/privacy/) · [EULA](./envmatrix/eula/) |
-| PureForge AI Guard | Companion IDE Tool | Audits workspace secrets and config files exposed to AI coding assistants across `.aiexclude`, `.cursorignore`, `.claudeignore`, and `.copilotignore`. | [Overview](./ai-guard/) |
+| AgentCurtain | Companion IDE Tool | Audits workspace secrets and config files exposed to AI coding assistants across `.aiexclude`, `.cursorignore`, `.claudeignore`, and `.copilotignore`. | [Overview](./ai-guard/) |
 
 ## Policies and help
 
