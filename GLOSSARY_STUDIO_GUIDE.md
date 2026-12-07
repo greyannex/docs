@@ -1,6 +1,6 @@
 # Glossary & Acronym Dictionary — User Guide
 
-**Works in:** Confluence (macro) and Jira (issue panel)
+**Works in:** Confluence (macro — primary/required product), plus optional Jira on the same site (issue panel, enabled in Cross-Product App release `v3.2.0+` by connecting Jira under *admin.atlassian.com → Apps → Connected apps → Connections*; initial `v2.0.0` installations run standalone in Confluence)
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. The glossary is saved in Forge storage on your own site.
 
 Glossary Studio keeps one shared A–Z glossary of terms and acronyms for each Confluence space and each Jira project. It refuses duplicate terms and clashing acronyms, so two teams can't publish different meanings for the same acronym.

@@ -1,6 +1,6 @@
 # CSV & JSON Table Studio — User Guide
 
-**Works in:** Confluence (macro) and Jira (issue panel)
+**Works in:** Confluence (macro — primary/required product), plus optional Jira on the same site (issue panel, enabled in Cross-Product App release `v3.2.0+` by connecting Jira under *admin.atlassian.com → Apps → Connected apps → Connections*; initial `v2.0.0` installations run standalone in Confluence)
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Data is parsed in your browser and saved in Forge storage on your own site.
 
 Table Studio turns pasted or imported CSV or JSON into a sortable, filterable table, with Sum and Avg shown under numeric columns. Everyone who views the page or issue sees the same saved table.
