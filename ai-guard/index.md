@@ -1,6 +1,6 @@
-# PureForge AI Guard — Companion IDE Context & Secret Exposure Auditor
+# AgentCurtain — Companion IDE Context & Secret Exposure Auditor
 
-**Publisher:** PureForge Studio (`pure-forge` — `https://pureforgestudio.com`)  
+**Publisher:** Grey Annex (`https://greyannex.com`)  
 **Shared Engine:** Built on the `com.envmatrix` 100% local secret & ignore-rule engine  
 **Companion Plugin:** Pairs directly with **[EnvMatrix for JetBrains IDEs](../envmatrix/)**
 
@@ -17,13 +17,13 @@ Developers routinely list `.env`, `.env.local`, and `application-local.yml` in `
 
 ---
 
-## How EnvMatrix + PureForge AI Guard Work Together
+## How EnvMatrix + AgentCurtain Work Together
 
 1. **In [EnvMatrix](../envmatrix/):** The **AI Exposure** column inspects every configuration key and secret finding against your workspace's `.aiexclude`, `.cursorignore`, `.claudeignore`, and `.copilotignore` rules:
    - `EXPOSED_SECRET`: File contains a detected credential (`SECRET_RISK`) and is **not** excluded from AI coding assistants.
    - `EXPOSED_CONFIG`: Non-template configuration file (`.env`, `.env.production`, etc.) is readable by AI coding assistants.
    - `PROTECTED`: Covered by AI ignore rules (or template-only such as `.env.example`).
-2. **In PureForge AI Guard (Plugin #2):** Extends the shared `com.envmatrix` engine across your entire repository tree (PEM certificates, cloud credential JSONs, SQL dumps, SSH configs, and `.env*` files) with 1-click `.aiexclude` / `.cursorignore` / `.claudeignore` synchronization and pre-commit verification.
+2. **In AgentCurtain (Plugin #2):** Extends the shared `com.envmatrix` engine across your entire repository tree (PEM certificates, cloud credential JSONs, SQL dumps, SSH configs, and `.env*` files) with 1-click `.aiexclude` / `.cursorignore` / `.claudeignore` synchronization and pre-commit verification.
 
 ---
 
@@ -43,7 +43,7 @@ To protect local dotenv files immediately while keeping `.env.example` visible t
 
 ## Zero Network Egress
 
-Like every PureForge Studio tool, **EnvMatrix** and **PureForge AI Guard** execute 100% locally inside your IDE with zero telemetry and zero outbound network calls.
+Like every Grey Annex tool, **EnvMatrix** and **AgentCurtain** execute 100% locally inside your IDE with zero telemetry and zero outbound network calls.
 
 - Explore **[EnvMatrix for JetBrains IDEs](../envmatrix/)**
-- Contact & feedback: `support@pureforgestudio.com`
+- Contact & feedback: `support@greyannex.com`

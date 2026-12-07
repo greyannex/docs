@@ -1,8 +1,8 @@
-# Terms of Use — PureForge-Studio
+# Terms of Use — Grey Annex
 
 **Effective:** November 23, 2026
 
-These terms apply when you install or use any PureForge-Studio app published by PureForge-Studio ("we") on the Atlassian Marketplace. "You" means the organisation that installs the app, and its users. By installing or using an app, you agree to these terms on that organisation's behalf.
+These terms apply when you install or use any app published by Grey Annex ("we") on the Atlassian Marketplace. "You" means the organisation that installs the app, and its users. By installing or using an app, you agree to these terms on that organisation's behalf.
 
 ## 1. The agreement
 
@@ -38,4 +38,4 @@ These terms apply when you install or use any PureForge-Studio app published by 
 
 ## Contact
 
-PureForge-Studio, North Charleston, SC 29405, United States. Email: `support@pureforgestudio.com` (legal inquiries: `legal@pureforgestudio.com`).
+Grey Annex, North Charleston, SC 29405, United States. Email: `support@greyannex.com` (legal inquiries: `legal@greyannex.com`).
