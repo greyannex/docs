@@ -45,10 +45,18 @@ If you look after many stores (an agency, a Shopify Plus partner, an app maker c
 
 It reads only each store's public home page, after asking the store's robots.txt, under its own name: no logins, no proxies, nothing installed on the store. Stores that cannot be read are listed and not charged. The price is $2 per 1,000 stores on the Apify Store.
 
-- **Ready-made example:** [Shopify script tag deprecation check for a list of stores](https://apify.com/fabricable_steel/shopify-app-watch/examples/shopify-script-tag-deprecation-check-for-a-list-of-stores). Replace the example stores with yours and press Start.
+- **One store:** [Check a Shopify store for script tags (no app install)](https://apify.com/fabricable_steel/shopify-app-watch/examples/check-a-shopify-store-for-script-tags-no-app-install).
+- **Agency client stores:** [Bulk script tag audit for agency client Shopify stores](https://apify.com/fabricable_steel/shopify-app-watch/examples/bulk-script-tag-audit-for-agency-client-shopify-stores). Replace the example stores with yours and press Start.
+- **App developers:** [Check which merchants still load your app via script tag](https://apify.com/fabricable_steel/shopify-app-watch/examples/check-which-merchants-still-load-your-app-via-script-tag).
 - **The tool:** [Shopify App Watch on Apify](https://apify.com/fabricable_steel/shopify-app-watch). It also scores App Store apps for neglect risk and lists apps added to or removed from the App Store.
 
+## How many stores are affected?
+
+In a December 2026 check of 97 well-known Shopify brands, 90 still loaded at least one app through a script tag, with a median of 6 such scripts per store. See [which apps still load through script tags](./which-apps-still-use-script-tags/) for the apps that showed up most and how we checked.
+
 ## Questions
+
+**Is this the same as the January 1, 2027 deadline?** No. That one is about how public apps authenticate to Shopify's Admin API: apps that haven't moved to expiring offline access tokens by January 1, 2027 are delisted from the App Store and blocked from new installs, and from April 1, 2027 their Admin API requests are rejected. It happens on the app's servers, so it can't be seen from a storefront, and the checks on this page don't cover it. If an app you rely on is delisted in January, ask its developer about both deadlines. To see which apps leave the App Store, [track apps added to and removed from the Shopify App Store](https://apify.com/fabricable_steel/shopify-app-watch/examples/track-apps-added-to-and-removed-from-the-shopify-app-store). Source: Shopify's [access token documentation](https://shopify.dev/docs/apps/auth/access-token-types/offline).
 
 **Does this affect my checkout?** Storefront script tags load on storefront pages. Checkout has its own extension system, and script tags on the Order status page were retired earlier on a separate schedule.
 
