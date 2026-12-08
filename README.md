@@ -42,6 +42,8 @@ Each guide lists the app's permissions and why it needs them. The [Privacy Polic
 ## Guides
 
 - [Shopify script tags stop on March 1, 2027: how to check which apps on a store will break](./shopify-script-tags/)
+- [Which Shopify apps still load through script tags? A sample of 97 stores](./shopify-script-tags/which-apps-still-use-script-tags/)
+- [Which AI crawlers do news sites block? 57 major publishers' robots.txt](./ai-crawlers/news-sites/)
 
 ## Policies and help
 
