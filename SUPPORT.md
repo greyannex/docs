@@ -23,7 +23,7 @@ These are targets, not a guaranteed service level.
 2. What you did and what happened. Copy the exact text of any amber or red banner.
 3. Roughly when it happened, and whether it happens every time.
 
-Please don't include passwords, tokens (including your Webhook Router token), or confidential company data.
+Please don't include passwords, tokens (including your Alert Dispatch Studio token), or confidential company data.
 
 ## Amber and red banners
 
@@ -35,7 +35,7 @@ Please don't include passwords, tokens (including your Webhook Router token), or
 - [Mermaid Diagram Studio](./MERMAID_STUDIO_GUIDE.md)
 - [Markdown Tree Studio](./MARKDOWN_TREE_GUIDE.md)
 - [Label Governance](./LABEL_GOVERNANCE_GUIDE.md)
-- [Webhook Router](./WEBHOOK_ROUTER_GUIDE.md)
+- [Alert Dispatch Studio](./WEBHOOK_ROUTER_GUIDE.md)
 - [CSV & JSON Table Studio](./CSV_JSON_TABLE_GUIDE.md)
 - [Glossary & Acronym Dictionary](./GLOSSARY_STUDIO_GUIDE.md)
 - [License Seat Optimizer](./INACTIVE_SEAT_AUDITOR_GUIDE.md)

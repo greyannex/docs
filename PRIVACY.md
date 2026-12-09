@@ -5,7 +5,7 @@
 
 Our apps run entirely on Atlassian's Forge platform. They keep their data in your Atlassian site's app storage and send nothing to us or to anyone else. We cannot see your data.
 
-This policy covers the seven apps Grey Annex publishes on the Atlassian Marketplace: Mermaid Diagram Studio, Markdown Tree Studio, Label Governance, Webhook Router, CSV & JSON Table Studio, Glossary & Acronym Dictionary, and the License Seat Optimizer (Inactive User Auditor). It does not cover Atlassian's own products, which are governed by [Atlassian's Privacy Policy](https://www.atlassian.com/legal/privacy-policy). It also does not cover outside services you set up to send webhooks to Webhook Router.
+This policy covers the seven apps Grey Annex publishes on the Atlassian Marketplace: Mermaid Diagram Studio, Markdown Tree Studio, Label Governance, Alert Dispatch Studio, CSV & JSON Table Studio, Glossary & Acronym Dictionary, and the License Seat Optimizer (Inactive User Auditor). It does not cover Atlassian's own products, which are governed by [Atlassian's Privacy Policy](https://www.atlassian.com/legal/privacy-policy). It also does not cover outside services you set up to send webhooks to Alert Dispatch Studio.
 
 ## What each app stores
 
@@ -16,12 +16,12 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | Mermaid Diagram Studio | The diagram source, its type and the time it was saved, for each macro or Jira issue. | Your unsaved draft and the last diagram you edited. |
 | Markdown Tree Studio | The Markdown of each live macro. For imports and exports in progress: the target space and parent page, page titles, file paths and the IDs of pages created or queued. File contents pass through while a page is created or exported, but are not kept. | Your unsaved macro draft. |
 | Label Governance | A journal of the 25 most recent label runs: the operation, the labels involved, counts, status, and for each changed issue its ID, key and labels before and after (used for undo). | Your unsent operation draft. |
-| Webhook Router | Your settings (project, issue type, field paths, priority mapping, labels); the secret webhook token; the last 50 delivery results (time, outcome, issue key, a short reason); and hashed duplicate-check fingerprints, which expire after your dedupe window (at most 7 days). | Your unsaved settings draft. |
+| Alert Dispatch Studio | Your settings (project, issue type, field paths, priority mapping, labels); the secret webhook token; the last 50 delivery results (time, outcome, issue key, a short reason); and hashed duplicate-check fingerprints, which expire after your dedupe window (at most 7 days). | Your unsaved settings draft. |
 | CSV & JSON Table Studio | The table data and its sort and filter, for each macro or Jira issue. | Your unsaved draft. |
 | Glossary & Acronym Dictionary | The glossary terms, acronyms, categories, definitions and owner-team text, for each Confluence space or Jira project. | Your unsaved draft. |
 | License Seat Optimizer | Your seat cost, dormancy threshold, and the totals of the last audit (user counts, dormant count, savings). The user list from your CSV is read in your browser and is not stored. | Your "never flag" list and column preferences. |
 
-**Webhook Router:** the app does not store a delivery's content. It does copy the summary, and up to 20,000 characters of the payload, into the Jira issue it creates. That issue then follows your Jira site's own permissions and retention.
+**Alert Dispatch Studio:** the app does not store a delivery's content. It does copy the summary, and up to 20,000 characters of the payload, into the Jira issue it creates. That issue then follows your Jira site's own permissions and retention.
 
 ## What we do not collect
 
@@ -33,16 +33,16 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 ## Where data lives and who can see it
 
 - **Storage.** Atlassian hosts all app data in Forge app storage, separately for each site that installs the app. It never sits on servers we run. Forge hosted storage follows your site's Atlassian data residency location and moves with it ([Forge data residency](https://developer.atlassian.com/platform/forge/data-residency/)).
-- **Who can see it.** Only people using the app on your site, within the permissions of the page, issue, space or project it sits on. Label Governance, Webhook Router and the License Seat Optimizer appear only on admin pages. Table Studio and Glossary Studio save only for people who can edit the page or issue.
+- **Who can see it.** Only people using the app on your site, within the permissions of the page, issue, space or project it sits on. Label Governance, Alert Dispatch Studio and the License Seat Optimizer appear only on admin pages. Table Studio and Glossary Studio save only for people who can edit the page or issue.
 - **Our access.** We have no way to read or export your app data. Forge keeps technical error logs that the developer can view. Our apps write no log entries of their own, so those logs hold only error messages and stack traces.
-- **Atlassian APIs.** The apps call Jira and Confluence only for the feature you are using, and with your own permissions. The one exception is Webhook Router, which creates issues as the app because no user is present when a webhook arrives.
+- **Atlassian APIs.** The apps call Jira and Confluence only for the feature you are using, and with your own permissions. The one exception is Alert Dispatch Studio, which creates issues as the app because no user is present when a webhook arrives.
 - **Sharing.** We do not sell, rent or share data. The only other party involved is Atlassian, as the hosting platform.
 
 ## How long data is kept
 
 - Diagrams, macros, tables, glossaries and settings stay until you change them or uninstall the app.
 - Label Governance keeps its 25 most recent runs; older runs are deleted automatically.
-- Webhook Router keeps its 50 most recent delivery results. Duplicate-check fingerprints expire after your dedupe window.
+- Alert Dispatch Studio keeps its 50 most recent delivery results. Duplicate-check fingerprints expire after your dedupe window.
 - The License Seat Optimizer keeps only the totals of its most recent audit.
 - Import and export job records stay until the app is uninstalled.
 - When you uninstall an app, Atlassian soft-deletes its app storage, then destroys it under Atlassian's data retention policy. If you reinstall within 21 days, Atlassian support can relink the earlier data ([Forge data lifecycle](https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/)). To clear browser drafts, clear your browser's site data.
@@ -54,7 +54,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | Mermaid Diagram Studio | `storage:app`, `read:page:confluence`, `read:jira-work` |
 | Markdown Tree Studio | `storage:app`, `read:page:confluence`, `write:page:confluence`, `read:space:confluence` |
 | Label Governance | `storage:app`, `read:jira-work`, `write:jira-work` |
-| Webhook Router | `storage:app`, `read:jira-work`, `write:jira-work` |
+| Alert Dispatch Studio | `storage:app`, `read:jira-work`, `write:jira-work` |
 | CSV & JSON Table Studio | `storage:app`, `read:page:confluence`, `read:jira-work` |
 | Glossary & Acronym Dictionary | `storage:app`, `read:page:confluence`, `read:jira-work` |
 | License Seat Optimizer | `storage:app` |

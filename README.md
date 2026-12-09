@@ -9,7 +9,7 @@ Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian F
 | Mermaid Diagram Studio | Confluence, Jira | Sharp, zoomable Mermaid diagrams with full screen, 4x PNG and SVG export, and detection of Mermaid code blocks already on the page. | [Guide](./MERMAID_STUDIO_GUIDE.md) |
 | Markdown Tree Studio | Confluence | Imports a folder of Markdown files as a page tree, exports a page tree as a `.zip` of Markdown, and shows live Markdown in a macro. | [Guide](./MARKDOWN_TREE_GUIDE.md) |
 | Label Governance | Jira | Renames, merges and removes Jira labels across every issue, with preview, progress, stop and undo. | [Guide](./LABEL_GOVERNANCE_GUIDE.md) |
-| Webhook Router | Jira | A secret webhook address that turns JSON events into Jira issues, with field mapping, priorities and duplicate suppression. | [Guide](./WEBHOOK_ROUTER_GUIDE.md) |
+| Alert Dispatch Studio | Jira | A secret webhook address that turns JSON events into Jira issues, with field mapping, priorities and duplicate suppression. | [Guide](./WEBHOOK_ROUTER_GUIDE.md) |
 | CSV & JSON Table Studio | Confluence, Jira | Sortable, filterable tables from CSV or JSON, with Sum and Avg for numeric columns and protection against spreadsheet formulas in exports. | [Guide](./CSV_JSON_TABLE_GUIDE.md) |
 | Glossary & Acronym Dictionary | Confluence, Jira | One shared A–Z glossary per space or project that refuses duplicate terms and clashing acronyms. | [Guide](./GLOSSARY_STUDIO_GUIDE.md) |
 | License Seat Optimizer | Jira, Confluence (admin) | Finds dormant users in your admin.atlassian.com user export and estimates the savings. It never deactivates anyone. | [Guide](./INACTIVE_SEAT_AUDITOR_GUIDE.md) |
@@ -19,7 +19,7 @@ Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian F
 | | |
 | --- | --- |
 | ![Mermaid Diagram Studio](./assets/mermaid_prod_clean.png) | ![Markdown Tree Studio](./assets/markdown_tree_prod_clean.png) |
-| ![Label Governance](./assets/label_governance_prod_clean.png) | ![Webhook Router](./assets/webhook_router_prod_clean.png) |
+| ![Label Governance](./assets/label_governance_prod_clean.png) | ![Alert Dispatch Studio](./assets/webhook_router_prod_clean.png) |
 | ![CSV & JSON Table Studio](./assets/table_studio_prod_clean.png) | ![Glossary & Acronym Dictionary](./assets/glossary_studio_prod_clean.png) |
 | ![License Seat Optimizer](./assets/seat_auditor_prod_clean.png) | |
 

@@ -16,7 +16,7 @@ These terms apply when you install or use any app published by Grey Annex ("we")
 1. **You own your data.** Everything you put into the apps stays yours. It is stored in your site's Forge app storage, we cannot access it, and we claim no rights to it.
 2. **Lawful use.** Use the apps only for lawful purposes, and only with data you are allowed to process. You are responsible for who on your site can use them.
 3. **Label Governance.** Rename, merge and delete operations change real Jira issues. Preview each run before you start it. Undo restores the labels a run changed, but not later edits made by people. You are responsible for bulk changes.
-4. **Webhook Router.** You choose which services may send webhooks, and you must keep the webhook token secret. Regenerate the token if it may have leaked. Content in a delivery is copied into the Jira issues it creates.
+4. **Alert Dispatch Studio.** You choose which services may send webhooks, and you must keep the webhook token secret. Regenerate the token if it may have leaked. Content in a delivery is copied into the Jira issues it creates.
 5. **Markdown Tree Studio.** Imports create real Confluence pages. Check the preview tree before you create them.
 6. **License Seat Optimizer.** Its results are estimates based on the CSV you load and the cost you enter. They are not billing or legal advice. Confirm each user in admin.atlassian.com before you remove access; the app never removes access itself.
 
