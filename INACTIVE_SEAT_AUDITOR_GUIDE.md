@@ -1,18 +1,18 @@
-# License Seat Optimizer (Inactive User Auditor) — User Guide
+# Inactive User & License Seat Optimizer — User Guide
 
 **Works in:** Jira (admin page — primary/required product), plus optional Confluence on the same site (General configuration, enabled in Cross-Product App release `v3.2.0+` by connecting Confluence under *admin.atlassian.com → Apps → Connected apps → Connections*; initial `v2.0.0` installations run standalone in Jira)
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Your user list is read in your browser and never stored.
 
-The Seat Optimizer finds users who haven't been active for a set number of days and estimates what removing their seats would save. It works from the user export that org admins download from admin.atlassian.com. **It never deactivates anyone:** you act on its list yourself in admin.atlassian.com.
+Inactive User & License Seat Optimizer finds users who haven't been active for a set number of days and estimates what removing their seats would save. It works from the user export that org admins download from admin.atlassian.com. **It never deactivates anyone:** you act on its list yourself in admin.atlassian.com.
 
-![License Seat Optimizer](./assets/seat_auditor_prod_clean.png)
+![Inactive User & License Seat Optimizer](./assets/seat_auditor_prod_clean.png)
 
 ---
 
 ## Quick start
 
 1. In **admin.atlassian.com**, open **Directory → Users** and choose **Export users**.
-2. Open the Seat Optimizer: **Jira settings → Apps**, or Confluence **General configuration**.
+2. Open **Inactive User & License Seat Optimizer**: **Jira settings → Apps → Inactive User & License Seat Optimizer**, or Confluence **General configuration → Inactive User & License Seat Optimizer**.
 3. Upload the CSV. The app detects the **Account id**, **Name**, **Email** and **Status** columns, plus the last-active column for each product. Correct any column, and the **Date format**, if needed.
 4. Tick the product whose seats you are reviewing. If you tick several, a user counts as dormant only if they are inactive in all of them. Empty cells and "Never" count as never active.
 5. Enter the **Seat cost per user / month (USD)** and **Dormant after (days)**, which defaults to 90.

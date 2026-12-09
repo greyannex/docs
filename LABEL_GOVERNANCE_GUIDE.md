@@ -1,17 +1,17 @@
-# Label Governance — User Guide
+# Bulk Label Governance — User Guide
 
 **Works in:** Jira (admin page)
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Changes are made through Jira's own API with your permissions.
 
-Label Governance lets Jira admins rename, merge and remove labels across every issue that carries them, with a preview first and an undo afterwards.
+Bulk Label Governance lets Jira admins rename, merge and remove labels across every issue that carries them, with a preview first and an undo afterwards.
 
-![Label Governance](./assets/label_governance_prod_clean.png)
+![Bulk Label Governance](./assets/label_governance_prod_clean.png)
 
 ---
 
 ## Open the app
 
-Go to **Jira settings → Apps → Label Governance**. Only people who can open Jira's app admin pages see it.
+Go to **Jira settings → Apps → Bulk Label Governance**. Only people who can open Jira's app admin pages see it.
 
 ## Quick start
 
@@ -23,6 +23,14 @@ Go to **Jira settings → Apps → Label Governance**. Only people who can open 
    - **Remove selected labels from all issues**: requires an extra confirmation.
 4. Click **Preview** to see how many issues will change.
 5. Click **Run**. Progress shows as the run works through the issues; **Stop** halts it cleanly.
+
+### Step-by-step test walkthrough
+
+To verify end-to-end behavior in a test Jira Cloud site:
+1. Add a sample label (e.g. `test-label-a`) to 1–2 test Jira issues.
+2. Open **Jira settings → Apps → Bulk Label Governance**.
+3. Select `test-label-a`, click **Change labels**, choose **Rename one label** (for example to `test-label-b`), click **Preview** to confirm the issue count, and click **Run**.
+4. Confirm the target issue(s) now carry `test-label-b` in Jira, then click **Undo** on the top entry in **Journal** to restore `test-label-a` cleanly.
 
 ## Journal and undo
 
