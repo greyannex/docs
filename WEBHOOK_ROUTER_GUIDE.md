@@ -1,17 +1,17 @@
-# Inbound Webhook & Alert Router — User Guide
+# Alert Dispatch Studio — User Guide
 
 **Works in:** Jira (admin page, plus an inbound webhook address)
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. The webhook address is a Forge web trigger, and issues are created through Jira's own API.
 
-Inbound Webhook & Alert Router gives you a secret webhook address. Any tool that can send JSON over HTTPS — monitoring, CI, alerting or your own scripts — can post to it, and each event becomes a Jira issue. Repeats of the same alert are skipped instead of filling your backlog.
+Alert Dispatch Studio gives you a secret webhook address. Any tool that can send JSON over HTTPS — monitoring, CI, alerting or your own scripts — can post to it, and each event becomes a Jira issue. Repeats of the same alert are skipped instead of filling your backlog.
 
-![Inbound Webhook & Alert Router](./assets/webhook_router_prod_clean.png)
+![Alert Dispatch Studio](./assets/webhook_router_prod_clean.png)
 
 ---
 
 ## Set it up
 
-1. Go to **Jira settings → Apps → Inbound Webhook & Alert Router**.
+1. Go to **Jira settings → Apps → Alert Dispatch Studio**.
 2. Under **Settings**:
    - **Jira project key** (for example `OPS`), then **Find issue types** and pick the **Issue type to create**.
    - **Summary field**: the dot path to the issue summary in your JSON, for example `alert.title`. Required.
