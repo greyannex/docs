@@ -1,0 +1,23 @@
+[
+  {
+    "file": "highlight-1.png",
+    "cropped": "highlight-1-cropped.png",
+    "title": "Say what the charts mean",
+    "summary": "Headings, lists, tables and checklists beside your other gadgets, with a live preview as you type. Nothing you type is ever run as HTML.",
+    "caption": "Writing a note that explains the board's charts, previewed as it will appear on the dashboard."
+  },
+  {
+    "file": "highlight-2.png",
+    "cropped": "highlight-2-cropped.png",
+    "title": "One place for the team's links",
+    "summary": "Group runbooks, boards and forms into tiles. Links open in a new tab or in Jira itself, never inside the gadget.",
+    "caption": "Three groups of team links shown as tiles on the dashboard."
+  },
+  {
+    "file": "highlight-3.png",
+    "cropped": "highlight-3-cropped.png",
+    "title": "Count down to the release",
+    "summary": "Count down to a date and time in any time zone, or to the next release of a Jira project. It follows Jira's dark theme too.",
+    "caption": "Setting up a countdown to a release date, with its preview, in Jira's dark theme."
+  }
+]
