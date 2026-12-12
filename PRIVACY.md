@@ -20,6 +20,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | CSV & JSON Table Studio | The table data and its sort and filter, for each macro or Jira issue. | Your unsaved draft. |
 | Glossary & Acronym Dictionary | The glossary terms, acronyms, categories, definitions and owner-team text, for each Confluence space or Jira project. | Your unsaved draft. |
 | License Seat Optimizer | Your seat cost, dormancy threshold, and the totals of the last audit (user counts, dormant count, savings). The user list from your CSV is read in your browser and is not stored. | Your "never flag" list and column preferences. |
+| Rich Text Notes, Links & Countdown Gadget | The text, links or countdown settings of each gadget, the last 5 saved versions of each gadget with the time each was saved, and the ID of the dashboard it was last saved on. No author or account is recorded. | Your unsaved draft. |
 
 **Alert Dispatch Studio:** the app does not store a delivery's content. It does copy the summary, and up to 20,000 characters of the payload, into the Jira issue it creates. That issue then follows your Jira site's own permissions and retention.
 
@@ -58,6 +59,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | CSV & JSON Table Studio | `storage:app`, `read:page:confluence`, `read:jira-work` |
 | Glossary & Acronym Dictionary | `storage:app`, `read:page:confluence`, `read:jira-work` |
 | License Seat Optimizer | `storage:app` |
+| Rich Text Notes, Links & Countdown Gadget | `storage:app`, `read:jira-work` |
 
 Each app's user guide explains why it needs each scope.
 
