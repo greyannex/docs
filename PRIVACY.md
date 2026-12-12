@@ -5,7 +5,7 @@
 
 Our apps run entirely on Atlassian's Forge platform. They keep their data in your Atlassian site's app storage and send nothing to us or to anyone else. We cannot see your data.
 
-This policy covers the seven apps Grey Annex publishes on the Atlassian Marketplace: Mermaid Diagram Studio, Markdown Tree Studio, Label Governance, Alert Dispatch Studio, CSV & JSON Table Studio, Glossary & Acronym Dictionary, and the License Seat Optimizer (Inactive User Auditor). It does not cover Atlassian's own products, which are governed by [Atlassian's Privacy Policy](https://www.atlassian.com/legal/privacy-policy). It also does not cover outside services you set up to send webhooks to Alert Dispatch Studio.
+This policy covers the eight apps Grey Annex publishes on the Atlassian Marketplace: Mermaid Diagram Studio, Markdown Tree Studio, Label Governance, Alert Dispatch Studio, CSV & JSON Table Studio, Glossary & Acronym Dictionary, the License Seat Optimizer (Inactive User Auditor), and the Rich Text Notes, Links & Countdown Gadget. It does not cover Atlassian's own products, which are governed by [Atlassian's Privacy Policy](https://www.atlassian.com/legal/privacy-policy). It also does not cover outside services you set up to send webhooks to Alert Dispatch Studio.
 
 ## What each app stores
 
