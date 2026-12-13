@@ -36,6 +36,8 @@ Anything else, including HTML, shows as plain text.
 
 **Tasks:** people who can edit the dashboard can tick tasks straight from the dashboard. Everyone else sees the boxes but can't change them.
 
+**Images:** use **Image** in the toolbar to upload up to 6 PNG, JPEG, WebP or GIF images per note, with alt text and a size (**Small**, **Medium** or **Full width**). Images are resized in your browser on upload to at most 1,600 px and 150 KiB and stored inside Forge storage on your Jira site, with nothing loaded from the internet. SVG files and external image URLs are not supported. Removing an image from the note text deletes its stored bytes when you save.
+
 **Show until** (optional): after this date viewers see only one line, `This note expired on {date}`. Editors see that line above the note, so they can update or remove it.
 
 **Accent** (optional): info, success, warning or danger, shown as a coloured border with an icon and a word, so it doesn't depend on colour alone.
@@ -74,8 +76,7 @@ A copied dashboard starts with the same content as the original. Its first save 
 ## Not supported
 
 - Raw HTML, embeds and frames.
-- Images, including images by URL.
-- Wallboard views.
+- Images by URL (external image hosts) or SVG files.
 - Custom CSS.
 
 ## Limits
@@ -87,12 +88,13 @@ A copied dashboard starts with the same content as the original. Its first save 
 | Link label / URL / description | 60 / 500 / 120 characters |
 | Countdown label | 80 characters |
 | Table size | 50 rows, 8 columns |
+| Images per note | 6 (PNG, JPEG, WebP, GIF; max 1,600 px, 150 KiB each) |
 | Saved versions | 5 |
 | Pasted content | 200,000 characters |
 
 ## Removing a gadget
 
-Removing a gadget from a dashboard leaves its content in the app's storage on your site, because Jira doesn't tell apps when a gadget is removed. Each leftover note is at most 20,000 characters plus its 5 saved versions. Uninstalling the app removes all of it.
+Removing a gadget from a dashboard leaves its content in the app's storage on your site, because Jira doesn't tell apps when a gadget is removed. Each leftover note is at most 20,000 characters plus its 5 saved versions and up to 6 stored images. Uninstalling the app removes all of it.
 
 ## Permissions
 
