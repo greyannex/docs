@@ -1,3 +1,8 @@
+---
+title: "CSV & JSON Table Studio — Confluence & Jira Forge App Guide"
+description: "Zero-egress Atlassian Forge app turning CSV or JSON into sortable, filterable tables with numeric Sum/Avg summaries and formula-safe CSV export."
+---
+
 # CSV & JSON Table Studio — User Guide
 
 **Works in:** Confluence (macro — primary/required product), plus optional Jira on the same site (issue panel, enabled in Cross-Product App release `v3.2.0+` by connecting Jira under *admin.atlassian.com → Apps → Connected apps → Connections*; initial `v2.0.0` installations run standalone in Confluence)
@@ -53,3 +58,46 @@ Anyone who can see the page or issue can view the table. Saving needs permission
 **Is my data sent anywhere?** No. It is parsed in your browser and stored in Forge storage on your site.
 
 **What happens if the licence lapses?** Saved tables still display, read-only. Saving needs an active licence or trial.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "CSV & JSON Table Studio",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Atlassian Confluence Cloud, Atlassian Jira Cloud",
+      "url": "https://greyannex.com/CSV_JSON_TABLE_GUIDE.html",
+      "installUrl": "https://marketplace.atlassian.com/apps/3191391252",
+      "description": "Zero-egress Atlassian Forge app turning pasted or imported CSV or JSON into sortable, filterable tables with numeric Sum and Avg summaries and spreadsheet formula protection.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Grey Annex",
+        "url": "https://greyannex.com"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is my data sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is parsed in your browser and stored in Forge storage on your site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the licence lapses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saved tables still display, read-only. Saving needs an active licence or trial."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

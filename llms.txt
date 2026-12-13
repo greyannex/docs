@@ -1,0 +1,56 @@
+# Grey Annex
+
+> Grey Annex builds Jira Cloud and Confluence Cloud apps running 100% on Atlassian Forge with zero outbound network access, no external vendor servers, no external scripts, and no stored personal data.
+
+## Security & Architecture
+
+- **100% Atlassian Forge:** Every app runs entirely inside Atlassian's Forge runtime and stores state only in Forge app storage on the customer's own Atlassian site.
+- **Zero outbound network egress:** No app declares external egress permissions; Forge blocks calls to outside servers.
+- **No external vendor accounts or servers:** Customers never sign up outside Atlassian or route data through vendor infrastructure.
+- **No personal data stored:** Apps do not store Atlassian account IDs, names, or email addresses.
+
+## Atlassian Marketplace Apps (Published)
+
+- Vendor profile: https://marketplace.atlassian.com/vendors/94319890
+- **Glossary & Acronym Dictionary** (Confluence Cloud macro + optional Jira Cloud issue panel) — Shared A–Z space/project dictionary that blocks duplicate terms and clashing acronyms; JSON export; up to 300 terms shown at once.
+  - Guide: https://greyannex.com/GLOSSARY_STUDIO_GUIDE.html
+  - Install: https://marketplace.atlassian.com/apps/914155324
+- **CSV & JSON Table Studio** (Confluence Cloud macro + optional Jira Cloud issue panel) — Sortable, filterable tables from CSV or JSON with numeric Sum/Avg summaries and spreadsheet formula-injection protection; up to 5,000 rows per table.
+  - Guide: https://greyannex.com/CSV_JSON_TABLE_GUIDE.html
+  - Install: https://marketplace.atlassian.com/apps/3191391252
+- **Bulk Label Governance** (Jira Cloud admin page) — Bulk rename, merge, or remove Jira issue labels across all matching issues with preview counts, Stop control, chunked 50-issue batches, and a 25-run Undo journal.
+  - Guide: https://greyannex.com/LABEL_GOVERNANCE_GUIDE.html
+  - Install: https://marketplace.atlassian.com/apps/3718507517
+- **Markdown Tree Studio** (Confluence Cloud macro + space import/export) — Import a folder of Markdown files into a Confluence page tree (up to 1,000 files / 300 pages / 2 MB), export a page tree to `.zip` (up to 500 pages), and render live Markdown in a macro.
+  - Guide: https://greyannex.com/MARKDOWN_TREE_GUIDE.html
+  - Install: https://marketplace.atlassian.com/apps/888871919
+- **Mermaid Diagram Studio** (Confluence Cloud macro + optional Jira Cloud issue panel) — Bundled Mermaid renderer with 25%–400% zoom, pan, full-screen, auto-detection of existing Mermaid code blocks, strict security mode, and 4x PNG / SVG export.
+  - Guide: https://greyannex.com/MERMAID_STUDIO_GUIDE.html
+  - Install: https://marketplace.atlassian.com/apps/3600170643
+
+## Atlassian Marketplace Apps (Pending Review)
+
+- **Alert Dispatch Studio** (Jira Cloud admin page + Forge web trigger) — Secret webhook URL converting JSON payloads into Jira issues with dot-path field mapping, priority mapping, and deduplication window.
+  - Guide: https://greyannex.com/WEBHOOK_ROUTER_GUIDE.html
+- **Inactive User & License Seat Optimizer** (Jira Cloud admin page + optional Confluence Cloud) — Client-side CSV audit of `admin.atlassian.com` user exports to identify dormant users and estimate seat savings without deactivating anyone.
+  - Guide: https://greyannex.com/INACTIVE_SEAT_AUDITOR_GUIDE.html
+
+## Technical Guides
+
+- [How to bulk rename, merge, or delete Jira Cloud labels safely](https://greyannex.com/atlassian-guides/bulk-rename-merge-jira-labels/)
+- [Mermaid diagrams in Confluence Cloud with zero outbound network access](https://greyannex.com/atlassian-guides/zero-egress-mermaid-diagrams-confluence/)
+- [Shopify script tags stop on March 1, 2027: how to check which apps on a store will break](https://greyannex.com/shopify-script-tags/)
+- [Which Shopify apps still load through script tags? A sample of 97 stores](https://greyannex.com/shopify-script-tags/which-apps-still-use-script-tags/)
+- [Which AI crawlers do news sites block? 57 major publishers' robots.txt](https://greyannex.com/ai-crawlers/news-sites/)
+
+## JetBrains IDE Tools
+
+- **EnvMatrix** — 100% local `.env*`, Docker, YAML, Properties & GitHub Actions drift matrix, Secret Guard, and SARIF export for JetBrains IDEs (`2025.1+`): https://greyannex.com/envmatrix/
+- **AgentCurtain** — Companion audit for workspace secrets exposed to AI coding assistants: https://greyannex.com/ai-guard/
+
+## Policies & Support
+
+- [Privacy Policy](https://greyannex.com/PRIVACY.html)
+- [Security Policy](https://greyannex.com/SECURITY.html)
+- [Support](https://greyannex.com/SUPPORT.html)
+- [Terms of Use](https://greyannex.com/TERMS.html)

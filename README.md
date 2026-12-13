@@ -44,6 +44,8 @@ Each guide lists the app's permissions and why it needs them. The [Privacy Polic
 
 ## Guides
 
+- [How to bulk rename, merge, or delete Jira Cloud labels safely](./atlassian-guides/bulk-rename-merge-jira-labels/)
+- [Mermaid diagrams in Confluence Cloud with zero outbound network access](./atlassian-guides/zero-egress-mermaid-diagrams-confluence/)
 - [Shopify script tags stop on March 1, 2027: how to check which apps on a store will break](./shopify-script-tags/)
 - [Which Shopify apps still load through script tags? A sample of 97 stores](./shopify-script-tags/which-apps-still-use-script-tags/)
 - [Which AI crawlers do news sites block? 57 major publishers' robots.txt](./ai-crawlers/news-sites/)
@@ -54,3 +56,17 @@ Each guide lists the app's permissions and why it needs them. The [Privacy Polic
 - [Privacy Policy](./PRIVACY.md)
 - [Terms of Use](./TERMS.md)
 - [Security Policy](./SECURITY.md)
+- [llms.txt](./llms.txt) (AI-readable index)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Grey Annex",
+  "url": "https://greyannex.com",
+  "sameAs": [
+    "https://marketplace.atlassian.com/vendors/94319890",
+    "https://github.com/greyannex"
+  ]
+}
+</script>

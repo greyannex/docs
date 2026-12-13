@@ -1,3 +1,8 @@
+---
+title: "Mermaid Diagram Studio — Confluence & Jira Forge App Guide"
+description: "Zero-egress Atlassian Forge app that renders sharp, zoomable Mermaid diagrams in Confluence Cloud and Jira Cloud with 4x PNG/SVG export."
+---
+
 # Mermaid Diagram Studio — User Guide
 
 **Works in:** Confluence (macro — primary/required product), plus optional Jira on the same site (issue panel, enabled in Cross-Product App release `v3.2.0+` by connecting Jira under *admin.atlassian.com → Apps → Connected apps → Connections*; initial `v2.0.0` installations run standalone in Confluence)
@@ -65,3 +70,46 @@ Diagrams render with Mermaid's strict security level, so they cannot run scripts
 **Does diagram text leave our site?** No. Rendering happens in your browser, and diagrams are stored in Forge storage on your site.
 
 **What happens if the licence lapses?** Saved diagrams still display. Saving changes needs an active licence or trial.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Mermaid Diagram Studio",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Atlassian Confluence Cloud, Atlassian Jira Cloud",
+      "url": "https://greyannex.com/MERMAID_STUDIO_GUIDE.html",
+      "installUrl": "https://marketplace.atlassian.com/apps/3600170643",
+      "description": "Zero-egress Atlassian Forge app that turns Mermaid text into sharp, zoomable SVG diagrams inside Confluence Cloud pages and Jira Cloud issues with 4x PNG and SVG export.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Grey Annex",
+        "url": "https://greyannex.com"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does diagram text leave our site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Rendering happens in your browser, and diagrams are stored in Forge storage on your site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the licence lapses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saved diagrams still display. Saving changes needs an active licence or trial."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

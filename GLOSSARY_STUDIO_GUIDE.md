@@ -1,3 +1,8 @@
+---
+title: "Glossary & Acronym Dictionary — Confluence & Jira Forge App Guide"
+description: "Zero-egress Atlassian Forge app keeping one shared A-Z glossary per Confluence space or Jira project while blocking duplicate terms and clashing acronyms."
+---
+
 # Glossary & Acronym Dictionary — User Guide
 
 **Works in:** Confluence (macro — primary/required product), plus optional Jira on the same site (issue panel, enabled in Cross-Product App release `v3.2.0+` by connecting Jira under *admin.atlassian.com → Apps → Connected apps → Connections*; initial `v2.0.0` installations run standalone in Confluence)
@@ -68,3 +73,46 @@ Anyone who can see the page or issue can read the glossary. Saving needs permiss
 **Is our terminology stored outside Atlassian?** No. It is stored in Forge storage on your site.
 
 **What happens if the licence lapses?** The glossary still displays, read-only. Saving needs an active licence or trial.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Glossary & Acronym Dictionary",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Atlassian Confluence Cloud, Atlassian Jira Cloud",
+      "url": "https://greyannex.com/GLOSSARY_STUDIO_GUIDE.html",
+      "installUrl": "https://marketplace.atlassian.com/apps/914155324",
+      "description": "Zero-egress Atlassian Forge app keeping one shared A-Z glossary of terms and acronyms per Confluence space or Jira project while refusing duplicate terms and clashing acronyms.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Grey Annex",
+        "url": "https://greyannex.com"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is our terminology stored outside Atlassian?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is stored in Forge storage on your site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the licence lapses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The glossary still displays, read-only. Saving needs an active licence or trial."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

@@ -1,3 +1,8 @@
+---
+title: "Markdown Tree Studio — Confluence Cloud Forge App Guide"
+description: "Zero-egress Atlassian Forge app to import Markdown folders as Confluence page trees, export page trees as Markdown zip archives, and render live Markdown macros."
+---
+
 # Markdown Tree Studio — User Guide
 
 **Works in:** Confluence (page macro, and a space page for import and export)
@@ -89,3 +94,46 @@ You can only import into spaces where you can create pages, because the app acts
 **Are my files uploaded anywhere?** No. They are read in your browser and sent only to Confluence, as new pages.
 
 **What happens if the licence lapses?** Macro content still displays. Importing, exporting and saving need an active licence or trial.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Markdown Tree Studio",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Atlassian Confluence Cloud",
+      "url": "https://greyannex.com/MARKDOWN_TREE_GUIDE.html",
+      "installUrl": "https://marketplace.atlassian.com/apps/888871919",
+      "description": "Zero-egress Atlassian Forge app to import a folder of Markdown files as a Confluence page tree, export a page tree as a Markdown zip archive, and show live Markdown in a macro.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Grey Annex",
+        "url": "https://greyannex.com"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are my files uploaded anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. They are read in your browser and sent only to Confluence, as new pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the licence lapses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Macro content still displays. Importing, exporting and saving need an active licence or trial."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

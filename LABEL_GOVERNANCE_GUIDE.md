@@ -1,3 +1,8 @@
+---
+title: "Bulk Label Governance — Jira Cloud Forge App Guide"
+description: "Zero-egress Atlassian Forge admin app to bulk rename, merge, and remove Jira Cloud issue labels with preview counts and a 25-run undo journal."
+---
+
 # Bulk Label Governance — User Guide
 
 **Works in:** Jira (admin page)
@@ -70,3 +75,54 @@ The app acts as the admin who starts the run, so it can only change issues that 
 **Are user names stored in the journal?** No. The journal holds labels, counts, dates and issue IDs and keys only.
 
 **What happens if the licence lapses?** New runs are refused until the licence or trial is active again.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Bulk Label Governance",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Atlassian Jira Cloud",
+      "url": "https://greyannex.com/LABEL_GOVERNANCE_GUIDE.html",
+      "installUrl": "https://marketplace.atlassian.com/apps/3718507517",
+      "description": "Zero-egress Atlassian Forge admin app for Jira Cloud to rename, merge, and remove labels across every matching issue with preview counts, progress, stop, and a 25-run undo journal.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Grey Annex",
+        "url": "https://greyannex.com"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does this work for Confluence labels?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It manages Jira issue labels only."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are user names stored in the journal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The journal holds labels, counts, dates and issue IDs and keys only."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the licence lapses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New runs are refused until the licence or trial is active again."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
