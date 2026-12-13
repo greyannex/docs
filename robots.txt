@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://greyannex.com/sitemap.xml

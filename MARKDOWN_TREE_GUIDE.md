@@ -2,6 +2,7 @@
 
 **Works in:** Confluence (page macro, and a space page for import and export)
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Files are read in your browser and pages are created through Confluence's own API.
+**Atlassian Marketplace:** [View and install Markdown Tree Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919)
 
 Markdown Tree Studio does three things:
 

@@ -2,6 +2,7 @@
 
 **Works in:** Jira (admin page)
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Changes are made through Jira's own API with your permissions.
+**Atlassian Marketplace:** [View and install Bulk Label Governance on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3718507517)
 
 Bulk Label Governance lets Jira admins rename, merge and remove labels across every issue that carries them, with a preview first and an undo afterwards.
 
