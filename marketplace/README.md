@@ -16,4 +16,4 @@ npm run marketplace:images      # writes marketplace-assets/<slug>/...
 
 Then copy the folders here.
 
-App logos (144 × 144) and banners (1120 × 548) are not included; they need to be designed separately.
+Each folder also has the app logo (`logo-144x144.png`, 144 × 144) and banner (`banner-1120x548.png`, 1120 × 548), made in the factory repo with `node ui-tests/marketplace/generate_logos_and_banners.mjs <output-dir>`.
