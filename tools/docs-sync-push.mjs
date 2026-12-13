@@ -16,7 +16,7 @@
  * apps/docs-as-code-sync/tools/docs-sync-push.mjs.
  */
 import crypto from "node:crypto";
-import { readdirSync, readFileSync } from "node:fs";
+import { readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import process from "node:process";
 
@@ -24,6 +24,7 @@ const MAX_FILE_BYTES = 100000;
 const MAX_FILES = 1000;
 const MAX_PARTS = 64;
 const MAX_PATH_CHARS = 300;
+const MAX_DEPTH = 10;
 const RUN_ID_RE = /^[A-Za-z0-9._-]{8,64}$/;
 const COMMIT_RE = /^[0-9a-f]{7,64}$/;
 const TARGET_RE = /^t[a-z2-7]{10}$/;
@@ -55,7 +56,19 @@ const MESSAGES = {
   "done-with-errors": "Some files failed. See the sync log in Confluence settings.",
 };
 
+// What an answer means when its body isn't the app's JSON (a proxy or gateway page, say).
+const HTTP_STATUS = { 401: "unauthorized", 402: "license-inactive", 404: "unknown-run", 409: "busy", 413: "too-large", 429: "rate-limited" };
+
 class UsageError extends Error {}
+
+/** Runs a file-system read, turning a failure into a usage error that names the path. */
+function readOrRefuse(what, read) {
+  try {
+    return read();
+  } catch (err) {
+    throw new UsageError(`${what}: this job can't read it (${err && err.code ? err.code : "error"}).`);
+  }
+}
 
 function parseArgs(argv) {
   const opts = { partBytes: 900000, maxCalls: 200, dryRun: false };
@@ -93,13 +106,15 @@ function checkOptions(opts) {
   if (!RUN_ID_RE.test(opts.runId)) throw new UsageError("--run-id must be 8 to 64 letters, digits, dots, dashes or underscores.");
   if (!Number.isInteger(opts.partBytes) || opts.partBytes < 1000) throw new UsageError("--part-bytes must be a whole number of at least 1000.");
   if (!Number.isInteger(opts.maxCalls) || opts.maxCalls < 1) throw new UsageError("--max-calls must be a whole number of at least 1.");
+  if (!readOrRefuse(opts.dir, () => statSync(opts.dir)).isDirectory()) throw new UsageError(`${opts.dir}: --dir must be a folder.`);
 }
 
 /** Every *.md under `dir`, skipping dot folders and node_modules, as sorted forward-slash paths. */
 function collect(dir) {
   const found = [];
   const walk = (rel) => {
-    for (const entry of readdirSync(path.join(dir, rel), { withFileTypes: true })) {
+    const entries = readOrRefuse(path.join(dir, rel), () => readdirSync(path.join(dir, rel), { withFileTypes: true }));
+    for (const entry of entries) {
       const child = rel ? `${rel}/${entry.name}` : entry.name;
       if (entry.isDirectory()) {
         if (!entry.name.startsWith(".") && entry.name !== "node_modules") walk(child);
@@ -112,7 +127,11 @@ function collect(dir) {
   return found.sort();
 }
 
-/** The app's own path and size rules, checked before anything is sent. */
+/**
+ * The app's rules that refuse a whole run, checked before anything is sent. A file
+ * too deep for the app is still sent: the app skips just that file and lists it as
+ * failed in the sync log, so the script names it here first.
+ */
 function readFiles(dir, paths) {
   if (paths.length === 0) throw new UsageError(`No Markdown files under ${dir}.`);
   if (paths.length > MAX_FILES) throw new UsageError(`${paths.length} files; the app takes at most ${MAX_FILES} per run.`);
@@ -122,7 +141,8 @@ function readFiles(dir, paths) {
     if (bad) throw new UsageError(`${rel}: the app doesn't accept this path (at most ${MAX_PATH_CHARS} characters, no control characters).`);
     if (seen.has(rel.toLowerCase())) throw new UsageError(`${rel}: another file differs from it only in letter case.`);
     seen.add(rel.toLowerCase());
-    const bytes = readFileSync(path.join(dir, rel));
+    if (rel.split("/").length > MAX_DEPTH) console.error(`${rel}: more than ${MAX_DEPTH} folder levels; the app will skip it and list it as failed in the sync log.`);
+    const bytes = readOrRefuse(rel, () => readFileSync(path.join(dir, rel)));
     if (bytes.length > MAX_FILE_BYTES) throw new UsageError(`${rel}: ${bytes.length} bytes; the app takes files up to ${MAX_FILE_BYTES} bytes.`);
     const content = bytes.toString("utf8");
     return { path: rel, content, sha256: crypto.createHash("sha256").update(content, "utf8").digest("hex") };
@@ -179,8 +199,12 @@ async function send(opts, token, body) {
       status = "";
     }
     const retry = res.status >= 500 && (status === "error" || !Object.hasOwn(EXIT, status));
-    if (!retry) return Object.hasOwn(EXIT, status) || status === "received" || status === "in-progress" ? status : `http-${res.status}`;
-    lastProblem = `HTTP ${res.status}`;
+    if (retry) {
+      lastProblem = `HTTP ${res.status}`;
+      continue;
+    }
+    if (Object.hasOwn(EXIT, status) || status === "received" || status === "in-progress") return status;
+    return HTTP_STATUS[res.status] || `http-${res.status}`;
   }
   console.error(`Gave up after 3 retries: ${lastProblem}`);
   return "error";

@@ -119,7 +119,7 @@ node tools/docs-sync-push.mjs --url "$DOCS_SYNC_URL" --target "$DOCS_SYNC_TARGET
 - A `README.md` or `index.md` at the top of `--dir` becomes one page above everything else. Without one, the top-level pages sit directly under the parent page.
 - A page's title is the `title:` in the file's front matter, else its first `# heading`, else the file name with dashes and underscores turned into spaces (`release-notes_2026.md` becomes "release notes 2026"). Titles longer than 255 characters are cut.
 - Page titles must be unique in a Confluence space. Two files with the same title both fail and neither is written. A title already used by a page the app didn't create also fails; rename one of them.
-- At most 1,000 files per sync, 100,000 bytes per file and 10 folder levels.
+- At most 1,000 files per sync, 100,000 bytes per file and 10 folder levels. The script refuses a sync over the first two limits before sending anything. A file more than 10 folder levels deep is named in the script's output; the app skips it, writes the rest and lists it as failed in the sync log.
 
 ## Links and images
 
