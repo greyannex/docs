@@ -38,7 +38,7 @@ Anything else, including HTML, shows as plain text.
 
 **Tasks:** people who can edit the dashboard can tick tasks straight from the dashboard. Everyone else sees the boxes but can't change them.
 
-**Images:** use **Image** in the toolbar to upload up to 6 PNG, JPEG, WebP or GIF images per note, with alt text and a size (**Small**, **Medium** or **Full width**). Images are resized in your browser on upload to at most 1,600 px and 150 KiB and stored inside Forge storage on your Jira site, with nothing loaded from the internet. SVG files and external image URLs are not supported. Removing an image from the note text deletes its stored bytes when you save.
+**Images:** use **Image** in the toolbar to upload up to 6 PNG, JPEG, WebP or GIF images per note, with alt text and a size (**Small**, **Medium** or **Full width**). Images are resized in your browser on upload to at most 1,600 px and 150 KiB and stored inside Forge storage on your Jira site, with nothing loaded from the internet. SVG files and external image URLs are not supported. An image you remove from the note stays stored while one of the gadget's last 5 saved versions still uses it, so restoring that version brings the image back. Once no saved version uses it, its stored bytes are deleted on the next save.
 
 **Show until** (optional): after this date viewers see only one line, `This note expired on {date}`. Editors see that line above the note, so they can update or remove it.
 
@@ -96,13 +96,13 @@ A copied dashboard starts with the same content as the original. Its first save 
 
 ## Removing a gadget
 
-Removing a gadget from a dashboard leaves its content in the app's storage on your site, because Jira doesn't tell apps when a gadget is removed. Each leftover note is at most 20,000 characters plus its 5 saved versions and up to 6 stored images. Uninstalling the app removes all of it.
+Removing a gadget from a dashboard leaves its content in the app's storage on your site, because Jira doesn't tell apps when a gadget is removed. Each leftover note is at most 20,000 characters plus its 5 saved versions and the images those versions use (up to 6 per version). Uninstalling the app removes all of it.
 
 ## Permissions
 
 | Scope | Why |
 | --- | --- |
-| `storage:app` | Save each gadget's content, its last 5 versions, and up to 6 uploaded note images. |
+| `storage:app` | Save each gadget's content, its last 5 versions, and the images they use (up to 6 per version). |
 | `read:jira-work` | Check that you can edit the dashboard before saving, and read a project's versions for the release countdown. |
 
 ## FAQ
