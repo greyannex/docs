@@ -13,23 +13,43 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || github.event.build.status == 'built'
     runs-on: ubuntu-latest
     steps:
-      - name: Wait for the CDN to serve the new build
-        run: sleep 60
-      - name: Submit sitemap URLs to IndexNow
+      - name: Submit sitemap URLs to IndexNow once the new build is live
         env:
           KEY: 60933a309444adb5a1a7d9edfcbb40f4
+          # When Pages finished this build; empty for a manual run.
+          BUILT_AT: ${{ github.event.build.updated_at }}
         run: |
           python3 - <<'PY'
-          import json, os, re, urllib.request
-          key = os.environ["KEY"]
-          host = "greyannex.com"
-          xml = urllib.request.urlopen(f"https://{host}/sitemap.xml", timeout=30).read().decode()
+          import email.utils, datetime as dt, json, os, re, sys, time, urllib.error, urllib.request
+          key, host = os.environ["KEY"], "greyannex.com"
+          built = os.environ.get("BUILT_AT") or ""
+          want = dt.datetime.fromisoformat(built.replace("Z", "+00:00")) if built else None
+
+          def sitemap():
+              with urllib.request.urlopen(f"https://{host}/sitemap.xml?cb={time.time()}", timeout=30) as r:
+                  lm = r.headers.get("Last-Modified")
+                  return r.read().decode(), email.utils.parsedate_to_datetime(lm) if lm else None
+
+          # Poll until the CDN serves a sitemap at least as new as this build (up to ~10 min),
+          # rather than guessing with a fixed sleep.
+          for attempt in range(20):
+              xml, served = sitemap()
+              if want is None or (served and served >= want - dt.timedelta(seconds=5)):
+                  break
+              print(f"sitemap served {served}, build {want}; waiting")
+              time.sleep(30)
+          else:
+              sys.exit("the new sitemap never went live; nothing submitted")
+
           urls = re.findall(r"<loc>(.*?)</loc>", xml)
           body = json.dumps({"host": host, "key": key,
                              "keyLocation": f"https://{host}/{key}.txt",
                              "urlList": urls}).encode()
           req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
                                        headers={"Content-Type": "application/json; charset=utf-8"})
-          with urllib.request.urlopen(req, timeout=30) as r:
-              print("IndexNow status", r.status, "for", len(urls), "URLs")
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print("IndexNow status", r.status, "for", len(urls), "URLs")
+          except urllib.error.HTTPError as e:
+              sys.exit(f"IndexNow refused: {e.code} {e.read().decode(errors='replace')[:500]}")
           PY
