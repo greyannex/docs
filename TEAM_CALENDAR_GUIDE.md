@@ -4,7 +4,7 @@
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Calendars and events are kept in your site's Forge app storage.
 **Cloud:** commercial Confluence Cloud only. Not offered for Atlassian Government Cloud.
 
-Shared calendars for each Confluence space: leave, travel, on-call, shifts and releases in one month, week or agenda view, with a "Who's away" strip for today and tomorrow. Anyone who can view the space sees its calendars; anyone who can add pages to it can add events. Put the calendar on any page with the macro.
+Shared calendars for each Confluence space: leave, travel, on call, shifts and releases in one month, week or agenda view, with a "Who's away" strip for today and tomorrow. Anyone who can view the space sees its calendars; anyone who can add pages to it can add events. Put the calendar on any page with the macro.
 
 ---
 
