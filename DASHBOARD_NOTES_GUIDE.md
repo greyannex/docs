@@ -100,7 +100,7 @@ Removing a gadget from a dashboard leaves its content in the app's storage on yo
 
 | Scope | Why |
 | --- | --- |
-| `storage:app` | Save each gadget's content and its last 5 versions. |
+| `storage:app` | Save each gadget's content, its last 5 versions, and up to 6 uploaded note images. |
 | `read:jira-work` | Check that you can edit the dashboard before saving, and read a project's versions for the release countdown. |
 
 ## FAQ
