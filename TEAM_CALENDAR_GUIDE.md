@@ -6,6 +6,8 @@
 
 Shared calendars for each Confluence space: leave, travel, on call, shifts and releases in one month, week or agenda view, with a "Who's away" strip for today and tomorrow. Anyone who can view the space sees its calendars; anyone who can add pages to it can add events. Put the calendar on any page with the macro.
 
+![Team Calendar & Leave Planner](./assets/team_calendar_prod_clean.png)
+
 ---
 
 ## Your first calendar
