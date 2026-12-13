@@ -1,6 +1,8 @@
 ---
 title: "Which Shopify apps still load through script tags? A sample of 97 stores (December 2026)"
 description: "90 of 97 well-known Shopify stores still load at least one app through a legacy script tag that stops on March 1, 2027. The apps that show up most, and how to check your own store."
+date: 2026-12-08
+last_modified_at: 2026-12-08
 ---
 
 # Which Shopify apps still load through script tags? A sample of 97 stores (December 2026)

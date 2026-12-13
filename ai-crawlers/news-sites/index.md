@@ -1,6 +1,8 @@
 ---
 title: "Which AI crawlers do news sites block? 57 major publishers' robots.txt (December 2026)"
 description: "Of 57 major news sites, 53% block GPTBot, 75% block ClaudeBot and none block Googlebot. How publishers treat AI training bots versus AI search bots, and how to check any site."
+date: 2026-12-08
+last_modified_at: 2026-12-08
 ---
 
 # Which AI crawlers do news sites block? 57 major publishers' robots.txt (December 2026)
