@@ -49,7 +49,7 @@ Each guide lists the app's permissions and why it needs them. The [Privacy Polic
 - [How to bulk rename, merge, or delete Jira Cloud labels safely](./atlassian-guides/bulk-rename-merge-jira-labels/)
 - [Mermaid diagrams in Confluence Cloud with zero outbound network access](./atlassian-guides/zero-egress-mermaid-diagrams-confluence/)
 - [Shopify script tags stop on March 1, 2027: how to check which apps on a store will break](./shopify-script-tags/)
-- [Which Shopify apps still load through script tags? A sample of 97 stores](./shopify-script-tags/which-apps-still-use-script-tags/)
+- [Which Shopify apps still load through script tags? 278 stores tracked to the March 1, 2027 cutoff](./shopify-script-tags/which-apps-still-use-script-tags/)
 - [Which AI crawlers do news sites block? 57 major publishers' robots.txt](./ai-crawlers/news-sites/)
 
 ## Policies and help

@@ -2,7 +2,7 @@
 title: "Shopify script tags stop on March 1, 2027: how to check which apps on a store will break"
 description: "Shopify stops loading storefront script tags on March 1, 2027, with no warning banner for merchants. How to check one store by hand, or a whole list of stores at once."
 date: 2026-12-08
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Shopify script tags stop on March 1, 2027: how to check which apps on a store will break
@@ -54,7 +54,7 @@ It reads only each store's public home page, after asking the store's robots.txt
 
 ## How many stores are affected?
 
-In a December 2026 check of 97 well-known Shopify brands, 90 still loaded at least one app through a script tag, with a median of 6 such scripts per store. See [which apps still load through script tags](./which-apps-still-use-script-tags/) for the apps that showed up most and how we checked.
+In a December 13, 2026 check of 278 well-known Shopify stores, 253 (91%) still loaded at least one app through a script tag, with a median of 5 such scripts per store. See [which apps still load through script tags](./which-apps-still-use-script-tags/) for the apps that showed up most and how we checked.
 
 ## Questions
 
