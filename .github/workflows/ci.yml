@@ -31,6 +31,7 @@ jobs:
               "CSV_JSON_TABLE_GUIDE.md",
               "GLOSSARY_STUDIO_GUIDE.md",
               "INACTIVE_SEAT_AUDITOR_GUIDE.md",
+              "DASHBOARD_NOTES_GUIDE.md",
               "assets/mermaid_prod_clean.png",
               "assets/markdown_tree_prod_clean.png",
               "assets/label_governance_prod_clean.png",
@@ -38,6 +39,7 @@ jobs:
               "assets/table_studio_prod_clean.png",
               "assets/glossary_studio_prod_clean.png",
               "assets/seat_auditor_prod_clean.png",
+              "assets/dashboard_notes_prod_clean.png",
           ]
           missing = [f for f in required_files if not Path(f).is_file()]
           assert not missing, f"Missing required documentation assets: {missing}"
@@ -59,5 +61,5 @@ jobs:
                   if tok in text:
                       violations.append(f"{md_file}: matched forbidden token {tok[:4]}***")
           assert not violations, "Privacy/Firewall violations:\n" + "\n".join(violations)
-          print("All 19 public documentation assets verified clean (0 PII/Firewall leaks).")
+          print("All 21 public documentation assets verified clean (0 PII/Firewall leaks).")
           EOF

@@ -5,6 +5,8 @@
 
 One gadget shows one of three things on a Jira dashboard: a formatted note, a set of quick links, or a countdown to a date or to a project's next release.
 
+![Rich Text Notes, Links & Countdown Gadget](./assets/dashboard_notes_prod_clean.png)
+
 ---
 
 ## Quick start

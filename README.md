@@ -26,7 +26,7 @@ Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian F
 | ![Mermaid Diagram Studio](./assets/mermaid_prod_clean.png) | ![Markdown Tree Studio](./assets/markdown_tree_prod_clean.png) |
 | ![Label Governance](./assets/label_governance_prod_clean.png) | ![Alert Dispatch Studio](./assets/webhook_router_prod_clean.png) |
 | ![CSV & JSON Table Studio](./assets/table_studio_prod_clean.png) | ![Glossary & Acronym Dictionary](./assets/glossary_studio_prod_clean.png) |
-| ![License Seat Optimizer](./assets/seat_auditor_prod_clean.png) | |
+| ![License Seat Optimizer](./assets/seat_auditor_prod_clean.png) | ![Rich Text Notes, Links & Countdown Gadget](./assets/dashboard_notes_prod_clean.png) |
 
 ## How we handle your data
 

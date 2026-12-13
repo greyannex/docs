@@ -39,3 +39,4 @@ Please don't include passwords, tokens (including your Alert Dispatch Studio tok
 - [CSV & JSON Table Studio](./CSV_JSON_TABLE_GUIDE.md)
 - [Glossary & Acronym Dictionary](./GLOSSARY_STUDIO_GUIDE.md)
 - [License Seat Optimizer](./INACTIVE_SEAT_AUDITOR_GUIDE.md)
+- [Rich Text Notes, Links & Countdown Gadget](./DASHBOARD_NOTES_GUIDE.md)
