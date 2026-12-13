@@ -21,6 +21,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | Glossary & Acronym Dictionary | The glossary terms, acronyms, categories, definitions and owner-team text, for each Confluence space or Jira project. | Your unsaved draft. |
 | License Seat Optimizer | Your seat cost, dormancy threshold, and the totals of the last audit (user counts, dormant count, savings). The user list from your CSV is read in your browser and is not stored. | Your "never flag" list and column preferences. |
 | Rich Text Notes, Links & Countdown Gadget | The text, links or countdown settings of each gadget, the last 5 saved versions of each gadget with the time each was saved, and the ID of the dashboard it was last saved on. No author or account is recorded. | Your unsaved draft. |
+| Docs-as-Code Sync | Up to 10 sync targets (space, parent page, settings); a hash of each sync token, never the token itself; which repository file maps to which page; a marker on each synced page (repository, path, commit and time); which sync run is in progress and the Markdown files of a sync in progress, deleted when it ends or after 24 hours; and the last 50 sync results. | Your unsaved target form. |
 
 **Alert Dispatch Studio:** the app does not store a delivery's content. It does copy the summary, and up to 20,000 characters of the payload, into the Jira issue it creates. That issue then follows your Jira site's own permissions and retention.
 
@@ -60,6 +61,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | Glossary & Acronym Dictionary | `storage:app`, `read:page:confluence`, `read:jira-work` |
 | License Seat Optimizer | `storage:app` |
 | Rich Text Notes, Links & Countdown Gadget | `storage:app`, `read:jira-work` |
+| Docs-as-Code Sync | `storage:app`, `read:page:confluence`, `write:page:confluence`, `read:space:confluence` |
 
 Each app's user guide explains why it needs each scope.
 
