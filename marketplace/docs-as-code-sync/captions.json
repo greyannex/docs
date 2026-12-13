@@ -1,0 +1,23 @@
+[
+  {
+    "file": "highlight-1.png",
+    "cropped": "highlight-1-cropped.png",
+    "title": "Publish from any Git host",
+    "summary": "Your pipeline pushes the folder with a secret token, so private and self-hosted repositories work. The app never connects to your Git host.",
+    "caption": "A new sync target's token, trigger address and target id, shown once to store as pipeline secrets."
+  },
+  {
+    "file": "highlight-2.png",
+    "cropped": "highlight-2-cropped.png",
+    "title": "Real pages Confluence can search",
+    "summary": "Each Markdown file becomes a page under the parent you choose, and links between files become page links. Unchanged files are skipped, so pages keep a clean history.",
+    "caption": "Two sync targets and the sync log: pages created, then one updated and the rest skipped as unchanged."
+  },
+  {
+    "file": "highlight-3.png",
+    "cropped": "highlight-3-cropped.png",
+    "title": "Every problem, file by file",
+    "summary": "The sync log names each file the app skipped or changed and why, and the pipeline gets a clear exit code. It follows Confluence's dark theme too.",
+    "caption": "A sync run's problems expanded in the log: a link to a file outside the sync and an image left as text, in the dark theme."
+  }
+]
