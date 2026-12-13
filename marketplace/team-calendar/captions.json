@@ -1,0 +1,23 @@
+[
+  {
+    "file": "highlight-1.png",
+    "cropped": "highlight-1-cropped.png",
+    "title": "See who is away before you plan",
+    "summary": "Leave, travel, on-call and releases for the whole team on one month grid, with a Who's away line for today and tomorrow.",
+    "caption": "A space's team calendar in month view: leave, travel, on-call weeks and releases, each with its type letter."
+  },
+  {
+    "file": "highlight-2.png",
+    "cropped": "highlight-2-cropped.png",
+    "title": "Add events right on the page",
+    "summary": "Put the calendar macro on a team page. Anyone who can add pages to the space adds leave and events there, without opening another app.",
+    "caption": "Adding leave from the calendar macro on a team home page."
+  },
+  {
+    "file": "highlight-3.png",
+    "cropped": "highlight-3-cropped.png",
+    "title": "Bring your events with you",
+    "summary": "Import an .ics or .csv file from the calendar you use today. A preview shows what will be imported and what can't be, before anything is saved.",
+    "caption": "The import preview for an .ics file, with one repeat imported as its first date only, in the dark theme."
+  }
+]
