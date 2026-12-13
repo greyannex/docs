@@ -1,6 +1,8 @@
 ---
 title: "Shopify script tags stop on March 1, 2027: how to check which apps on a store will break"
 description: "Shopify stops loading storefront script tags on March 1, 2027, with no warning banner for merchants. How to check one store by hand, or a whole list of stores at once."
+date: 2026-12-08
+last_modified_at: 2026-12-08
 ---
 
 # Shopify script tags stop on March 1, 2027: how to check which apps on a store will break

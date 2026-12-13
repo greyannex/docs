@@ -1,0 +1,35 @@
+name: IndexNow ping
+
+# After each successful GitHub Pages build, tell Bing (and other IndexNow
+# engines) which URLs exist, so new and updated pages get crawled quickly.
+# Google does not use IndexNow; it reads the sitemap through Search Console.
+
+on:
+  page_build:
+  workflow_dispatch:
+
+jobs:
+  ping:
+    if: github.event_name == 'workflow_dispatch' || github.event.build.status == 'built'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for the CDN to serve the new build
+        run: sleep 60
+      - name: Submit sitemap URLs to IndexNow
+        env:
+          KEY: 60933a309444adb5a1a7d9edfcbb40f4
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          key = os.environ["KEY"]
+          host = "greyannex.com"
+          xml = urllib.request.urlopen(f"https://{host}/sitemap.xml", timeout=30).read().decode()
+          urls = re.findall(r"<loc>(.*?)</loc>", xml)
+          body = json.dumps({"host": host, "key": key,
+                             "keyLocation": f"https://{host}/{key}.txt",
+                             "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print("IndexNow status", r.status, "for", len(urls), "URLs")
+          PY
