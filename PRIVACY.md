@@ -5,7 +5,7 @@
 
 Our apps run entirely on Atlassian's Forge platform. They keep their data in your Atlassian site's app storage and send nothing to us or to anyone else. We cannot see your data.
 
-This policy covers the eight apps Grey Annex publishes on the Atlassian Marketplace: Mermaid Diagram Studio, Markdown Tree Studio, Label Governance, Alert Dispatch Studio, CSV & JSON Table Studio, Glossary & Acronym Dictionary, the License Seat Optimizer (Inactive User Auditor), and the Rich Text Notes, Links & Countdown Gadget. It does not cover Atlassian's own products, which are governed by [Atlassian's Privacy Policy](https://www.atlassian.com/legal/privacy-policy). It also does not cover outside services you set up to send webhooks to Alert Dispatch Studio.
+This policy covers the apps Grey Annex publishes on the Atlassian Marketplace: Mermaid Diagram Studio, Markdown Tree Studio, Label Governance, Alert Dispatch Studio, CSV & JSON Table Studio, Glossary & Acronym Dictionary, the License Seat Optimizer (Inactive User Auditor), the Rich Text Notes, Links & Countdown Gadget, Docs-as-Code Sync, and Team Calendar & Leave Planner. It does not cover Atlassian's own products, which are governed by [Atlassian's Privacy Policy](https://www.atlassian.com/legal/privacy-policy). It also does not cover outside services you set up to send webhooks to Alert Dispatch Studio.
 
 ## What each app stores
 
@@ -22,6 +22,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | License Seat Optimizer | Your seat cost, dormancy threshold, and the totals of the last audit (user counts, dormant count, savings). The user list from your CSV is read in your browser and is not stored. | Your "never flag" list and column preferences. |
 | Rich Text Notes, Links & Countdown Gadget | The text, links or countdown settings of each gadget, the last 5 saved versions of each gadget with the time each was saved, and the ID of the dashboard it was last saved on. No author or account is recorded. | Your unsaved draft. |
 | Docs-as-Code Sync | Up to 10 sync targets (space, parent page, settings); a hash of each sync token, never the token itself; which repository file maps to which page; a marker on each synced page (repository, path, commit and time); which sync run is in progress and the Markdown files of a sync in progress, deleted when it ends or after 24 hours; and the last 50 sync results. | Your unsaved target form. |
+| Team Calendar & Leave Planner | For each space: calendar names, colours and event types; events you add, including any names typed into them (in **Who**, the title or notes); repeating events; per calendar, the months that hold events, a count of events per type and up to 200 recent names typed into **Who** (for suggestions); records of finished import batches; and the display options of each calendar macro. No author or account is recorded. | Your view, week start and filters; your unsaved event; and how far an unfinished import got. |
 
 **Alert Dispatch Studio:** the app does not store a delivery's content. It does copy the summary, and up to 20,000 characters of the payload, into the Jira issue it creates. That issue then follows your Jira site's own permissions and retention.
 
@@ -47,6 +48,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 - Alert Dispatch Studio keeps its 50 most recent delivery results. Duplicate-check fingerprints expire after your dedupe window.
 - The License Seat Optimizer keeps only the totals of its most recent audit.
 - Import and export job records stay until the app is uninstalled.
+- Team Calendar & Leave Planner keeps calendars and events until someone deletes them or a space admin deletes the calendar; it keeps records of the 40 most recent import batches per calendar.
 - When you uninstall an app, Atlassian soft-deletes its app storage, then destroys it under Atlassian's data retention policy. If you reinstall within 21 days, Atlassian support can relink the earlier data ([Forge data lifecycle](https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/)). To clear browser drafts, clear your browser's site data.
 
 ## Permissions each app requests
@@ -62,6 +64,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | License Seat Optimizer | `storage:app` |
 | Rich Text Notes, Links & Countdown Gadget | `storage:app`, `read:jira-work` |
 | Docs-as-Code Sync | `storage:app`, `read:page:confluence`, `write:page:confluence`, `read:space:confluence` |
+| Team Calendar & Leave Planner | `storage:app`, `read:space:confluence`, `read:page:confluence` |
 
 Each app's user guide explains why it needs each scope.
 
