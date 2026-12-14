@@ -67,7 +67,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | Rich Text Notes, Links & Countdown Gadget | `storage:app`, `read:jira-work` |
 | Docs-as-Code Sync | `storage:app`, `read:page:confluence`, `write:page:confluence`, `read:space:confluence` |
 | Team Calendar & Leave Planner | `storage:app`, `read:space:confluence`, `read:page:confluence` |
-| Table Grid Field | `storage:app`, `read:jira-work` |
+| Table Grid Field | `storage:app`, `read:jira-work`, `read:custom-field-contextual-configuration:jira` |
 
 Each app's user guide explains why it needs each scope.
 
