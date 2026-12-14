@@ -73,7 +73,7 @@ The **Table Grid Field** panel on a work item shows every Table Grid Field on it
 - **Copy as table**: copies the table so it pastes as a table into Confluence, email or a spreadsheet.
 - **Export CSV**: downloads the table as a CSV file. Cells that start with `=`, `+`, `-` or `@` are neutralised, so a spreadsheet won't run them as formulas.
 
-The panel is read-only; edit the table in the field. A work item with no tables shows one short line, `No tables on this work item yet.`
+The panel is read-only; edit the table in the field. Jira doesn't add the panel to every work item: open it from the work item's **Apps** menu. A work item with no tables shows one short line, `No tables on this work item yet.`
 
 ## Searching with JQL
 
@@ -81,11 +81,11 @@ Each Table Grid Field can be searched by three properties:
 
 | Property | What it holds | Example |
 | --- | --- | --- |
-| `Rows` | Number of rows | `"Parts".Rows > 0` |
-| `Total` | Sum of the total column | `"Parts".Total >= 100` |
-| `Text` | Every text and drop-down cell | `"Parts".Text ~ "valve"` |
+| `Rows` | Number of rows | `"Parts.Rows" > 0` |
+| `Total` | Sum of the total column | `"Parts.Total" >= 100` |
+| `Text` | Every text and drop-down cell | `"Parts.Text" ~ "valve"` |
 
-Replace `Parts` with your field's name.
+Replace `Parts` with your field's name. The property goes inside the quotes: `"Parts".Rows` is an error. A name without spaces needs no quotes, as in `Parts.Rows > 0`.
 
 ## Where Jira shows only a summary
 
@@ -133,13 +133,16 @@ Jira saves the field's value itself, not the app, so a lapsed licence can't stop
 | Scope | Why |
 | --- | --- |
 | `storage:app` | Keep the column templates Jira admins save. |
-| `read:jira-work` | Read the work item's Table Grid Fields for the panel, and check that you are a Jira admin before a template is saved or deleted. |
+| `read:jira-work` | Read the work item's Table Grid Fields for the panel; check that you are a Jira admin before a template is saved or deleted; and check that you can see the work item or project before the field's columns are read. |
+| `read:custom-field-contextual-configuration:jira` | Read the columns a Jira admin set up for the field, so the table can be filled in on create, edit, transition and request forms. Jira lets only admins and the field's own app read them, so the app reads them itself, after the check above. Nothing is stored. |
 
 ## FAQ
 
 **Is my table sent anywhere?** No. The table is stored in the Jira field on your site, and the app makes no outbound calls. The app's own storage holds only column templates.
 
-**Who can see a table?** Anyone who can see the field on the work item or request, following your Jira permissions.
+**Who can see a table?** Anyone who can see the field on the work item or request, following your Jira permissions. Customers can fill it in on the portal request form when the field is on the request type.
+
+**Can Jira Automation copy a table?** Not with the field list: Automation's **Edit work item** action doesn't list this field, so a rule can't copy it from one work item to another that way.
 
 **Does it match dark mode?** Yes. It uses Jira's own colours and font in light and dark themes.
 
