@@ -5,6 +5,8 @@
 
 One gadget shows one of three things on a Jira dashboard: a formatted note, a set of quick links, or a countdown to a date or to a project's next release.
 
+![Rich Text Notes, Links & Countdown Gadget](./assets/dashboard_notes_prod_clean.png)
+
 ---
 
 ## Quick start
@@ -35,6 +37,8 @@ Anything else, including HTML, shows as plain text.
 **Links** may start with `https://`, `http://`, `mailto:` or `/` (a page on this Jira site). Anything else, such as `javascript:`, shows as text. Links never open inside the gadget: links to this Jira site open in the same window, others in a new tab.
 
 **Tasks:** people who can edit the dashboard can tick tasks straight from the dashboard. Everyone else sees the boxes but can't change them.
+
+**Images:** use **Image** in the toolbar to upload up to 6 PNG, JPEG, WebP or GIF images per note, with alt text and a size (**Small**, **Medium** or **Full width**). Images are resized in your browser on upload to at most 1,600 px and 150 KiB and stored inside Forge storage on your Jira site, with nothing loaded from the internet. SVG files and external image URLs are not supported. An image you remove from the note stays stored while one of the gadget's last 5 saved versions still uses it, so restoring that version brings the image back. Once no saved version uses it, its stored bytes are deleted on the next save.
 
 **Show until** (optional): after this date viewers see only one line, `This note expired on {date}`. Editors see that line above the note, so they can update or remove it.
 
@@ -74,8 +78,7 @@ A copied dashboard starts with the same content as the original. Its first save 
 ## Not supported
 
 - Raw HTML, embeds and frames.
-- Images, including images by URL.
-- Wallboard views.
+- Images by URL (external image hosts) or SVG files.
 - Custom CSS.
 
 ## Limits
@@ -87,18 +90,19 @@ A copied dashboard starts with the same content as the original. Its first save 
 | Link label / URL / description | 60 / 500 / 120 characters |
 | Countdown label | 80 characters |
 | Table size | 50 rows, 8 columns |
+| Images per note | 6 (PNG, JPEG, WebP, GIF; max 1,600 px, 150 KiB each) |
 | Saved versions | 5 |
 | Pasted content | 200,000 characters |
 
 ## Removing a gadget
 
-Removing a gadget from a dashboard leaves its content in the app's storage on your site, because Jira doesn't tell apps when a gadget is removed. Each leftover note is at most 20,000 characters plus its 5 saved versions. Uninstalling the app removes all of it.
+Removing a gadget from a dashboard leaves its content in the app's storage on your site, because Jira doesn't tell apps when a gadget is removed. Each leftover note is at most 20,000 characters plus its 5 saved versions and the images those versions use (up to 6 per version). Uninstalling the app removes all of it.
 
 ## Permissions
 
 | Scope | Why |
 | --- | --- |
-| `storage:app` | Save each gadget's content and its last 5 versions. |
+| `storage:app` | Save each gadget's content, its last 5 versions, and the images they use (up to 6 per version). |
 | `read:jira-work` | Check that you can edit the dashboard before saving, and read a project's versions for the release countdown. |
 
 ## FAQ

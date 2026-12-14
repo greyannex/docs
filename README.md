@@ -18,6 +18,7 @@ Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian F
 | Rich Text Notes, Links & Countdown Gadget | Jira | Formatted notes, quick links or a countdown on a Jira dashboard, with tasks, saved versions and no outside requests. | [Guide](./DASHBOARD_NOTES_GUIDE.md) | — |
 | Docs-as-Code Sync | Confluence | Publishes Markdown from Git to a Confluence page tree from your CI pipeline, skipping unchanged files and marking every synced page. | [Guide](./DOCS_AS_CODE_SYNC_GUIDE.md) | — |
 | Team Calendar & Leave Planner | Confluence | Shared leave, on-call and release calendars for each space, with a Who's away strip, repeating events, a page macro and .ics/.csv import and export. | [Guide](./TEAM_CALENDAR_GUIDE.md) | — |
+| Table Grid Field | Jira | A table field with your own columns, filled in on work items, create and transition screens and portal request forms, with totals, calculated columns, paste and CSV import, and JQL search. | [Guide](./TABLE_GRID_FIELD_GUIDE.md) | — |
 | User Macro Rebuilder | Confluence | Brings Data Center user macros to Cloud: paste the template as it is, see what Cloud can't run, preview it, insert it on pages, and find the pages that still use the old macro. | [Guide](./USER_MACRO_REBUILDER_GUIDE.md) | — |
 
 ## Screenshots
@@ -27,7 +28,7 @@ Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian F
 | ![Mermaid Diagram Studio](./assets/mermaid_prod_clean.png) | ![Markdown Tree Studio](./assets/markdown_tree_prod_clean.png) |
 | ![Label Governance](./assets/label_governance_prod_clean.png) | ![Alert Dispatch Studio](./assets/webhook_router_prod_clean.png) |
 | ![CSV & JSON Table Studio](./assets/table_studio_prod_clean.png) | ![Glossary & Acronym Dictionary](./assets/glossary_studio_prod_clean.png) |
-| ![License Seat Optimizer](./assets/seat_auditor_prod_clean.png) | |
+| ![License Seat Optimizer](./assets/seat_auditor_prod_clean.png) | ![Rich Text Notes, Links & Countdown Gadget](./assets/dashboard_notes_prod_clean.png) |
 
 ## How we handle your data
 
@@ -50,7 +51,7 @@ Each guide lists the app's permissions and why it needs them. The [Privacy Polic
 - [How to bulk rename, merge, or delete Jira Cloud labels safely](./atlassian-guides/bulk-rename-merge-jira-labels/)
 - [Mermaid diagrams in Confluence Cloud with zero outbound network access](./atlassian-guides/zero-egress-mermaid-diagrams-confluence/)
 - [Shopify script tags stop on March 1, 2027: how to check which apps on a store will break](./shopify-script-tags/)
-- [Which Shopify apps still load through script tags? A sample of 97 stores](./shopify-script-tags/which-apps-still-use-script-tags/)
+- [Which Shopify apps still load through script tags? 278 stores tracked to the March 1, 2027 cutoff](./shopify-script-tags/which-apps-still-use-script-tags/)
 - [Which AI crawlers do news sites block? 57 major publishers' robots.txt](./ai-crawlers/news-sites/)
 
 ## Policies and help

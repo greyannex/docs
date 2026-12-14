@@ -9,13 +9,13 @@
 
 ## Response targets
 
-These are targets, not a guaranteed service level.
+Our target for a first reply from a person is within 1 business day (Monday to Friday, US Eastern Time, excluding US public holidays). These are targets, not a guaranteed service level.
 
 | Severity | Examples | First reply from a person |
 | --- | --- | --- |
-| Critical | The app shows a red error for everyone, or you suspect a security problem. | Within 2 business days |
-| Major | A main feature fails: export, import, a label run, or webhook issue creation. | Within 3 business days |
-| General | Questions, documentation, feature requests. | Within 5 business days |
+| Critical | The app shows a red error for everyone, or you suspect a security problem. | Within 1 business day |
+| Major | A main feature fails: export, import, a label run, or webhook issue creation. | Within 1 business day |
+| General | Questions, documentation, feature requests. | Within 1 business day |
 
 ## What to include
 
@@ -39,3 +39,4 @@ Please don't include passwords, tokens (including your Alert Dispatch Studio tok
 - [CSV & JSON Table Studio](./CSV_JSON_TABLE_GUIDE.md)
 - [Glossary & Acronym Dictionary](./GLOSSARY_STUDIO_GUIDE.md)
 - [License Seat Optimizer](./INACTIVE_SEAT_AUDITOR_GUIDE.md)
+- [Rich Text Notes, Links & Countdown Gadget](./DASHBOARD_NOTES_GUIDE.md)
