@@ -18,6 +18,7 @@ Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian F
 | Rich Text Notes, Links & Countdown Gadget | Jira | Formatted notes, quick links or a countdown on a Jira dashboard, with tasks, saved versions and no outside requests. | [Guide](./DASHBOARD_NOTES_GUIDE.md) | — |
 | Docs-as-Code Sync | Confluence | Publishes Markdown from Git to a Confluence page tree from your CI pipeline, skipping unchanged files and marking every synced page. | [Guide](./DOCS_AS_CODE_SYNC_GUIDE.md) | — |
 | Team Calendar & Leave Planner | Confluence | Shared leave, on-call and release calendars for each space, with a Who's away strip, repeating events, a page macro and .ics/.csv import and export. | [Guide](./TEAM_CALENDAR_GUIDE.md) | — |
+| Table Grid Field | Jira | A table field with your own columns, filled in on work items, create and transition screens and portal request forms, with totals, calculated columns, paste and CSV import, and JQL search. | [Guide](./TABLE_GRID_FIELD_GUIDE.md) | — |
 
 ## Screenshots
 
