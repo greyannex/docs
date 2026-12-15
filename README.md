@@ -19,6 +19,7 @@ Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian F
 | Docs-as-Code Sync | Confluence | Publishes Markdown from Git to a Confluence page tree from your CI pipeline, skipping unchanged files and marking every synced page. | [Guide](./DOCS_AS_CODE_SYNC_GUIDE.md) | — |
 | Team Calendar & Leave Planner | Confluence | Shared leave, on-call and release calendars for each space, with a Who's away strip, repeating events, a page macro and .ics/.csv import and export. | [Guide](./TEAM_CALENDAR_GUIDE.md) | — |
 | Table Grid Field | Jira | A table field with your own columns, filled in on work items, create and transition screens and portal request forms, with totals, calculated columns, paste and CSV import, and JQL search. | [Guide](./TABLE_GRID_FIELD_GUIDE.md) | — |
+| Field Data Dictionary | Jira | One catalog of every custom field with last-used dates, screens and contexts, signals for unused and duplicate fields, and an owner, purpose and classification for each, exported as CSV or a Confluence table. Read-only: it never changes Jira. | [Guide](./FIELD_DATA_DICTIONARY_GUIDE.md) | — |
 | User Macro Rebuilder | Confluence | Brings Data Center user macros to Cloud: paste the template as it is, see what Cloud can't run, preview it, insert it on pages, and find the pages that still use the old macro. | [Guide](./USER_MACRO_REBUILDER_GUIDE.md) | — |
 
 ## Screenshots
