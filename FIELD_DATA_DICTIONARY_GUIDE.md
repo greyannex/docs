@@ -38,7 +38,7 @@ Only Jira administrators. Everyone else who opens the page sees `Only Jira admin
 
 Each row shows the field's name and id, its type, when it was last used, its screens and contexts, whether it is locked, its entry status and owner, and its signals.
 
-- **Search** matches the field's name or id, ignoring case.
+- **Search** matches the field's name, ignoring case, or its id: type `10042` or `customfield_10042`.
 - **Filter** by one signal. Each option shows how many fields have it.
 - **Sort** by name, last used, screens or contexts.
 
@@ -78,7 +78,7 @@ Choose a row to open its entry. Each entry has:
 
 - A **Retire by** date can't be in the past when you first set it. Once it has passed, the row shows `Retire date passed`. The app does nothing else: retiring the field is up to you.
 - **Two admins at once:** if someone else saved the entry while you had it open, **Save** says `Someone else changed this entry. Reload it to see their changes.` and keeps your text on screen.
-- **Unsaved changes** are kept in your browser. If you leave and come back, **Restore draft** brings them back. A successful save clears the draft.
+- **Unsaved changes** are kept in your browser. If you leave and come back, **Restore draft** brings them back. A successful save clears the draft, and **Cancel** throws it away.
 - An entry stays even if its field is deleted from Jira. The row shows `Not in last refresh`, and the entry is still exported.
 - Entries are kept by field id, so renaming a field in Jira keeps its entry.
 - A site can hold up to 10,000 entries.
