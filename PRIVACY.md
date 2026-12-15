@@ -5,7 +5,7 @@
 
 Our apps run entirely on Atlassian's Forge platform. They keep their data in your Atlassian site's app storage and send nothing to us or to anyone else. We cannot see your data.
 
-This policy covers the apps Grey Annex publishes on the Atlassian Marketplace: Mermaid Diagram Studio, Markdown Tree Studio, Bulk Label Governance, Alert Dispatch Studio, CSV & JSON Table Studio, Glossary & Acronym Dictionary, the License Seat Optimizer (Inactive User Auditor), the Rich Text Notes, Links & Countdown Gadget, Docs-as-Code Sync, Team Calendar & Leave Planner, and Table Grid Field. It does not cover Atlassian's own products, which are governed by [Atlassian's Privacy Policy](https://www.atlassian.com/legal/privacy-policy). It also does not cover outside services you set up to send webhooks to Alert Dispatch Studio.
+This policy covers the apps Grey Annex publishes on the Atlassian Marketplace: Mermaid Diagram Studio, Markdown Tree Studio, Bulk Label Governance, Alert Dispatch Studio, CSV & JSON Table Studio, Glossary & Acronym Dictionary, the License Seat Optimizer (Inactive User Auditor), the Rich Text Notes, Links & Countdown Gadget, Docs-as-Code Sync, Team Calendar & Leave Planner, Table Grid Field, and Field Data Dictionary. It does not cover Atlassian's own products, which are governed by [Atlassian's Privacy Policy](https://www.atlassian.com/legal/privacy-policy). It also does not cover outside services you set up to send webhooks to Alert Dispatch Studio.
 
 ## What each app stores
 
@@ -24,6 +24,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | Docs-as-Code Sync | Up to 10 sync targets (space, parent page, settings); a hash of each sync token, never the token itself; which repository file maps to which page; a marker on each synced page (repository, path, commit and time); which sync run is in progress and the Markdown files of a sync in progress, deleted when it ends or after 24 hours; and the last 50 sync results. | Your unsaved target form. |
 | Team Calendar & Leave Planner | For each space: calendar names, colours and event types; events you add, including any names typed into them (in **Who**, the title or notes); repeating events; per calendar, the months that hold events, a count of events per type and up to 200 recent names typed into **Who** (for suggestions); records of finished import batches; and the display options of each calendar macro. No author or account is recorded. | Your view, week start and filters; your unsaved event; and how far an unfinished import got. |
 | Table Grid Field | Only column templates saved by Jira admins: each template's name, columns (names, types, options and defaults) and row limit. The tables themselves are stored by Jira in the work item's field, not by the app. No author or account is recorded. | Your unsaved table. |
+| Field Data Dictionary | A catalog of custom field names, types and usage counts read from Jira (each field's id, last-used date, screen and context counts, and whether it is locked); the progress of the current catalog refresh, and the pages read so far, deleted when the refresh ends; the dictionary entries you write (description, owner as typed, classification, allowed-values note, links, status and retire-by date) with the time each was last saved; and Your settings (unused-after days and the many-contexts threshold). No author or account is recorded. | Your unsaved entry, and your last search, filter and sort. |
 
 **Alert Dispatch Studio:** the app does not store a delivery's content. It does copy the summary, and up to 20,000 characters of the payload, into the Jira issue it creates. That issue then follows your Jira site's own permissions and retention.
 
@@ -51,6 +52,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 - Import and export job records stay until the app is uninstalled.
 - Team Calendar & Leave Planner keeps calendars and events until someone deletes them or a space admin deletes the calendar; it keeps records of the 40 most recent import batches per calendar.
 - Table Grid Field keeps column templates until a Jira admin deletes them. Tables live in Jira fields and follow your Jira site's own retention.
+- Field Data Dictionary keeps its catalog, entries and settings until the app is uninstalled. An entry stays even after its field is deleted from Jira, so it can still be exported.
 - When you uninstall an app, Atlassian soft-deletes its app storage, then destroys it under Atlassian's data retention policy. If you reinstall within 21 days, Atlassian support can relink the earlier data ([Forge data lifecycle](https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/)). To clear browser drafts, clear your browser's site data.
 
 ## Permissions each app requests
@@ -68,6 +70,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 | Docs-as-Code Sync | `storage:app`, `read:page:confluence`, `write:page:confluence`, `read:space:confluence` |
 | Team Calendar & Leave Planner | `storage:app`, `read:space:confluence`, `read:page:confluence` |
 | Table Grid Field | `storage:app`, `read:jira-work`, `read:custom-field-contextual-configuration:jira` |
+| Field Data Dictionary | `storage:app`, `read:jira-work` |
 
 Each app's user guide explains why it needs each scope.
 
