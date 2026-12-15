@@ -5,6 +5,8 @@
 
 Table Grid Field adds a field type to Jira: a table with columns you choose, filled in on work items and on customer request forms. The table is saved in the field itself, so it travels with the work item in search, export and the REST API.
 
+![Table Grid Field on a Jira work item create screen](./assets/table_grid_field_prod_clean.png)
+
 ---
 
 ## Quick start

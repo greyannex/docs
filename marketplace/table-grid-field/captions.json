@@ -1,0 +1,23 @@
+[
+  {
+    "file": "highlight-1.png",
+    "cropped": "highlight-1-cropped.png",
+    "title": "A table that is a real field",
+    "summary": "Add structured tables directly to create, edit and transition screens like any other Jira field, with keyboard navigation, undo and CSV import.",
+    "caption": "Editing an Order lines table inside a Jira work item, with calculated line totals and live size meter."
+  },
+  {
+    "file": "highlight-2.png",
+    "cropped": "highlight-2-cropped.png",
+    "title": "Configure columns once, reuse everywhere",
+    "summary": "Define text, number, date, checkbox, drop-down and calculated columns per field context, preview live, and save reusable site templates.",
+    "caption": "Configuring column types, defaults and calculated totals with a live sample grid and reusable templates."
+  },
+  {
+    "file": "highlight-3.png",
+    "cropped": "highlight-3-cropped.png",
+    "title": "Totals, line calculations and JQL search",
+    "summary": "Calculate row formulas automatically, roll up a column total for JQL queries, view every table on the work item panel, and export safe CSV.",
+    "caption": "The Table Grid Field work item panel in dark theme showing full tables, column totals, Copy as table and formula-safe CSV export."
+  }
+]
