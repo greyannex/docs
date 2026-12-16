@@ -142,7 +142,7 @@ Jira saves the field's value itself, not the app, so a lapsed licence can't stop
 
 **Is my table sent anywhere?** No. The table is stored in the Jira field on your site, and the app makes no outbound calls. The app's own storage holds only column templates.
 
-**Who can see a table?** Anyone who can see the field on the work item or request, following your Jira permissions. Customers can fill it in on the portal request form when the field is on the request type.
+**Who can see a table?** Anyone who can see the field on the work item or request, following your Jira permissions. Customers can fill it in on the portal request form when the field is on the request type; Jira admins should keep **Service project customer – portal access** in the service project's **Browse projects** permission scheme so portal customers can open the field's column setup.
 
 **Can Jira Automation copy a table?** Not with the field list: Automation's **Edit work item** action doesn't list this field, so a rule can't copy it from one work item to another that way.
 
