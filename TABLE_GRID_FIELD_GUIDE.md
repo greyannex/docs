@@ -5,6 +5,8 @@
 
 Table Grid Field adds a field type to Jira: a table with columns you choose, filled in on work items and on customer request forms. The table is saved in the field itself, so it travels with the work item in search, export and the REST API.
 
+![Table Grid Field on a Jira work item create screen](./assets/table_grid_field_prod_clean.png)
+
 ---
 
 ## Quick start
@@ -140,7 +142,7 @@ Jira saves the field's value itself, not the app, so a lapsed licence can't stop
 
 **Is my table sent anywhere?** No. The table is stored in the Jira field on your site, and the app makes no outbound calls. The app's own storage holds only column templates.
 
-**Who can see a table?** Anyone who can see the field on the work item or request, following your Jira permissions. Customers can fill it in on the portal request form when the field is on the request type.
+**Who can see a table?** Anyone who can see the field on the work item or request, following your Jira permissions. Customers can fill it in on the portal request form when the field is on the request type; Jira admins should keep **Service project customer – portal access** in the service project's **Browse projects** permission scheme so portal customers can open the field's column setup.
 
 **Can Jira Automation copy a table?** Not with the field list: Automation's **Edit work item** action doesn't list this field, so a rule can't copy it from one work item to another that way.
 
