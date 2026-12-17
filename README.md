@@ -20,6 +20,7 @@ Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian F
 | Team Calendar & Leave Planner | Confluence | Shared leave, on-call and release calendars for each space, with a Who's away strip, repeating events, a page macro and .ics/.csv import and export. | [Guide](./TEAM_CALENDAR_GUIDE.md) | — |
 | Table Grid Field | Jira | A table field with your own columns, filled in on work items, create and transition screens and portal request forms, with totals, calculated columns, paste and CSV import, and JQL search. | [Guide](./TABLE_GRID_FIELD_GUIDE.md) | — |
 | Field Data Dictionary | Jira | One catalog of every custom field with last-used dates, screens and contexts, signals for unused and duplicate fields, and an owner, purpose and classification for each, exported as CSV or a Confluence table. Read-only: it never changes Jira. | [Guide](./FIELD_DATA_DICTIONARY_GUIDE.md) | — |
+| Page Accessibility Checker (WCAG) | Confluence | Checks every page in a space against automated WCAG 2.1 AA checks (alt text, headings, tables, lists typed by hand, link text, contrast, titles, videos), says how to fix each finding, and keeps a dated report with accepted exceptions to download as CSV or an evidence page. Read-only: it never changes your pages. | [Guide](./PAGE_ACCESSIBILITY_CHECKER_GUIDE.md) | — |
 
 ## Screenshots
 
