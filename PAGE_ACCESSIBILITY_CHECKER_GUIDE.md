@@ -3,7 +3,7 @@
 **Works in:** Confluence Cloud
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. There is no remote server and no outside file of any kind: no fonts, scripts or images are loaded from the internet.
 
-Page Accessibility Checker (WCAG) is a space page that checks every current Confluence page in a space against nine automated checks from WCAG 2.1 Level AA. It lists what fails, says how to fix each one in the Confluence editor, and keeps a dated report that space admins can download as evidence, with the findings you accepted and why. Anyone who can view the space can check a single page before it goes out.
+Page Accessibility Checker (WCAG) is a space page that checks the current Confluence pages in a space against nine automated checks from WCAG 2.1 Level AA: every page the space admin running the scan can open, up to 5,000, except pages you exclude. It lists what fails, says how to fix each one in the Confluence editor, and keeps a dated report that space admins can download as evidence, with the findings you accepted and why. Anyone who can view the space can check a single published page at any time.
 
 **What it never does:** it never changes your pages. It has no permission to edit Confluence content, and every call it makes to Confluence only reads. It also does not claim that a page or a space conforms to WCAG: automated checks find only some accessibility problems (see [What automated checks cannot find](#what-automated-checks-cannot-find)).
 
@@ -25,7 +25,7 @@ Access is checked with Confluence each time you use the page; the app keeps no l
 4. Fix the pages in the Confluence editor, then scan again. The summary shows how many findings were fixed and how many are new since the last scan.
 5. Choose **Download evidence report** to keep a dated copy.
 
-To check one page before you publish it, paste its link or its id into **Page link or id** and choose **Check page**. Nothing is stored. The published version is checked, so publish a draft first and then check it.
+To check one page, paste its link or its id into **Page link or id** and choose **Check page**. Nothing is stored. Only the published version of a page is checked: changes in an unpublished draft are not seen until they are published.
 
 ## What each check finds and how to fix it
 
@@ -37,7 +37,7 @@ To check one page before you publish it, paste its link or its id into **Page li
 | **C4 Table headers** | 1.3.1 (A) | a table with at least 2 rows and 2 columns has no header cell in its first row or first column | Select the first row, choose **Header row**. |
 | **C5 Lists typed by hand** | 1.3.1 (A) | 2 or more paragraphs in a row start with `- `, `* `, `• `, `· ` or a number followed by `.` or `)` | Turn these lines into a bulleted or numbered list. |
 | **C6 Link text** | 2.4.4 Link Purpose (In Context) (A) | the link text is a web address, or is `click here`, `here`, `read more`, `more`, `learn more`, `link`, `this link`, `this`, `details`, `go`, or a phrase your space admin added | Replace the link text with words that say where it goes. |
-| **C7 Text contrast** | 1.4.3 Contrast (Minimum) (AA) | coloured text has a contrast ratio below 4.5:1 against its background, or below 3:1 inside a heading of level 1 to 3 | Use a darker text colour or a lighter background. |
+| **C7 Text contrast** | 1.4.3 Contrast (Minimum) (AA) | coloured text has a contrast ratio below 4.5:1 against its background. Headings are held to 4.5:1 too, because WCAG's lower 3:1 threshold depends on the size text is shown at, not on its heading level | Use a darker text colour or a lighter background. |
 | **C8 Page title** | 2.4.2 Page Titled (A) | the title is shorter than 3 characters, starts with `Copy of `, or is `Untitled`, `New page`, `Page` or `Draft` | Give the page a title that says what it is about. |
 | **C9 Video captions** (review) | 1.2.2 Captions (Prerecorded) (A) | the page has an embedded video | Check this video has captions. |
 
@@ -141,7 +141,7 @@ A knowledge base linked to a Jira Service Management help center is a Confluence
 - Fixing pages. The app only reads; you fix each page in the Confluence editor.
 - Scheduled scans. Scans run while a space admin has the page open.
 - Attachments (PDF, Office files), page templates, blog posts, whiteboards, databases, comments and archived pages.
-- Unpublished drafts. Publish the page, then check it.
+- Unpublished drafts. Only the published version of a page is checked.
 - Contrast in the dark theme.
 
 ## Licence
