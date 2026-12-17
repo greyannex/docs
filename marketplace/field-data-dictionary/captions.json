@@ -1,0 +1,23 @@
+[
+  {
+    "file": "highlight-1.png",
+    "cropped": "highlight-1-cropped.png",
+    "title": "One catalog of every custom field",
+    "summary": "See type, last-used date, screen count, contexts and locked state for every custom field in one searchable, sortable catalog.",
+    "caption": "Catalog view showing custom fields with last-used dates, screen and context counts, entry status, owner and governance signals."
+  },
+  {
+    "file": "highlight-2.png",
+    "cropped": "highlight-2-cropped.png",
+    "title": "Signals for unused and duplicate fields",
+    "summary": "Surface unused, untracked, unscreened, many-context, duplicate-name, unowned and undocumented fields automatically with live filter counts.",
+    "caption": "Filtering the catalog by signal to isolate fields needing cleanup or documentation, with live counts per signal."
+  },
+  {
+    "file": "highlight-3.png",
+    "cropped": "highlight-3-cropped.png",
+    "title": "Owner, purpose and classification per field",
+    "summary": "Document each field's description, owner, data classification, allowed values, reference links and lifecycle status, then export CSV or copy for Confluence.",
+    "caption": "Editing a field dictionary entry in dark theme with description, typed owner, classification, allowed values, status and reference links."
+  }
+]

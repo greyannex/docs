@@ -7,6 +7,8 @@ Field Data Dictionary is a Jira admin page that lists every custom field on your
 
 **What it never does:** it never changes Jira. It doesn't delete, merge, rename or edit fields, contexts or screens. Every call it makes to Jira only reads.
 
+![Field Data Dictionary in Jira Cloud](./assets/field_data_dictionary_prod_clean.png)
+
 ---
 
 ## Who can use it
