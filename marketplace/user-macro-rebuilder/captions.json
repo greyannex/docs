@@ -1,0 +1,23 @@
+[
+  {
+    "file": "highlight-1.png",
+    "cropped": "highlight-1-cropped.png",
+    "title": "Paste a Data Center user macro as it is",
+    "summary": "Paste the template from Data Center. Its parameters are read, anything Cloud can't run is listed with a fix, and a live preview shows the result.",
+    "caption": "Importing a Data Center user macro: its three parameters, no problems found, and the preview editors and readers will see."
+  },
+  {
+    "file": "highlight-2.png",
+    "cropped": "highlight-2-cropped.png",
+    "title": "Editors fill in a form, not code",
+    "summary": "Editors insert the macro, pick it by name and fill in its parameters. Required values are checked before saving, and the preview shows the result.",
+    "caption": "The macro's settings on a page: a rebuilt macro chosen, its parameters filled in, and its preview."
+  },
+  {
+    "file": "highlight-3.png",
+    "cropped": "highlight-3-cropped.png",
+    "title": "Find every page that still uses the old macro",
+    "summary": "Scan all spaces, or the ones you choose, for pages that hold a macro, then export the list to plan the move.",
+    "caption": "A usage scan of two spaces for two old macros, with how often each page uses them, in the dark theme."
+  }
+]
