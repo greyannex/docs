@@ -1,6 +1,6 @@
 # Privacy Policy — Grey Annex
 
-**Effective:** November 23, 2026
+**Effective:** December 18, 2026
 **Publisher:** Grey Annex
 
 Our apps run entirely on Atlassian's Forge platform. They keep their data in your Atlassian site's app storage and send nothing to us or to anyone else. We cannot see your data.
@@ -9,7 +9,7 @@ This policy covers the apps Grey Annex publishes on the Atlassian Marketplace: M
 
 ## What each app stores
 
-Each app keeps only what it needs, in the Forge app storage of the site where it is installed. Some apps also keep an unsaved draft or preferences in your own browser's local storage; these never leave your device.
+Each app keeps only what it needs, in the Forge app storage of the site where it is installed. Some apps also keep an unsaved draft, preferences, or a small usage count in your own browser's local storage; these never leave your device. The count lets an app ask once, after real use, whether you would like to review it on the Marketplace, and never ask again.
 
 | App | Stored in app storage | Kept only in your browser |
 | --- | --- | --- |
