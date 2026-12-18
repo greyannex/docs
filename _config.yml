@@ -1,5 +1,5 @@
-title: Grey Annex — Atlassian Forge Apps for Jira & Confluence
-description: Zero-egress Atlassian Forge apps for Jira Cloud and Confluence Cloud — Mermaid diagrams, Markdown trees, bulk label governance, CSV/JSON tables, and glossaries.
+title: Grey Annex
+description: Small Jira Cloud and Confluence Cloud apps, each built for one job. Diagrams, Markdown import, label clean-up, CSV tables, a glossary, unused seats and alerts.
 url: https://greyannex.com
 plugins:
   - jekyll-sitemap

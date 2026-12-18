@@ -1,11 +1,23 @@
+---
+title: "Inactive User & License Seat Optimizer: find unused Jira and Confluence seats"
+description: "Upload the user export from your Atlassian admin site to see who has stopped signing in and what their seats cost. Names and emails are never stored."
+---
+
 # Inactive User & License Seat Optimizer — User Guide
 
-**Works in:** Jira (admin page — primary/required product), plus optional Confluence on the same site (General configuration, enabled in Cross-Product App release `v3.2.0+` by connecting Confluence under *admin.atlassian.com → Apps → Connected apps → Connections*; initial `v2.0.0` installations run standalone in Jira)
-**Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Your user list is read in your browser and never stored.
+**See which Jira and Confluence seats nobody uses, before you renew.** Upload the user export from your Atlassian admin site. The app lists people who haven't been active for as long as you choose, and what their seats cost.
 
-Inactive User & License Seat Optimizer finds users who haven't been active for a set number of days and estimates what removing their seats would save. It works from the user export that org admins download from admin.atlassian.com. **It never deactivates anyone:** you act on its list yourself in admin.atlassian.com.
+- No API token and no browser extension
+- Names and emails are read in your browser and never stored
+- It never removes anyone: you act on the list yourself
+
+[View Inactive User & License Seat Optimizer on Atlassian Marketplace](https://marketplace.atlassian.com/apps/1585311534). No charge for up to 10 users, then $0.59 per user a month.
 
 ![Inactive User & License Seat Optimizer](./assets/seat_auditor_prod_clean.png)
+
+**Works in:** Jira, and Confluence once an admin connects it ([how](#use-it-in-confluence)). For admins.
+
+**Check new starters.** Someone who was just added and hasn't signed in yet also shows as never active. The app runs on Atlassian's own servers with no outbound network access, so it can't send anything to outside ones.
 
 ---
 
@@ -39,6 +51,10 @@ Only your seat cost, your threshold, and the totals of the last audit: user coun
 | Users shown on screen | 1,000 |
 | Dormancy threshold | 14 to 3,650 days |
 | "Never flag" entries | 500 |
+
+## Use it in Confluence
+
+The app works in Jira as soon as it's installed. To add it to Confluence on the same site, an admin opens **admin.atlassian.com → Apps → Connected apps → Connections** and connects Confluence. Very early installs (version 2.0.0) need updating first.
 
 ## Permissions
 

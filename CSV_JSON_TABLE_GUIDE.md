@@ -1,17 +1,23 @@
 ---
-title: "CSV & JSON Table Studio — Confluence & Jira Forge App Guide"
-description: "Zero-egress Atlassian Forge app turning CSV or JSON into sortable, filterable tables with numeric Sum/Avg summaries and formula-safe CSV export."
+title: "CSV & JSON Table Studio: turn an export into a Confluence table"
+description: "Paste or import CSV or JSON and get a table on the page that people can sort, filter and export. Sums and averages under number columns."
 ---
 
 # CSV & JSON Table Studio — User Guide
 
-**Works in:** Confluence (macro — primary/required product), plus optional Jira on the same site (issue panel, enabled in Cross-Product App release `v3.2.0+` by connecting Jira under *admin.atlassian.com → Apps → Connected apps → Connections*; initial `v2.0.0` installations run standalone in Confluence)
-**Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Data is parsed in your browser and saved in Forge storage on your own site.
-**Atlassian Marketplace:** [View and install CSV & JSON Table Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3191391252)
+**Put the export on the page, not a picture of it.** Paste or import a CSV file or a JSON list and get a table people can sort, filter and download.
 
-Table Studio turns pasted or imported CSV or JSON into a sortable, filterable table, with Sum and Avg shown under numeric columns. Everyone who views the page or issue sees the same saved table.
+- Sum and average under number columns
+- One saved view for everyone who opens the page
+- Export just the rows you filtered
+
+[View CSV & JSON Table Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3191391252). No charge for up to 10 users, then $0.49 per user a month.
 
 ![CSV & JSON Table Studio](./assets/table_studio_prod_clean.png)
+
+**Works in:** Confluence, and Jira once an admin connects it ([how](#use-it-in-jira)).
+
+Your data is saved on your own Atlassian site. The app runs on Atlassian's own servers with no outbound network access, so it can't send anything to outside ones.
 
 ---
 
@@ -46,6 +52,12 @@ Anyone who can see the page or issue can view the table. Saving needs permission
 | Rows shown on screen at once | 500 (filter to find others; Export CSV includes every matching row) |
 | Stored table size | about 240 KB, Forge's per-item limit |
 
+**Public pages:** People who aren't signed in, such as visitors on a public link, can't see the app's content on a page yet.
+
+## Use it in Jira
+
+The app works in Confluence as soon as it's installed. To add it to Jira on the same site, an admin opens **admin.atlassian.com → Apps → Connected apps → Connections** and connects Jira. Issues then have a **CSV & JSON Table Studio** panel. Very early installs (version 2.0.0) need updating first.
+
 ## Permissions
 
 | Scope | Why |
@@ -70,7 +82,7 @@ Anyone who can see the page or issue can view the table. Saving needs permission
       "operatingSystem": "Atlassian Confluence Cloud, Atlassian Jira Cloud",
       "url": "https://greyannex.com/CSV_JSON_TABLE_GUIDE.html",
       "installUrl": "https://marketplace.atlassian.com/apps/3191391252",
-      "description": "Zero-egress Atlassian Forge app turning pasted or imported CSV or JSON into sortable, filterable tables with numeric Sum and Avg summaries and spreadsheet formula protection.",
+      "description": "Paste or import CSV or JSON and get a table on the page that people can sort, filter and export. Sums and averages under number columns.",
       "publisher": {
         "@type": "Organization",
         "name": "Grey Annex",

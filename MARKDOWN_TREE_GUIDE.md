@@ -1,21 +1,23 @@
 ---
-title: "Markdown Tree Studio — Confluence Cloud Forge App Guide"
-description: "Zero-egress Atlassian Forge app to import Markdown folders as Confluence page trees, export page trees as Markdown zip archives, and render live Markdown macros."
+title: "Markdown Tree Studio: import a folder of Markdown into Confluence"
+description: "Turn a folder of Markdown files into a Confluence page tree, export pages back to Markdown, and show Markdown on any page. Preview before anything is created."
 ---
 
 # Markdown Tree Studio — User Guide
 
-**Works in:** Confluence (page macro, and a space page for import and export)
-**Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Files are read in your browser and pages are created through Confluence's own API.
-**Atlassian Marketplace:** [View and install Markdown Tree Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919)
+**Move a folder of Markdown into Confluence without copying pages one at a time.** Choose the folder, check the page tree it will make, and create every page in one go.
 
-Markdown Tree Studio does three things:
+- **Import** a folder: folders become parent pages, and pages you already have are never overwritten
+- **Export** a page and everything under it as a `.zip` of Markdown files
+- **Show Markdown** on any page with a macro
 
-- **Import** a folder of Markdown files as Confluence pages, keeping the folder structure as the page tree.
-- **Export** a Confluence page and everything under it as a `.zip` of Markdown files.
-- **Show live Markdown** on any page with the Markdown macro.
+[View Markdown Tree Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919). No charge for up to 10 users, then $0.39 per user a month.
 
 ![Markdown Tree Studio](./assets/markdown_tree_prod_clean.png)
+
+**Works in:** Confluence.
+
+Files are read in your browser, and pages are created with your own Confluence permissions. The app runs on Atlassian's own servers with no outbound network access, so it can't send anything to outside ones.
 
 ---
 
@@ -79,6 +81,8 @@ Edit a page, type `/`, and choose **Markdown Tree Studio**. Click **Edit Markdow
 | Pages per export | 500 |
 | Macro content | 100,000 characters |
 
+**Public pages:** People who aren't signed in, such as visitors on a public link, can't see the app's content on a page yet.
+
 ## Permissions
 
 | Scope | Why |
@@ -106,7 +110,7 @@ You can only import into spaces where you can create pages, because the app acts
       "operatingSystem": "Atlassian Confluence Cloud",
       "url": "https://greyannex.com/MARKDOWN_TREE_GUIDE.html",
       "installUrl": "https://marketplace.atlassian.com/apps/888871919",
-      "description": "Zero-egress Atlassian Forge app to import a folder of Markdown files as a Confluence page tree, export a page tree as a Markdown zip archive, and show live Markdown in a macro.",
+      "description": "Turn a folder of Markdown files into a Confluence page tree, export pages back to Markdown, and show Markdown on any page. Preview before anything is created.",
       "publisher": {
         "@type": "Organization",
         "name": "Grey Annex",
