@@ -7,6 +7,8 @@ Page Accessibility Checker (WCAG) is a space page that checks the current Conflu
 
 **What it never does:** it never changes your pages. It has no permission to edit Confluence content, and every call it makes to Confluence only reads. It also does not claim that a page or a space conforms to WCAG: automated checks find only some accessibility problems (see [What automated checks cannot find](#what-automated-checks-cannot-find)).
 
+![Page Accessibility Checker (WCAG) in Confluence Cloud](./assets/page_accessibility_checker_prod_clean.png)
+
 ---
 
 ## Who can use it
@@ -37,7 +39,7 @@ To check one page, paste its link or its id into **Page link or id** and choose 
 | **C4 Table headers** | 1.3.1 (A) | a table with at least 2 rows and 2 columns has no header cell in its first row or first column | Select the first row, choose **Header row**. |
 | **C5 Lists typed by hand** | 1.3.1 (A) | 2 or more paragraphs in a row start with `- `, `* `, `• `, `· ` or a number followed by `.` or `)` | Turn these lines into a bulleted or numbered list. |
 | **C6 Link text** | 2.4.4 Link Purpose (In Context) (A) | the link text is a web address, or is `click here`, `here`, `read more`, `more`, `learn more`, `link`, `this link`, `this`, `details`, `go`, or a phrase your space admin added | Replace the link text with words that say where it goes. |
-| **C7 Text contrast** | 1.4.3 Contrast (Minimum) (AA) | coloured text has a contrast ratio below 4.5:1 against its background. Headings are held to 4.5:1 too, because WCAG's lower 3:1 threshold depends on the size text is shown at, not on its heading level | Use a darker text colour or a lighter background. |
+| **C7 Text contrast** | 1.4.3 Contrast (Minimum) (AA) | coloured text has a contrast ratio below 3:1 in Heading 1 (shown at 27px, meeting WCAG's large-text size) or below 4.5:1 in Headings 2 to 6 and body text | Use a darker text colour or a lighter background. |
 | **C8 Page title** | 2.4.2 Page Titled (A) | the title is shorter than 3 characters, starts with `Copy of `, or is `Untitled`, `New page`, `Page` or `Draft` | Give the page a title that says what it is about. |
 | **C9 Video captions** (review) | 1.2.2 Captions (Prerecorded) (A) | the page has an embedded video | Check this video has captions. |
 
@@ -65,7 +67,7 @@ Use the report as a list of things to fix, not as proof that a page is accessibl
 
 ## Running a scan
 
-**Scan this space** reads the space's current pages from Confluence, 10 at a time, and checks each one.
+**Scan this space** reads the space's current pages from Confluence, 50 at a time, and checks each one.
 
 - Only space admins can start, continue or cancel a scan.
 - The scan runs while the page is open. If you close the page part-way, the next time a space admin opens it the page shows **Continue scan**, which carries on from where it stopped.
