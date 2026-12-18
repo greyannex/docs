@@ -27,17 +27,19 @@
 - **Mermaid Diagram Studio** (Confluence Cloud macro + optional Jira Cloud issue panel) — Bundled Mermaid renderer with 25%–400% zoom, pan, full-screen, auto-detection of existing Mermaid code blocks, strict security mode, and 4x PNG / SVG export.
   - Guide: https://greyannex.com/MERMAID_STUDIO_GUIDE.html
   - Install: https://marketplace.atlassian.com/apps/3600170643
+- **Alert Dispatch Studio** (Jira Cloud admin page + Forge web trigger) — Secret webhook URL converting JSON payloads into Jira issues with dot-path field mapping, priority mapping, and deduplication window.
+  - Guide: https://greyannex.com/WEBHOOK_ROUTER_GUIDE.html
+  - Install: https://marketplace.atlassian.com/apps/1292132725
 
 ## Atlassian Marketplace Apps (Pending Review)
 
-- **Alert Dispatch Studio** (Jira Cloud admin page + Forge web trigger) — Secret webhook URL converting JSON payloads into Jira issues with dot-path field mapping, priority mapping, and deduplication window.
-  - Guide: https://greyannex.com/WEBHOOK_ROUTER_GUIDE.html
 - **Inactive User & License Seat Optimizer** (Jira Cloud admin page + optional Confluence Cloud) — Client-side CSV audit of `admin.atlassian.com` user exports to identify dormant users and estimate seat savings without deactivating anyone.
   - Guide: https://greyannex.com/INACTIVE_SEAT_AUDITOR_GUIDE.html
 
 ## Technical Guides
 
 - [How to bulk rename, merge, or delete Jira Cloud labels safely](https://greyannex.com/atlassian-guides/bulk-rename-merge-jira-labels/)
+- [How to add text, links or notes to a Jira Cloud dashboard](https://greyannex.com/atlassian-guides/text-gadget-jira-cloud-dashboard/)
 - [Mermaid diagrams in Confluence Cloud with zero outbound network access](https://greyannex.com/atlassian-guides/zero-egress-mermaid-diagrams-confluence/)
 - [Shopify script tags stop on March 1, 2027: how to check which apps on a store will break](https://greyannex.com/shopify-script-tags/)
 - [Which Shopify apps still load through script tags? 278 stores tracked to the March 1, 2027 cutoff](https://greyannex.com/shopify-script-tags/which-apps-still-use-script-tags/)

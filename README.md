@@ -11,7 +11,7 @@ Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian F
 | Mermaid Diagram Studio | Confluence, Jira | Sharp, zoomable Mermaid diagrams with full screen, 4x PNG and SVG export, and detection of Mermaid code blocks already on the page. | [Guide](./MERMAID_STUDIO_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/3600170643) |
 | Markdown Tree Studio | Confluence | Imports a folder of Markdown files as a page tree, exports a page tree as a `.zip` of Markdown, and shows live Markdown in a macro. | [Guide](./MARKDOWN_TREE_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/888871919) |
 | Bulk Label Governance | Jira | Renames, merges and removes Jira labels across every issue, with preview, progress, stop and undo. | [Guide](./LABEL_GOVERNANCE_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/3718507517) |
-| Alert Dispatch Studio | Jira | A secret webhook address that turns JSON events into Jira issues, with field mapping, priorities and duplicate suppression. | [Guide](./WEBHOOK_ROUTER_GUIDE.md) | Pending review |
+| Alert Dispatch Studio | Jira | A secret webhook address that turns JSON events into Jira issues, with field mapping, priorities and duplicate suppression. | [Guide](./WEBHOOK_ROUTER_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/1292132725) |
 | CSV & JSON Table Studio | Confluence, Jira | Sortable, filterable tables from CSV or JSON, with Sum and Avg for numeric columns and protection against spreadsheet formulas in exports. | [Guide](./CSV_JSON_TABLE_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/3191391252) |
 | Glossary & Acronym Dictionary | Confluence, Jira | One shared A–Z glossary per space or project that refuses duplicate terms and clashing acronyms. | [Guide](./GLOSSARY_STUDIO_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/914155324) |
 | License Seat Optimizer | Jira, Confluence (admin) | Finds dormant users in your admin.atlassian.com user export and estimates the savings. It never deactivates anyone. | [Guide](./INACTIVE_SEAT_AUDITOR_GUIDE.md) | Pending review |
@@ -51,6 +51,7 @@ Each guide lists the app's permissions and why it needs them. The [Privacy Polic
 ## Guides
 
 - [How to bulk rename, merge, or delete Jira Cloud labels safely](./atlassian-guides/bulk-rename-merge-jira-labels/)
+- [How to add text, links or notes to a Jira Cloud dashboard](./atlassian-guides/text-gadget-jira-cloud-dashboard/)
 - [Mermaid diagrams in Confluence Cloud with zero outbound network access](./atlassian-guides/zero-egress-mermaid-diagrams-confluence/)
 - [Shopify script tags stop on March 1, 2027: how to check which apps on a store will break](./shopify-script-tags/)
 - [Which Shopify apps still load through script tags? 278 stores tracked to the March 1, 2027 cutoff](./shopify-script-tags/which-apps-still-use-script-tags/)

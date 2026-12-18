@@ -86,6 +86,7 @@ Each app's user guide explains why it needs each scope.
 - **Security.** See our [Security Policy](./SECURITY.md).
 - **Children.** The apps are business tools and are not meant for children.
 - **Changes.** If we change this policy we will update the effective date. Before any change to what the apps store, we will post a notice here at least 30 days in advance.
+- **Notice posted December 18, 2026.** On or after January 18, 2027, Mermaid Diagram Studio, Markdown Tree Studio, Label Governance, Alert Dispatch Studio, CSV & JSON Table Studio and Glossary & Acronym Dictionary may ask once whether you would like to review the app on the Marketplace. To ask only once, each app will keep a small usage count, and whether it has asked, in your own browser's local storage. Neither leaves your device.
 
 ## Contact
 
