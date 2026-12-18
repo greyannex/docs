@@ -1,0 +1,23 @@
+[
+  {
+    "file": "highlight-1.png",
+    "cropped": "highlight-1-cropped.png",
+    "title": "Spot issues across a whole space",
+    "summary": "Scan every current page you can open against automated WCAG 2.1 AA checks, with each finding pinned to a heading and exact fix steps.",
+    "caption": "Space report summarizing C1–C9 findings and listing failing pages with fix instructions."
+  },
+  {
+    "file": "highlight-2.png",
+    "cropped": "highlight-2-cropped.png",
+    "title": "Accept findings with a dated evidence trail",
+    "summary": "Mark false positives or decorative images as Not an issue with a required reason, and download CSV or self-contained HTML evidence reports.",
+    "caption": "Accepted exceptions with reason tracking alongside Download CSV and Download evidence report actions."
+  },
+  {
+    "file": "highlight-3.png",
+    "cropped": "highlight-3-cropped.png",
+    "title": "Check one published page before sharing",
+    "summary": "Anyone who can view a space can check a published page link or ID on demand without altering pages or saving extra storage.",
+    "caption": "Single-page WCAG check in dark theme showing per-element findings and fix instructions."
+  }
+]
