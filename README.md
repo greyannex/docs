@@ -1,6 +1,6 @@
 # Grey Annex Documentation
 
-Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian Forge. Your data stays in your Atlassian site: the apps have no outbound network access and we run no servers of our own.
+Small Jira and Confluence Cloud apps, each built for one job. They run on Atlassian's own servers and can't send your data to outside ones. The website home page is `index.html`; this file is the index on GitHub.
 
 [Browse all Grey Annex apps on Atlassian Marketplace →](https://marketplace.atlassian.com/vendors/94319890)
 
@@ -8,13 +8,13 @@ Grey Annex makes Confluence and Jira Cloud apps that run entirely on Atlassian F
 
 | App | Works in | What it does | Guide | Marketplace |
 | --- | --- | --- | --- | --- |
-| Mermaid Diagram Studio | Confluence, Jira | Sharp, zoomable Mermaid diagrams with full screen, 4x PNG and SVG export, and detection of Mermaid code blocks already on the page. | [Guide](./MERMAID_STUDIO_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/3600170643) |
-| Markdown Tree Studio | Confluence | Imports a folder of Markdown files as a page tree, exports a page tree as a `.zip` of Markdown, and shows live Markdown in a macro. | [Guide](./MARKDOWN_TREE_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/888871919) |
-| Bulk Label Governance | Jira | Renames, merges and removes Jira labels across every issue, with preview, progress, stop and undo. | [Guide](./LABEL_GOVERNANCE_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/3718507517) |
-| Alert Dispatch Studio | Jira | A secret webhook address that turns JSON events into Jira issues, with field mapping, priorities and duplicate suppression. | [Guide](./WEBHOOK_ROUTER_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/1292132725) |
-| CSV & JSON Table Studio | Confluence, Jira | Sortable, filterable tables from CSV or JSON, with Sum and Avg for numeric columns and protection against spreadsheet formulas in exports. | [Guide](./CSV_JSON_TABLE_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/3191391252) |
-| Glossary & Acronym Dictionary | Confluence, Jira | One shared A–Z glossary per space or project that refuses duplicate terms and clashing acronyms. | [Guide](./GLOSSARY_STUDIO_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/914155324) |
-| License Seat Optimizer | Jira, Confluence (admin) | Finds dormant users in your admin.atlassian.com user export and estimates the savings. It never deactivates anyone. | [Guide](./INACTIVE_SEAT_AUDITOR_GUIDE.md) | Pending review |
+| Mermaid Diagram Studio | Confluence, Jira | Diagrams you edit as text, with a live preview and PNG or SVG export. Finds Mermaid code blocks already on the page. | [Guide](./MERMAID_STUDIO_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/3600170643) |
+| Markdown Tree Studio | Confluence | Turns a folder of Markdown files into a page tree, exports pages back to Markdown, and shows Markdown on any page. | [Guide](./MARKDOWN_TREE_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/888871919) |
+| Bulk Label Governance | Jira | Renames, merges and removes Jira labels on every issue that has them. Preview first, undo after. | [Guide](./LABEL_GOVERNANCE_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/3718507517) |
+| Alert Dispatch Studio | Jira | Turns alerts from a tool or script into Jira issues and skips repeats of the same alert. | [Guide](./WEBHOOK_ROUTER_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/1292132725) |
+| CSV & JSON Table Studio | Confluence, Jira | Turns a CSV or JSON export into a table people can sort, filter and download, with sums and averages. | [Guide](./CSV_JSON_TABLE_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/3191391252) |
+| Glossary & Acronym Dictionary | Confluence, Jira | One searchable list of terms and acronyms for a whole space or project, shown on any page. | [Guide](./GLOSSARY_STUDIO_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/914155324) |
+| Inactive User & License Seat Optimizer | Jira, Confluence (admin) | Shows who has stopped signing in and what their seats cost. It never removes anyone. | [Guide](./INACTIVE_SEAT_AUDITOR_GUIDE.md) | [Install](https://marketplace.atlassian.com/apps/1585311534) |
 | Rich Text Notes, Links & Countdown Gadget | Jira | Formatted notes, quick links or a countdown on a Jira dashboard, with tasks, saved versions and no outside requests. | [Guide](./DASHBOARD_NOTES_GUIDE.md) | — |
 | Docs-as-Code Sync | Confluence | Publishes Markdown from Git to a Confluence page tree from your CI pipeline, skipping unchanged files and marking every synced page. | [Guide](./DOCS_AS_CODE_SYNC_GUIDE.md) | — |
 | Team Calendar & Leave Planner | Confluence | Shared leave, on-call and release calendars for each space, with a Who's away strip, repeating events, a page macro and .ics/.csv import and export. | [Guide](./TEAM_CALENDAR_GUIDE.md) | — |

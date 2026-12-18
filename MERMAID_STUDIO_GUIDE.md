@@ -1,17 +1,23 @@
 ---
-title: "Mermaid Diagram Studio — Confluence & Jira Forge App Guide"
-description: "Zero-egress Atlassian Forge app that renders sharp, zoomable Mermaid diagrams in Confluence Cloud and Jira Cloud with 4x PNG/SVG export."
+title: "Mermaid Diagram Studio: diagrams you edit as text in Confluence and Jira"
+description: "Write Mermaid on a Confluence page or Jira issue and see the diagram as you type. Finds Mermaid code blocks already on the page. Export as PNG or SVG."
 ---
 
 # Mermaid Diagram Studio — User Guide
 
-**Works in:** Confluence (macro — primary/required product), plus optional Jira on the same site (issue panel, enabled in Cross-Product App release `v3.2.0+` by connecting Jira under *admin.atlassian.com → Apps → Connected apps → Connections*; initial `v2.0.0` installations run standalone in Confluence)
-**Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Diagrams render in your browser and are saved in Forge storage on your own site.
-**Atlassian Marketplace:** [View and install Mermaid Diagram Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3600170643)
+**Edit the diagram by editing the text.** A screenshot of a diagram is out of date the day the system changes, and only the person with the original file can fix it. With this app the diagram is a few lines of Mermaid on the page, so anyone who can edit the page can keep it right.
 
-Mermaid Diagram Studio turns Mermaid text into sharp, zoomable SVG diagrams inside Confluence pages and Jira issues. It uses the official Mermaid library, bundled with the app, so nothing is fetched from the internet.
+- See the diagram as you type
+- Load Mermaid code blocks that are already on the page
+- Download a sharp PNG for slides, or an SVG
+
+[View Mermaid Diagram Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3600170643). No charge for up to 10 users, then $0.29 per user a month.
 
 ![Mermaid Diagram Studio](./assets/mermaid_prod_clean.png)
+
+**Works in:** Confluence, and Jira once an admin connects it ([how](#use-it-in-jira)).
+
+Diagrams are drawn in your browser and saved on your own Atlassian site. The app runs on Atlassian's own servers with no outbound network access, so it can't send anything to outside ones.
 
 ---
 
@@ -58,6 +64,12 @@ Flowchart (`flowchart`, `graph`), sequence, state, entity relationship, class, G
 
 Diagrams render with Mermaid's strict security level, so they cannot run scripts or click handlers. Source containing `<script>`, `javascript:` or inline event handlers is refused.
 
+**Public pages:** People who aren't signed in, such as visitors on a public link, can't see the app's content on a page yet.
+
+## Use it in Jira
+
+The app works in Confluence as soon as it's installed. To add it to Jira on the same site, an admin opens **admin.atlassian.com → Apps → Connected apps → Connections** and connects Jira. Issues then have a **Mermaid Diagram Studio** panel. Very early installs (version 2.0.0) need updating first.
+
 ## Permissions
 
 | Scope | Why |
@@ -82,7 +94,7 @@ Diagrams render with Mermaid's strict security level, so they cannot run scripts
       "operatingSystem": "Atlassian Confluence Cloud, Atlassian Jira Cloud",
       "url": "https://greyannex.com/MERMAID_STUDIO_GUIDE.html",
       "installUrl": "https://marketplace.atlassian.com/apps/3600170643",
-      "description": "Zero-egress Atlassian Forge app that turns Mermaid text into sharp, zoomable SVG diagrams inside Confluence Cloud pages and Jira Cloud issues with 4x PNG and SVG export.",
+      "description": "Write Mermaid on a Confluence page or Jira issue and see the diagram as you type. Finds Mermaid code blocks already on the page. Export as PNG or SVG.",
       "publisher": {
         "@type": "Organization",
         "name": "Grey Annex",

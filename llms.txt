@@ -30,11 +30,9 @@
 - **Alert Dispatch Studio** (Jira Cloud admin page + Forge web trigger) — Secret webhook URL converting JSON payloads into Jira issues with dot-path field mapping, priority mapping, and deduplication window.
   - Guide: https://greyannex.com/WEBHOOK_ROUTER_GUIDE.html
   - Install: https://marketplace.atlassian.com/apps/1292132725
-
-## Atlassian Marketplace Apps (Pending Review)
-
 - **Inactive User & License Seat Optimizer** (Jira Cloud admin page + optional Confluence Cloud) — Client-side CSV audit of `admin.atlassian.com` user exports to identify dormant users and estimate seat savings without deactivating anyone.
   - Guide: https://greyannex.com/INACTIVE_SEAT_AUDITOR_GUIDE.html
+  - Install: https://marketplace.atlassian.com/apps/1585311534
 
 ## Technical Guides
 

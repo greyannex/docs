@@ -1,17 +1,23 @@
 ---
-title: "Glossary & Acronym Dictionary — Confluence & Jira Forge App Guide"
-description: "Zero-egress Atlassian Forge app keeping one shared A-Z glossary per Confluence space or Jira project while blocking duplicate terms and clashing acronyms."
+title: "Glossary & Acronym Dictionary: one shared glossary for your Confluence space"
+description: "Keep one searchable A to Z list of terms and acronyms for a whole Confluence space or Jira project, and show it on any page."
 ---
 
 # Glossary & Acronym Dictionary — User Guide
 
-**Works in:** Confluence (macro — primary/required product), plus optional Jira on the same site (issue panel, enabled in Cross-Product App release `v3.2.0+` by connecting Jira under *admin.atlassian.com → Apps → Connected apps → Connections*; initial `v2.0.0` installations run standalone in Confluence)
-**Hosting:** runs entirely on Atlassian Forge, with no outbound network access. The glossary is saved in Forge storage on your own site.
-**Atlassian Marketplace:** [View and install Glossary & Acronym Dictionary on Atlassian Marketplace](https://marketplace.atlassian.com/apps/914155324)
+**Give new people one place to look up what SLO means.** Keep a single A to Z list for a whole Confluence space or Jira project. Add it to as many pages as you like; they all show the same list.
 
-Glossary Studio keeps one shared A–Z glossary of terms and acronyms for each Confluence space and each Jira project. It refuses duplicate terms and clashing acronyms, so two teams can't publish different meanings for the same acronym.
+- Search terms, acronyms and definitions
+- Filter by letter or category
+- Find out straight away if a term or acronym is already taken
+
+[View Glossary & Acronym Dictionary on Atlassian Marketplace](https://marketplace.atlassian.com/apps/914155324). No charge for up to 10 users, then $0.55 per user a month.
 
 ![Glossary & Acronym Dictionary](./assets/glossary_studio_prod_clean.png)
+
+**Works in:** Confluence, and Jira once an admin connects it ([how](#use-it-in-jira)).
+
+The glossary is saved on your own Atlassian site. The app runs on Atlassian's own servers with no outbound network access, so it can't send anything to outside ones.
 
 ---
 
@@ -61,6 +67,12 @@ Text is always shown as text, so HTML or scripts in a definition never run.
 
 Anyone who can see the page or issue can read the glossary. Saving needs permission to edit the page or issue the glossary is on. If two people save at once, the second save is refused as out of date; reload and reapply your change. Unsaved drafts are kept in your browser.
 
+**Public pages:** People who aren't signed in, such as visitors on a public link, can't see the app's content on a page yet.
+
+## Use it in Jira
+
+The app works in Confluence as soon as it's installed. To add it to Jira on the same site, an admin opens **admin.atlassian.com → Apps → Connected apps → Connections** and connects Jira. Issues then have a **Glossary & Acronym Dictionary** panel. Very early installs (version 2.0.0) need updating first.
+
 ## Permissions
 
 | Scope | Why |
@@ -85,7 +97,7 @@ Anyone who can see the page or issue can read the glossary. Saving needs permiss
       "operatingSystem": "Atlassian Confluence Cloud, Atlassian Jira Cloud",
       "url": "https://greyannex.com/GLOSSARY_STUDIO_GUIDE.html",
       "installUrl": "https://marketplace.atlassian.com/apps/914155324",
-      "description": "Zero-egress Atlassian Forge app keeping one shared A-Z glossary of terms and acronyms per Confluence space or Jira project while refusing duplicate terms and clashing acronyms.",
+      "description": "Keep one searchable A to Z list of terms and acronyms for a whole Confluence space or Jira project, and show it on any page.",
       "publisher": {
         "@type": "Organization",
         "name": "Grey Annex",

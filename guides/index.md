@@ -1,0 +1,42 @@
+---
+title: "Guides to Grey Annex apps for Jira and Confluence"
+description: "Set up and use Grey Annex apps, and fix common Jira and Confluence problems with or without an app."
+---
+
+# Guides
+
+[Grey Annex home page](/)
+
+## Fix a problem, with or without an app
+
+- [Rename, merge or delete Jira labels in bulk](/atlassian-guides/bulk-rename-merge-jira-labels/)
+- [Add text, links or notes to a Jira dashboard](/atlassian-guides/text-gadget-jira-cloud-dashboard/)
+- [Put Mermaid diagrams in Confluence with no outbound network access](/atlassian-guides/zero-egress-mermaid-diagrams-confluence/)
+
+## Apps on Atlassian Marketplace
+
+- [Mermaid Diagram Studio](/MERMAID_STUDIO_GUIDE.html)
+- [Markdown Tree Studio](/MARKDOWN_TREE_GUIDE.html)
+- [Bulk Label Governance](/LABEL_GOVERNANCE_GUIDE.html)
+- [CSV & JSON Table Studio](/CSV_JSON_TABLE_GUIDE.html)
+- [Glossary & Acronym Dictionary](/GLOSSARY_STUDIO_GUIDE.html)
+- [Inactive User & License Seat Optimizer](/INACTIVE_SEAT_AUDITOR_GUIDE.html)
+- [Alert Dispatch Studio](/WEBHOOK_ROUTER_GUIDE.html)
+
+## Apps not on Marketplace yet
+
+- [Rich Text Notes, Links & Countdown Gadget](/DASHBOARD_NOTES_GUIDE.html)
+- [Team Calendar & Leave Planner](/TEAM_CALENDAR_GUIDE.html)
+- [Table Grid Field](/TABLE_GRID_FIELD_GUIDE.html)
+- [Field Data Dictionary](/FIELD_DATA_DICTIONARY_GUIDE.html)
+- [Page Accessibility Checker (WCAG)](/PAGE_ACCESSIBILITY_CHECKER_GUIDE.html)
+- [Docs-as-Code Sync](/DOCS_AS_CODE_SYNC_GUIDE.html)
+- [User Macro Rebuilder](/USER_MACRO_REBUILDER_GUIDE.html)
+
+## Other tools and research
+
+- [EnvMatrix for JetBrains IDEs](/envmatrix/)
+- [AgentCurtain for JetBrains IDEs](/ai-guard/)
+- [Shopify script tags stop on March 1, 2027: check which apps on a store will break](/shopify-script-tags/)
+- [Which Shopify apps still load through script tags?](/shopify-script-tags/which-apps-still-use-script-tags/)
+- [Which AI crawlers do news sites block?](/ai-crawlers/news-sites/)

@@ -1,11 +1,23 @@
+---
+title: "Alert Dispatch Studio: turn alerts into Jira issues, without the repeats"
+description: "Give a monitoring tool or script a private web address and each alert becomes a Jira issue. Repeats of the same alert are skipped."
+---
+
 # Alert Dispatch Studio — User Guide
 
-**Works in:** Jira (admin page, plus an inbound webhook address)
-**Hosting:** runs entirely on Atlassian Forge, with no outbound network access. The webhook address is a Forge web trigger, and issues are created through Jira's own API.
+**One outage, one Jira issue.** Give your monitoring tool or script a private web address. Each alert it sends becomes a Jira issue, and repeats of the same alert are skipped instead of filling your backlog.
 
-Alert Dispatch Studio gives you a secret webhook address. Any tool that can send JSON over HTTPS — monitoring, CI, alerting or your own scripts — can post to it, and each event becomes a Jira issue. Repeats of the same alert are skipped instead of filling your backlog.
+- Choose which parts of the alert become the summary, priority and labels
+- Skip repeats for up to 7 days
+- See the last 50 deliveries, and why each was accepted or refused
+
+[View Alert Dispatch Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/1292132725). No charge for up to 10 users, then $0.69 per user a month.
 
 ![Alert Dispatch Studio](./assets/webhook_router_prod_clean.png)
+
+**Works in:** Jira (admin page).
+
+The tool must be able to send JSON over HTTPS. Each site has one address, one Jira project and one alert format. The app runs on Atlassian's own servers with no outbound network access, so it can't send anything to outside ones.
 
 ---
 

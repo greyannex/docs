@@ -1,17 +1,23 @@
 ---
-title: "Bulk Label Governance — Jira Cloud Forge App Guide"
-description: "Zero-egress Atlassian Forge admin app to bulk rename, merge, and remove Jira Cloud issue labels with preview counts and a 25-run undo journal."
+title: "Bulk Label Governance: rename, merge and remove Jira labels, with undo"
+description: "Clean up duplicate Jira labels across every issue from one admin page. See how many issues will change first, stop partway, and undo recent runs."
 ---
 
 # Bulk Label Governance — User Guide
 
-**Works in:** Jira (admin page)
-**Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Changes are made through Jira's own API with your permissions.
-**Atlassian Marketplace:** [View and install Bulk Label Governance on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3718507517)
+**Turn `front-end`, `FrontEnd` and `frontent` into one label.** Jira has no button to rename or merge a label, so spellings pile up and reports miss issues. This app changes the label on every issue that has it.
 
-Bulk Label Governance lets Jira admins rename, merge and remove labels across every issue that carries them, with a preview first and an undo afterwards.
+- See how many issues will change before you start
+- Stop partway and carry on later
+- Undo any of the last 25 runs
+
+[View Bulk Label Governance on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3718507517). No charge for up to 10 users, then $0.39 per user a month.
 
 ![Bulk Label Governance](./assets/label_governance_prod_clean.png)
+
+**Works in:** Jira (admin page).
+
+Changes are made with your own Jira permissions, so the app can't touch an issue you can't edit. The app runs on Atlassian's own servers with no outbound network access, so it can't send anything to outside ones.
 
 ---
 
@@ -87,7 +93,7 @@ The app acts as the admin who starts the run, so it can only change issues that 
       "operatingSystem": "Atlassian Jira Cloud",
       "url": "https://greyannex.com/LABEL_GOVERNANCE_GUIDE.html",
       "installUrl": "https://marketplace.atlassian.com/apps/3718507517",
-      "description": "Zero-egress Atlassian Forge admin app for Jira Cloud to rename, merge, and remove labels across every matching issue with preview counts, progress, stop, and a 25-run undo journal.",
+      "description": "Clean up duplicate Jira labels across every issue from one admin page. See how many issues will change first, stop partway, and undo recent runs.",
       "publisher": {
         "@type": "Organization",
         "name": "Grey Annex",
