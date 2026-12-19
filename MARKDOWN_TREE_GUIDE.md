@@ -83,6 +83,8 @@ Edit a page, type `/`, and choose **Markdown Tree Studio**. Click **Edit Markdow
 
 **Public pages:** If someone can open the page without signing in, for example through a public link, they can see this too, but can't change it.
 
+Restoring an older version of the page doesn't bring back older content in this app. For the live Markdown macro, copy the Markdown text from the editor to keep a backup (Export .zip exports Confluence pages, not macro storage).
+
 ## Permissions
 
 | Scope | Why |

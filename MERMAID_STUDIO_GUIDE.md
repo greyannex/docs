@@ -26,7 +26,9 @@ Diagrams are drawn in your browser and saved on your own Atlassian site. The app
 1. **Confluence:** edit a page, type `/`, and choose **Mermaid Diagram Studio**.
    **Jira:** open an issue and open the **Mermaid Diagram Studio** panel.
 2. Pick a template, type Mermaid in the editor, or click a diagram the app found on the page (see below).
-3. Click **Save**. In Confluence, publish the page as usual.
+3. Click **Save**. Click **Done** to return to the reader view. In Confluence, publish the page as usual.
+
+On a published page, readers see only the diagram at full page width, with zoom, fit, full screen, and export controls on hover or focus. Anyone who can edit the page also sees an **Edit** button to open the editor. If you click **Done** with unsaved changes, the app asks whether to **Save**, **Discard**, or **Keep editing**.
 
 Each macro and each Jira issue keeps its own diagram, so several macros on one page don't overwrite each other.
 
@@ -42,9 +44,9 @@ When the studio opens, it reads the page or issue it sits on and lists its Merma
 
 ## View, zoom and export
 
-- **Zoom** from 25% to 400%, drag to pan, and use **Full screen** for large diagrams.
-- **Export PNG** at 4x resolution for slides and documents. Very large diagrams are capped at 3,840 px wide, 4,096 px tall and about 16.7 megapixels, so the file always opens.
-- **Export SVG** for a vector file that stays sharp at any size.
+- **Zoom** from 25% to 400%, click **Fit** to show the whole diagram, drag to pan, and use **Full screen** for large diagrams. Normal scrolling scrolls the page; hold **Ctrl** (or **Cmd** on Mac) and scroll to zoom. On a phone at 100%, one finger scrolls the page.
+- **Download PNG** (reads **PNG** in the reader view) at 4x resolution for slides and documents. Very large diagrams are capped at 3,840 px wide, 4,096 px tall and about 16.7 megapixels, so the file always opens.
+- **Download SVG** (reads **SVG** in the reader view) for a vector file that stays sharp at any size.
 - **Theme:** follows light or dark mode, or toggle it yourself.
 
 ## Supported diagram types
@@ -65,6 +67,11 @@ Flowchart (`flowchart`, `graph`), sequence, state, entity relationship, class, G
 Diagrams render with Mermaid's strict security level, so they cannot run scripts or click handlers. Source containing `<script>`, `javascript:` or inline event handlers is refused.
 
 **Public pages:** If someone can open the page without signing in, for example through a public link, they can see this too, but can't change it.
+
+## Limits
+
+- Diagram source is limited to 50,000 characters.
+- Restoring an older version of the page doesn't bring back older content in this app. To keep a copy of the diagram image, export PNG or SVG first (or copy the Mermaid text from the editor).
 
 ## Use it in Jira
 

@@ -54,6 +54,8 @@ Anyone who can see the page or issue can view the table. Saving needs permission
 
 **Public pages:** If someone can open the page without signing in, for example through a public link, they can see this too, but can't change it.
 
+Restoring an older version of the page doesn't bring back older content in this app. To keep a copy, export it first.
+
 ## Use it in Jira
 
 The app works in Confluence as soon as it's installed. To add it to Jira on the same site, an admin opens **admin.atlassian.com → Apps → Connected apps → Connections** and connects Jira. Issues then have a **CSV & JSON Table Studio** panel. Very early installs (version 2.0.0) need updating first.
