@@ -44,9 +44,9 @@ When the studio opens, it reads the page or issue it sits on and lists its Merma
 
 ## View, zoom and export
 
-- **Zoom** from 25% to 400%, drag to pan, and use **Full screen** for large diagrams. Normal scrolling scrolls the page; hold **Ctrl** (or **Cmd** on Mac) and scroll to zoom. On a phone at 100%, one finger scrolls the page.
-- **Export PNG** at 4x resolution for slides and documents. Very large diagrams are capped at 3,840 px wide, 4,096 px tall and about 16.7 megapixels, so the file always opens.
-- **Export SVG** for a vector file that stays sharp at any size.
+- **Zoom** from 25% to 400%, click **Fit** to show the whole diagram, drag to pan, and use **Full screen** for large diagrams. Normal scrolling scrolls the page; hold **Ctrl** (or **Cmd** on Mac) and scroll to zoom. On a phone at 100%, one finger scrolls the page.
+- **Download PNG** (reads **PNG** in the reader view) at 4x resolution for slides and documents. Very large diagrams are capped at 3,840 px wide, 4,096 px tall and about 16.7 megapixels, so the file always opens.
+- **Download SVG** (reads **SVG** in the reader view) for a vector file that stays sharp at any size.
 - **Theme:** follows light or dark mode, or toggle it yourself.
 
 ## Supported diagram types
