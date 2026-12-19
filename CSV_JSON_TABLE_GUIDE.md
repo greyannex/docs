@@ -52,7 +52,7 @@ Anyone who can see the page or issue can view the table. Saving needs permission
 | Rows shown on screen at once | 500 (filter to find others; Export CSV includes every matching row) |
 | Stored table size | about 240 KB, Forge's per-item limit |
 
-**Public pages:** People who aren't signed in, such as visitors on a public link, can't see the app's content on a page yet.
+**Public pages:** If someone can open the page without signing in, for example through a public link, they can see this too, but can't change it.
 
 ## Use it in Jira
 

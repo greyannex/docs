@@ -64,7 +64,7 @@ Flowchart (`flowchart`, `graph`), sequence, state, entity relationship, class, G
 
 Diagrams render with Mermaid's strict security level, so they cannot run scripts or click handlers. Source containing `<script>`, `javascript:` or inline event handlers is refused.
 
-**Public pages:** People who aren't signed in, such as visitors on a public link, can't see the app's content on a page yet.
+**Public pages:** If someone can open the page without signing in, for example through a public link, they can see this too, but can't change it.
 
 ## Use it in Jira
 
