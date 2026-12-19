@@ -61,6 +61,8 @@ Use the search box, the category list or the letter list (A–Z) to narrow the g
 | Definition | Required, up to 4,000 characters |
 | Terms shown at once | 300 (search or filter to find others) |
 
+Restoring an older version of the page doesn't bring back older content in this app. To keep a copy, export it first.
+
 Text is always shown as text, so HTML or scripts in a definition never run.
 
 ## Who can save
