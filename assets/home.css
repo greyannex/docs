@@ -20,7 +20,10 @@ h1{font-size:clamp(2.1rem,5vw,3.4rem);max-width:17ch}
 h2{font-size:clamp(1.6rem,3vw,2.2rem)}
 p{margin:0 0 1rem;max-width:36rem}
 .hero{padding:4.5rem 0 5rem}
-.hero>p{font-size:1.2rem;margin:1.25rem 0 2.5rem}
+.hero>p{font-size:1.2rem;margin:1.25rem 0 1.1rem}
+.trust{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.75rem;margin:0 0 2.5rem;padding:0;color:var(--soft);font-size:.98rem}
+.trust li{position:relative;padding-left:1.05rem}
+.trust li::before{content:"";position:absolute;left:0;top:.6em;width:.45rem;height:.45rem;border-radius:50%;background:var(--green)}
 .index{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .index a{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding:.72rem 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
 .index .q{font-size:clamp(1.15rem,2.4vw,1.6rem);font-stretch:92%;font-weight:520;line-height:1.25}
