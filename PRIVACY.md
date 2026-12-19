@@ -32,7 +32,7 @@ Each app keeps only what it needs, in the Forge app storage of the site where it
 
 ## What we do not collect
 
-- No app stores Atlassian account IDs, names or email addresses. The License Seat Optimizer reads them from your CSV in the browser and keeps only totals.
+- No app stores Atlassian account IDs or email addresses, or copies names from your Atlassian user directory. The License Seat Optimizer reads them from your CSV in the browser and keeps only totals. Names you type into an app yourself, such as in Team Calendar's **Who**, are stored as the table above says.
 - No analytics, tracking, cookies or advertising identifiers.
 - No copies of your Jira issues or Confluence pages beyond what is listed above. The apps read them when you use a feature and keep only the items in the table.
 - No data is sent to us or to any third party. The apps declare no outbound network access, so Forge blocks them from contacting any outside server.
