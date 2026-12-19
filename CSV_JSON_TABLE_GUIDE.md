@@ -52,7 +52,7 @@ Anyone who can see the page or issue can view the table. Saving needs permission
 | Rows shown on screen at once | 500 (filter to find others; Export CSV includes every matching row) |
 | Stored table size | about 240 KB, Forge's per-item limit |
 
-**Public pages:** If someone can open the page without signing in, for example through a public link, they can see this too, but can't change it.
+**Public pages:** If your site lets people open this space without signing in (anonymous access), they can see this too, but can't change it. On a page shared with a Confluence public link, Confluence hides all Marketplace apps, including this one.
 
 Restoring an older version of the page doesn't bring back older content in this app. To keep a copy, export it first.
 

@@ -69,7 +69,7 @@ Text is always shown as text, so HTML or scripts in a definition never run.
 
 Anyone who can see the page or issue can read the glossary. Saving needs permission to edit the page or issue the glossary is on. If two people save at once, the second save is refused as out of date; reload and reapply your change. Unsaved drafts are kept in your browser.
 
-**Public pages:** If someone can open the page without signing in, for example through a public link, they can see this too, but can't change it. They see the whole glossary for that space, not only the terms on that page.
+**Public pages:** If your site lets people open this space without signing in (anonymous access), they can see this too, but can't change it. They see the whole glossary for that space, not only the terms on that page. On a page shared with a Confluence public link, Confluence hides all Marketplace apps, including this one.
 
 ## Use it in Jira
 

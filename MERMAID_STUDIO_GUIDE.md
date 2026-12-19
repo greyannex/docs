@@ -66,7 +66,7 @@ Flowchart (`flowchart`, `graph`), sequence, state, entity relationship, class, G
 
 Diagrams render with Mermaid's strict security level, so they cannot run scripts or click handlers. Source containing `<script>`, `javascript:` or inline event handlers is refused.
 
-**Public pages:** If someone can open the page without signing in, for example through a public link, they can see this too, but can't change it.
+**Public pages:** If your site lets people open this space without signing in (anonymous access), they can see this too, but can't change it. On a page shared with a Confluence public link, Confluence hides all Marketplace apps, including this one.
 
 ## Limits
 
