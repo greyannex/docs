@@ -81,7 +81,7 @@ Edit a page, type `/`, and choose **Markdown Tree Studio**. Click **Edit Markdow
 | Pages per export | 500 |
 | Macro content | 100,000 characters |
 
-**Public pages:** People who aren't signed in, such as visitors on a public link, can't see the app's content on a page yet.
+**Public pages:** If your site lets people open this space without signing in (anonymous access), they can see this too, but can't change it. On a page shared with a Confluence public link, Confluence hides all Marketplace apps, including this one.
 
 Restoring an older version of the page doesn't bring back older content in this app. For the live Markdown macro, copy the Markdown text from the editor to keep a backup (Export .zip exports Confluence pages, not macro storage).
 
