@@ -16,8 +16,8 @@
   {
     "file": "highlight-3.png",
     "cropped": "highlight-3-cropped.png",
-    "title": "No conflicting acronyms",
-    "summary": "Duplicate terms and clashing acronyms are refused, so two teams can't publish different meanings.",
-    "caption": "Adding a second meaning for \"SLO\" is refused and the clash is named."
+    "title": "Two teams, one acronym",
+    "summary": "Duplicate terms are refused, and shared acronyms show a warning listing every meaning.",
+    "caption": "Two meanings for the same acronym are both shown with a shared-acronym warning."
   }
 ]

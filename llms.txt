@@ -12,7 +12,7 @@
 ## Atlassian Marketplace Apps (Published)
 
 - Vendor profile: https://marketplace.atlassian.com/vendors/94319890
-- **Glossary & Acronym Dictionary** (Confluence Cloud macro + optional Jira Cloud issue panel) — Shared A–Z space/project dictionary that blocks duplicate terms and clashing acronyms; JSON export; up to 300 terms shown at once.
+- **Glossary & Acronym Dictionary** (Confluence Cloud macro + optional Jira Cloud issue panel) — Shared A–Z space/project dictionary that blocks duplicate terms and flags shared acronyms across meanings; JSON export; up to 300 terms shown at once.
   - Guide: https://greyannex.com/GLOSSARY_STUDIO_GUIDE.html
   - Install: https://marketplace.atlassian.com/apps/914155324
 - **CSV & JSON Table Studio** (Confluence Cloud macro + optional Jira Cloud issue panel) — Sortable, filterable tables from CSV or JSON with numeric Sum/Avg summaries and spreadsheet formula-injection protection; up to 5,000 rows per table.
