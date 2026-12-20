@@ -71,6 +71,7 @@ Diagrams render with Mermaid's strict security level, so they cannot run scripts
 ## Limits
 
 - Diagram source is limited to 50,000 characters.
+- Copied this page? Diagrams don't copy yet. Open the original and copy the text.
 - Restoring an older version of the page doesn't bring back older content in this app. To keep a copy of the diagram image, export PNG or SVG first (or copy the Mermaid text from the editor).
 
 ## Use it in Jira
