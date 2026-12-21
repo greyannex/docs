@@ -9,7 +9,7 @@ description: "Keep one searchable A to Z list of terms and acronyms for a whole 
 
 - Search terms, acronyms and definitions
 - Filter by letter or category
-- Find out straight away if a term or acronym is already taken
+- Find out straight away if a term is already taken, or if an acronym is shared
 
 [View Glossary & Acronym Dictionary on Atlassian Marketplace](https://marketplace.atlassian.com/apps/914155324). No charge for up to 10 users, then $0.55 per user a month.
 
@@ -56,7 +56,7 @@ Use the search box, the category list or the letter list (A–Z) to narrow the g
 | Rule | Limit |
 | --- | --- |
 | Term | Required, up to 200 characters, unique in the glossary |
-| Acronym | Optional, up to 32 characters, unique in the glossary |
+| Acronym | Optional, up to 32 characters; shared acronyms show a warning listing every meaning |
 | Category, owner team | Up to 100 characters each |
 | Definition | Required, up to 4,000 characters |
 | Terms shown at once | 300 (search or filter to find others) |
