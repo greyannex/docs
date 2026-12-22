@@ -30,6 +30,8 @@ Diagrams are drawn in your browser and saved on your own Atlassian site. The app
 
 On a published page, readers see only the diagram at full page width, with zoom, fit, full screen, and export controls on hover or focus. Anyone who can edit the page also sees an **Edit** button to open the editor. If you click **Done** with unsaved changes, the app asks whether to **Save**, **Discard**, or **Keep editing**.
 
+![Mermaid Diagram Studio editor with live preview](./assets/mermaid_editor_light.png)
+
 Each macro and each Jira issue keeps its own diagram, so several macros on one page don't overwrite each other.
 
 ```mermaid
@@ -49,7 +51,11 @@ When the studio opens, it reads the page or issue it sits on and lists its Merma
 - **Download SVG** (reads **SVG** in the reader view) for a vector file that stays sharp at any size.
 - **Theme:** follows light or dark mode, or toggle it yourself.
 
-## Supported diagram types
+![Mermaid Diagram Studio reader view in dark mode](./assets/mermaid_reader_dark.png)
+
+## Supported diagram types (Mermaid 12.4.1)
+
+Bundled Mermaid version: **`12.4.1`**.
 
 Flowchart (`flowchart`, `graph`), sequence, state, entity relationship, class, Gantt, pie, user journey, quadrant, requirement, Git graph, C4 (context, container, component, dynamic, deployment), mind map, timeline, Sankey, XY chart, block, packet, kanban, architecture, radar and treemap.
 
