@@ -77,7 +77,8 @@ Diagrams render with Mermaid's strict security level, so they cannot run scripts
 ## Limits
 
 - Diagram source is limited to 50,000 characters.
-- Copied this page? Diagrams don't copy yet. Open the original and copy the text.
+- Copying a page copies its diagram automatically when someone who can edit the new page and open the original opens it. Diagrams saved before this update must be opened once by someone who can edit the original page first. Visitors who aren't signed in see the diagram after someone who can edit the page has opened it once.
+- Confluence page templates don't copy diagrams yet.
 - Restoring an older version of the page doesn't bring back older content in this app. To keep a copy of the diagram image, export PNG or SVG first (or copy the Mermaid text from the editor).
 
 ## Use it in Jira
