@@ -33,7 +33,11 @@ The tool must be able to send JSON over HTTPS. Each site has one address, one Ji
    - **Labels to add**: comma separated.
 3. Click **Save settings**.
 4. Under **Try a payload**, click **Load example** and **Preview mapping** to check the result, then **Send test event** to create a real test issue.
-5. Copy the **Webhook address** into your sending tool.
+5. Copy the **Webhook address** into your sending tool. The app follows Jira's light or dark theme automatically.
+
+![Alert Dispatch Studio settings and field mappings](./assets/webhook_setup_light.png)
+
+![Trying a sample payload and checking recent deliveries](./assets/webhook_test_deliveries_light.png)
 
 ## Send events
 

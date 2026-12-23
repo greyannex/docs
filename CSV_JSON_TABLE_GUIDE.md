@@ -7,7 +7,9 @@ description: "Paste or import CSV or JSON and get a table on the page that peopl
 
 **Put the export on the page, not a picture of it.** Paste or import a CSV file or a JSON list and get a table people can sort, filter and download.
 
-- Sum and average under number columns
+- Optional sum and average totals per column (off by default for new tables; pre-existing tables keep their totals)
+- Supports comma, semicolon or tab delimiters and point or comma decimals
+- Chronological date sorting (asks DMY or MDY when dates are ambiguous)
 - One saved view for everyone who opens the page
 - Export just the rows you filtered
 
@@ -26,13 +28,25 @@ Your data is saved on your own Atlassian site. The app runs on Atlassian's own s
 1. **Confluence:** edit a page, type `/`, and choose **CSV & JSON Table Studio**.
    **Jira:** open an issue and open the **CSV & JSON Table Studio** panel.
 2. Click **Edit**, then choose a **Source format**:
-   - **CSV (first row is the header)**
-   - **JSON (list of flat objects)**: each object's keys become columns.
+   - **CSV (first row is the header)**: delimiter (`Auto-detect`, comma, semicolon or tab) and decimal mark (`Point` or `Comma`) are selectable. Uneven rows are padded and blank/duplicate headers are renamed cleanly with a notice.
+   - **JSON (list of objects)**: accepts plain arrays or wrapped objects; nested keys flatten with dot notation (`a.b`).
 3. Paste your data or click **Import file**. The preview updates as you type.
-4. Type in **Filter rows** to narrow the table, and click a column header to sort.
-5. Click **Save**. The data, sort and filter become the default view for everyone.
+4. Tick **Column totals** for any numeric column that should display Sum and Avg.
+5. Type in **Filter rows** to narrow the table, and click a column header to sort (dates sort chronologically; ambiguous `01/02/2026` dates prompt for `DMY` vs `MDY`).
+6. Click **Save** (works on unpublished draft pages too). The data, sort, totals and filter become the default view for everyone, and the app follows your site's light or dark theme.
 
-**Export CSV** downloads the rows that match the current filter, in the current sort order.
+**Export CSV** downloads the rows that match the current filter, in the current sort order. Valid `http` and `https` links in cells are clickable and open in a new tab; unsafe schemes such as `javascript:` stay plain text.
+
+![CSV & JSON Table Studio on a published Confluence page](./assets/table_reader_live.png)
+
+![Editing CSV with delimiter, decimal mark and column total controls](./assets/table_editor_light.png)
+
+![Filtering rows and sorting columns](./assets/table_filter_sort_light.png)
+
+## Copied pages and export view
+
+- **Copied pages:** Copying a Confluence page carries the saved table over automatically when an editor opens the copy. Editing the copy leaves the original page unchanged.
+- **Confluence export view:** Confluence's export view includes the saved table rows and headers.
 
 ## Who can save
 

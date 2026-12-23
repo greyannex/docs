@@ -49,7 +49,7 @@ When the studio opens, it reads the page or issue it sits on and lists its Merma
 - **Zoom** from 25% to 400%, click **Fit** to show the whole diagram, drag to pan, and use **Full screen** for large diagrams. Normal scrolling scrolls the page; hold **Ctrl** (or **Cmd** on Mac) and scroll to zoom. On a phone at 100%, one finger scrolls the page.
 - **Download PNG** (reads **PNG** in the reader view) at 4x resolution for slides and documents. Very large diagrams are capped at 3,840 px wide, 4,096 px tall and about 16.7 megapixels, so the file always opens.
 - **Download SVG** (reads **SVG** in the reader view) for a vector file that stays sharp at any size.
-- **Confluence PDF and Word export:** PDF and Word exports show the diagram's Mermaid source.
+- **Confluence export view:** Confluence's export view includes the diagram's Mermaid source.
 - **Theme:** follows light or dark mode, or toggle it yourself.
 
 ![Mermaid Diagram Studio reader view in dark mode](./assets/mermaid_reader_dark.png)
@@ -79,6 +79,9 @@ Diagrams render with Mermaid's strict security level, so they cannot run scripts
 
 - Diagram source is limited to 50,000 characters.
 - Copying a page copies its diagram automatically when someone who can edit the new page and open the original opens it. Diagrams saved before this update must be opened once by someone who can edit the original page first. Visitors who aren't signed in see the diagram after someone who can edit the page has opened it once.
+- You can save a diagram on an unpublished Confluence draft page and publish later; the saved diagram stays attached.
+
+![Copied page showing Mermaid diagram preserved independently](./assets/mermaid_copy_page.png)
 - Confluence page templates don't copy diagrams yet.
 - Restoring an older version of the page doesn't bring back older content in this app. To keep a copy of the diagram image, export PNG or SVG first (or copy the Mermaid text from the editor).
 

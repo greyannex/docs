@@ -50,6 +50,8 @@ docs/                         Confluence
 
 **Large imports** run in chunks. If you close the tab, reopen the space page and click **Continue import** to finish where it stopped, with no duplicates.
 
+![Import preview showing nested Confluence page tree](./assets/markdown_import_preview.png)
+
 ## Export pages as Markdown
 
 1. On the same space page, under **Export pages as Markdown (.zip)**, click **Change…** and choose the top page.
@@ -57,19 +59,29 @@ docs/                         Confluence
 
 The `.zip` mirrors the page tree. A page with children becomes a folder with an `index.md`, for example `Root/index.md` and `Root/Section/Leaf.md`.
 
+![Export pages as Markdown (.zip)](./assets/markdown_export_zip.png)
+
 ## Live Markdown macro
 
-Edit a page, type `/`, and choose **Markdown Tree Studio**. Click **Edit Markdown**, write or paste Markdown, then **Save**. Headings, lists, tables, links, code blocks (readable in dark mode) and images are supported. Task list items show as plain list items. Each macro keeps its own content.
+Edit a page, type `/`, and choose **Markdown Tree Studio**. Click **Edit Markdown**, write or paste Markdown, then **Save**. You can save on an unpublished draft page and publish later. Headings, lists, checklists (`- [ ]`, `- [x]`), callouts, footnotes, tables, clickable links, code blocks (readable in dark mode) and images are supported. Each macro keeps its own content, and the app follows your site's light or dark theme automatically.
+
+![Markdown Tree Studio macro on a published Confluence page](./assets/markdown_reader_live.png)
 
 ## What converts, and how
 
 | Markdown | In Confluence |
 | --- | --- |
 | Headings, lists, tables, quotes, code blocks | Native Confluence formatting |
-| Task list items (`- [ ]`, `- [x]`) | Plain list items; the brackets stay as text |
+| Task list items (`- [ ]`, `- [x]`) | Checkboxes in the live macro; plain list items with brackets in Confluence export view |
+| Callouts, footnotes, collapsible `<details>` | Rendered in the live macro |
 | Links | `http`, `https` and `mailto` links only; others become plain text |
 | Images | `https` images display; `http` images become links; relative paths such as `./img.png` become plain text, because the image files are not uploaded |
-| Raw HTML | Shown as text, never run |
+| Raw HTML | Shown as text, never run (only safe inline formatting tags such as `<br>`, `<sub>`, `<sup>`, `<kbd>` and `<details>`/`<summary>`) |
+
+## Copied pages and export view
+
+- **Copied pages:** Copying a Confluence page carries the live Markdown macro content over automatically when an editor opens the copy. Editing the copy leaves the original page unchanged.
+- **Confluence export view:** Confluence's export view includes the formatted Markdown content (headings, lists, tables, links and code blocks).
 
 ## Limits
 
