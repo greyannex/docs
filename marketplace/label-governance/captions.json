@@ -2,22 +2,22 @@
   {
     "file": "highlight-1.png",
     "cropped": "highlight-1-cropped.png",
-    "title": "See every label and how it's used",
-    "summary": "Page through all the labels on your Jira site, filter them, and count how many issues use each one.",
-    "caption": "Duplicate spellings of the same label, with issue counts."
+    "title": "Spot duplicate labels automatically",
+    "summary": "Find labels that differ only by case, punctuation or pluralization, and load any group into Merge with one click.",
+    "caption": "Suggested duplicates showing two groups ready to load into Merge, plus a note about how Jira removes unused labels."
   },
   {
     "file": "highlight-2.png",
     "cropped": "highlight-2-cropped.png",
-    "title": "Merge duplicates with a preview",
-    "summary": "Rename, merge or remove labels across every issue. Preview exactly how many issues will change first.",
-    "caption": "Merging three spellings of \"frontend\" into one, previewed before running."
+    "title": "Filter by project and preview first",
+    "summary": "Target all projects or a single project. See how many issues will change before you run, with watcher emails off by default.",
+    "caption": "Three spellings of \"frontend\" loaded into Merge with a count preview and the watcher-email option unchecked."
   },
   {
     "file": "highlight-3.png",
     "cropped": "highlight-3-cropped.png",
     "title": "Run safely, undo if needed",
-    "summary": "Changes run in small batches you can stop at any time. A journal keeps recent runs so you can undo them.",
-    "caption": "A completed merge across 136 issues in the journal, ready to undo."
+    "summary": "Changes run in small batches you can stop at any time. A journal keeps the last 25 runs so you can undo them.",
+    "caption": "Suggested duplicates above a completed merge in the journal (84 issues changed, 0 failed), ready to undo."
   }
 ]
