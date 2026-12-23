@@ -7,7 +7,9 @@ description: "Clean up duplicate Jira labels across every issue from one admin p
 
 **Turn `front-end`, `FrontEnd` and `frontent` into one label.** Jira has no button to rename or merge a label, so spellings pile up and reports miss issues. This app changes the label on every issue that has it.
 
-- See how many issues will change before you start
+- Spots near-duplicate labels automatically and loads any group into Merge in one click
+- Filter by all projects or one project, with edit-permission warnings before you run
+- See how many issues will change first, with watcher email notifications off by default
 - Stop partway and carry on later
 - Undo any of the last 25 runs
 
@@ -27,14 +29,23 @@ Go to **Jira settings → Apps → Bulk Label Governance**. Only people who can 
 
 ## Quick start
 
-1. **Labels on this site** lists your labels. Use **Previous** and **Next** to page through, or type to filter. Pick a label to see roughly how many issues use it.
-2. Select one or more labels, then click **Change labels**.
-3. Choose an **Operation**:
+1. **Suggested duplicates** highlights labels that differ only by case, punctuation or pluralization. Click **Merge these** on any group to load it into **Change labels**.
+2. **Labels on this site** lists your labels. Use **Project** to target all projects or one project, **Previous** and **Next** to page through, or type to filter. Click **Count** on a label to see how many issues use it.
+3. Select one or more labels, then choose an **Operation**:
    - **Rename one label**: for example `ui` → `user-interface`.
    - **Merge selected labels into one**: for example `front-end`, `FrontEnd` → `frontend`. Each issue ends up with the target label exactly once.
    - **Remove selected labels from all issues**: requires an extra confirmation.
-4. Click **Preview** to see how many issues will change.
-5. Click **Run**. Progress shows as the run works through the issues; **Stop** halts it cleanly.
+4. Leave **Notify watchers by email** unchecked unless you want Jira to send notifications (off by default to avoid email storms).
+5. Click **Preview** to see how many issues will change. If you lack edit permission on any project holding matching issues, a warning names those projects before you run.
+6. Click **Run**. Progress shows as the run works through the issues; **Stop** halts it cleanly. The app follows Jira's light or dark theme automatically.
+
+*Unused labels:* Labels with 0 issues may still appear after a rename, merge or removal. Jira has no API to delete unused labels directly; Jira removes them on its own later once no issue uses them.
+
+![Suggested duplicates ready to load into Merge](./assets/label_duplicates_light.png)
+
+![Project filter, merge preview and watcher emails off by default](./assets/label_preview_light.png)
+
+![Completed merge and undo journal](./assets/label_journal_light.png)
 
 ### Step-by-step test walkthrough
 

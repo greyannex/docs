@@ -17,7 +17,7 @@ description: "Upload the user export from your Atlassian admin site to see who h
 
 **Works in:** Jira, and Confluence once an admin connects it ([how](#use-it-in-confluence)). For admins.
 
-**Check new starters.** Someone who was just added and hasn't signed in yet also shows as never active. The app runs on Atlassian's own servers with no outbound network access, so it can't send anything to outside ones.
+**New starters:** When your CSV includes an **Added date** column, users who were just added and haven't signed in yet are listed in their own **New, not signed in yet** table and excluded from dormant counts and savings. The app runs on Atlassian's own servers with no outbound network access, so it can't send anything to outside ones.
 
 ---
 
@@ -25,13 +25,17 @@ description: "Upload the user export from your Atlassian admin site to see who h
 
 1. In **admin.atlassian.com**, open **Directory → Users** and choose **Export users**.
 2. Open **Inactive User & License Seat Optimizer**: **Jira settings → Apps → Inactive User & License Seat Optimizer**, or Confluence **General configuration → Inactive User & License Seat Optimizer**.
-3. Upload the CSV. The app detects the **Account id**, **Name**, **Email** and **Status** columns, plus the last-active column for each product. Correct any column, and the **Date format**, if needed.
+3. Upload the CSV (or click **Load example** to try it with sample data). The app detects the **Account id**, **Name**, **Email**, **Status** and optional **Added date** columns, plus the last-active column for each product. Correct any column, and the **Date format**, if needed.
 4. Tick the product whose seats you are reviewing. If you tick several, a user counts as dormant only if they are inactive in all of them. Empty cells and "Never" count as never active.
-5. Enter the **Seat cost per user / month (USD)** and **Dormant after (days)**, which defaults to 90.
+5. Choose the **Currency**, enter the fallback **Seat cost per user / month** (or set separate monthly prices per product under **Monthly price per product**), and **Dormant after (days)**, which defaults to 90.
 6. Optionally list accounts under **Never flag these accounts**, one account id or email per line: bots, service accounts, executives, people on leave.
-7. Click **Find dormant users**.
+7. Click **Find dormant users**. The app follows your site's light or dark theme automatically.
 
-The result lists dormant users with days inactive, and gives the monthly and yearly savings. Users whose status is already suspended, deactivated or removed are counted separately and not billed.
+The result lists dormant users with days inactive and the monthly and yearly savings. Free roles and suspended/deactivated users are excluded from paid savings.
+
+![Uploading a CSV export and configuring columns and product pricing](./assets/seats_upload_light.png)
+
+![Dormant users and separate New, not signed in yet table with savings](./assets/seats_results_light.png)
 
 ## Safety
 

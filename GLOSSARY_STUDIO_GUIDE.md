@@ -25,15 +25,25 @@ The glossary is saved on your own Atlassian site. The app runs on Atlassian's ow
 
 1. **Confluence:** edit a page, type `/`, and choose **Glossary & Acronym Dictionary**.
    **Jira:** open an issue and open the **Glossary & Acronym Dictionary** panel.
-2. Click **Edit**. To get started quickly, click **Load example**.
-3. Add terms with the form (**Term**, **Acronym**, **Category**, **Definition**, then **Add term to draft**), or edit the glossary as JSON in the editor.
-4. Click **Save**.
+2. Click **Edit**. To get started quickly, click **Load example**, or click **Import CSV** (supports UTF-8 BOM, CRLF and semicolon files, with a preview showing any bad row numbers before importing).
+3. Add terms with the form (**Term**, **Acronym**, **Category**, **Definition**, then **Add term to draft**), or edit the glossary under **Advanced (JSON)**.
+4. Click **Save** (works on unpublished draft pages too). The app follows your site's light or dark theme automatically.
 
 **One glossary per space or project.** Every Glossary macro in the same Confluence space shows the same glossary, and every issue in a Jira project shares that project's glossary. A different space or project starts empty.
 
+![Glossary & Acronym Dictionary on a published Confluence page](./assets/glossary_reader_live.png)
+
+![Adding terms, CSV import and shared acronym warning](./assets/glossary_editor_light.png)
+
 ## Find terms
 
-Use the search box, the category list or the letter list (A–Z) to narrow the glossary. **Export JSON** downloads the whole glossary.
+Use the search box, the category list or the letter list (A–Z) to narrow the glossary. **Export CSV** and **Export JSON** download the whole glossary (CSV exports guard against spreadsheet formulas).
+
+## Copied pages and export view
+
+- **Same space:** every Glossary macro in the space already shares the same glossary.
+- **Copied to another space:** when an editor opens a page copied into a space whose glossary is empty, the app asks: *"This page was copied from another space. Copy its glossary (N terms) into this space?"* Nothing is written until you click **Copy glossary**. Readers never see another space's terms.
+- **Confluence export view:** Confluence's export view includes the glossary as a table.
 
 ## JSON format
 
