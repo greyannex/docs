@@ -1,0 +1,38 @@
+{
+  "mermaid-studio": {
+    "files": [
+      "real-page-1840x900.png",
+      "real-page-2080x1040.png"
+    ],
+    "title": "Diagrams right on the page",
+    "summary": "Published Confluence pages show the crisp vector diagram at full width with no editor box. Hover for Zoom, Fit, Full screen, SVG and 4× PNG export.",
+    "caption": "A coloured checkout architecture flowchart rendered directly on a published Confluence page in light mode."
+  },
+  "markdown-tree-studio": {
+    "files": [
+      "real-page-1840x900.png",
+      "real-page-2080x1040.png"
+    ],
+    "title": "Markdown that reads like Confluence",
+    "summary": "Headings, checklists, tables and dark-mode code blocks render cleanly on the published page with native reading width and typography.",
+    "caption": "A release runbook rendered by the Markdown Tree Studio macro on a published Confluence page in light mode."
+  },
+  "json-csv-table-studio": {
+    "files": [
+      "real-page-1840x900.png",
+      "real-page-2080x1040.png"
+    ],
+    "title": "Interactive tables on the page",
+    "summary": "Drop in CSV or JSON and readers get a sortable, filterable table directly on the published Confluence page, with optional Sum and Avg totals.",
+    "caption": "A monthly service cost CSV rendered as an interactive table on a published Confluence page in light mode."
+  },
+  "glossary-taxonomy-studio": {
+    "files": [
+      "real-page-1840x900.png",
+      "real-page-2080x1040.png"
+    ],
+    "title": "Shared glossary on any page",
+    "summary": "Keep one searchable A–Z dictionary for your whole Confluence space. Add the macro to any page and everyone sees the same terms and acronyms.",
+    "caption": "An engineering glossary rendered directly on a published Confluence page in light mode."
+  }
+}
