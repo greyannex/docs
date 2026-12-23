@@ -69,7 +69,7 @@ Service Level Objective,SLO,Reliability,The target value set for a Service Level
 - **Copied pages:** copying a page into another space prompts before copying its glossary (`"This page was copied from another space. Copy its glossary (N terms) into this space?"`).
 - **Drafts & export view:** saves on Confluence drafts and includes the term table in Confluence's export view.
 - **Current limit:** terms are **not automatically highlighted inline** inside regular page prose. One glossary is stored per Confluence space or Jira project.
-- **Price:** free for up to 10 users, then $0.55/user/month. Runs on Atlassian Forge with zero external egress.
+- **Price:** Free. Runs on Atlassian Forge with zero external egress.
 
 [Read the full Glossary & Acronym Dictionary guide](/GLOSSARY_STUDIO_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/914155324?hosting=cloud&tab=overview)
 

@@ -11,7 +11,7 @@ description: "Keep one searchable A to Z list of terms and acronyms for a whole 
 - Filter by letter or category
 - Find out straight away if a term is already taken, or if an acronym is shared
 
-[View Glossary & Acronym Dictionary on Atlassian Marketplace](https://marketplace.atlassian.com/apps/914155324). No charge for up to 10 users, then $0.55 per user a month.
+[View Glossary & Acronym Dictionary on Atlassian Marketplace](https://marketplace.atlassian.com/apps/914155324). Free.
 
 ![Glossary & Acronym Dictionary](./assets/glossary_studio_prod_clean.png)
 
