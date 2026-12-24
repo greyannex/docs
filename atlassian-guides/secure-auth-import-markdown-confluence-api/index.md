@@ -7,23 +7,11 @@ description: "Best practices for securing unattended REST API Markdown imports i
 
 **Published by Grey Annex (`https://greyannex.com`) · December 2026**
 
-If your team runs nightly CI jobs that import Markdown files into Confluence Cloud via the REST API, how you store and scope credentials matters as much as the converter itself.
-
-Here are two ways to handle authentication safely depending on whether imports are automated or run by people in Confluence.
+You can skip Confluence API tokens altogether by importing Markdown folders inside Confluence with a Forge app, or secure unattended REST API imports with a space-scoped service account token.
 
 ---
 
-## Option 1: Unattended REST API imports (without an app)
-
-1. **Use a dedicated service or bot account**, not a personal user's account, so imports don't break when someone changes teams or leaves.
-2. **Create a scoped API token** restricted to the minimum Confluence permissions the job needs (for example, page read/write scopes) instead of a broad classic token wherever supported.
-3. **Limit space permissions** on that service account strictly to the target documentation space — do not grant site-wide or admin access.
-4. **Store the token in your CI secret manager** (never committed in a repository) and rotate it on a regular schedule.
-5. **Avoid overwriting manual edits unintentionally:** record which space or parent page is managed by CI so humans know not to hand-edit generated pages directly.
-
----
-
-## Option 2: Manual folder imports inside Confluence (no API token needed)
+## Manual folder imports inside Confluence (no API token needed)
 
 When teammates who don't manage CI pipelines or API tokens need to move a folder of `.md` files into Confluence, **Markdown Tree Studio** runs directly inside Confluence Cloud on Atlassian Forge with **zero declared outbound network permissions** — no external server, scripts, or API tokens required.
 
@@ -38,6 +26,20 @@ When teammates who don't manage CI pipelines or API tokens need to move a folder
 
 [Read the full Markdown Tree Studio guide](/MARKDOWN_TREE_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919/markdown-tree-studio?hosting=cloud&tab=overview)
 
+---
+
+## Without an app
+
+For unattended REST API imports from CI:
+
+1. **Use a dedicated service or bot account**, not a personal account, so jobs keep working when people change teams.
+2. **Create a scoped API token** restricted to the minimum Confluence permissions required (such as page read/write scopes).
+3. **Restrict space permissions** strictly to the target documentation space — no site-wide or admin access.
+4. **Store the token in your CI secret manager** (never in a repository) and rotate it on a schedule.
+5. **Mark CI-managed pages** so humans know not to hand-edit generated content directly.
+
+**Trade-off:** scripted imports fit nightly CI pipelines, but you must provision a service account, rotate API tokens, and maintain the upload script.
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,18 +47,18 @@ When teammates who don't manage CI pipelines or API tokens need to move a folder
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the safest way to authenticate a nightly Markdown import to Confluence Cloud?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Use a scoped API token belonging to a dedicated service account with permissions restricted only to the target Confluence space, store it in your CI secret manager, and rotate it on a schedule."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "Can non-technical teammates import Markdown folders into Confluence without API tokens?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes. Markdown Tree Studio runs inside Confluence Cloud on Atlassian Forge, previews the page tree before creating pages, and needs no API tokens or external scripts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the safest way to authenticate a nightly Markdown import to Confluence Cloud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a scoped API token belonging to a dedicated service account with permissions restricted only to the target Confluence space, store it in your CI secret manager, and rotate it on a schedule."
       }
     }
   ]

@@ -1,42 +1,17 @@
 ---
 title: "How to bulk rename, merge, or delete Jira Cloud labels safely"
-description: "Jira Cloud has no native one-click label rename or merge. Compare manual JQL bulk edits against a zero-egress Forge app with preview and undo."
+description: "Jira Cloud has no native one-click label rename or merge. Compare a zero-egress Forge app with preview and undo against manual JQL bulk edits."
 ---
 
 # How to bulk rename, merge, or delete Jira Cloud labels safely
 
 **Published by Grey Annex (`https://greyannex.com`) · December 2026**
 
-Jira Cloud issue labels are free-text strings. Any user who can edit an issue can type a new label, which quickly leaves teams with near-duplicates such as `frontend`, `front-end`, and `FrontEnd`, or typos across hundreds of issues. Jira Cloud does not include a built-in global **rename** or **merge** action for labels.
-
-Here is how to clean up Jira Cloud labels using Jira's native Bulk Edit feature, where that approach hits hard limits, and when a dedicated Atlassian Forge admin tool is safer.
+Jira Cloud has no built-in global rename or merge for issue labels — you can run a previewed cleanup with undo in an Atlassian Forge app, or run two-pass JQL Bulk Edits by hand.
 
 ---
 
-## Option 1: Manual JQL Bulk Edit (native, free)
-
-If you only need to fix a single label on fewer than 1,000 issues, you can do it natively in two passes:
-
-1. Open **Filters → Search issues** (or **Issues**) and run a JQL query for the old label:
-   ```jql
-   labels = "front-end"
-   ```
-2. Open **⋯ → Bulk change all issues** (capped at **1,000 issues** per operation).
-3. Select all matching issues → **Edit Issues** → **Change Labels** → **Add to existing** → enter `frontend` → confirm.
-4. Wait for the bulk job to finish, re-run the JQL query `labels = "front-end"`, start a second **Bulk change** → **Change Labels** → **Find and remove these** → `front-end`.
-
-### Where native Bulk Edit breaks down
-
-| Limitation | Impact during cleanup |
-| --- | --- |
-| **Two-pass workflow per label** | Merging 8 messy label variants means 16 separate JQL searches and bulk-edit wizards. |
-| **1,000-issue ceiling per batch** | Large sites must slice JQL queries manually by project or key range. |
-| **No single-click undo** | If you accidentally remove the wrong label across 400 issues, Jira has no built-in rollback journal for label changes. |
-| **No preview count across multiple labels** | You must check each JQL filter separately before merging variants. |
-
----
-
-## Option 2: Automated cleanup with preview & undo (Atlassian Forge)
+## Automated cleanup with preview & undo (Atlassian Forge)
 
 If you are cleaning up multiple label variants, auditing site-wide label hygiene, or want a rollback safety net before touching live issues, **Bulk Label Governance** runs directly inside **Jira settings → Apps → Bulk Label Governance**:
 
@@ -50,6 +25,21 @@ If you are cleaning up multiple label variants, auditing site-wide label hygiene
 - [Read the full Bulk Label Governance User Guide](../../LABEL_GOVERNANCE_GUIDE.md)
 - [View and install Bulk Label Governance on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3718507517)
 
+---
+
+## Without an app
+
+For a single label on fewer than 1,000 issues, run two JQL Bulk Edit passes:
+
+1. Search for the old label with JQL:
+   ```jql
+   labels = "front-end"
+   ```
+2. Open **⋯ → Bulk change all issues** (capped at **1,000 issues** per run) → **Edit Issues** → **Change Labels** → **Add to existing** → enter `frontend` and confirm.
+3. Re-run `labels = "front-end"`, start a second **Bulk change** → **Change Labels** → **Find and remove these** → `front-end`.
+
+**Trade-off:** each label takes two passes (16 runs to merge 8 variants), batches cap at 1,000 issues, there is no preview across multiple labels, and Jira has no built-in undo journal if the wrong label is removed.
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -60,7 +50,7 @@ If you are cleaning up multiple label variants, auditing site-wide label hygiene
       "name": "Can you rename a label globally in Jira Cloud natively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Jira Cloud has no native one-click label rename or merge. You must search by JQL, run Bulk Edit to add the new label, and then run a second Bulk Edit to find and remove the old label (capped at 1,000 issues per bulk operation)."
+        "text": "Jira Cloud has no native one-click label rename or merge. You can use Bulk Label Governance to preview, run, and undo renames or merges in one pass, or search by JQL and run two Bulk Edit passes (add the new label, then find and remove the old label, capped at 1,000 issues per bulk operation)."
       }
     },
     {
