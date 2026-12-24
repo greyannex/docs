@@ -34,7 +34,7 @@ If you already have pages with Mermaid code blocks and don't want to delete them
 - **Existing blocks preserved:** loading a code block copies its syntax into the macro without deleting the original block until you choose to remove it.
 - **No external rendering service:** runs on Atlassian Forge with zero declared outbound network permissions; the bundled Mermaid library renders client-side in your browser.
 - **Reader view & export:** published pages show the vector diagram at full width with hover controls for **Zoom**, **Fit**, **Full screen**, **SVG**, and **4× PNG** export (capped at 3,840 × 4,096 px).
-- **Theme & drafts:** follows Confluence's light or dark theme automatically, saves on drafts, and carries diagrams over automatically when a page is copied.
+- **Theme & drafts:** follows Confluence's light or dark theme automatically, saves on drafts, and copies the diagram to a copied page once someone who can edit that page opens it.
 - **Limits:** up to 50,000 characters per diagram; Confluence's export view includes the diagram's Mermaid source text.
 
 [Read the full Mermaid Diagram Studio guide](/MERMAID_STUDIO_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3600170643/mermaid-diagram-studio?hosting=cloud&tab=overview)

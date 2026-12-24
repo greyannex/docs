@@ -36,7 +36,7 @@ If you use a shape-based diagram tool or static exported images:
 - **Single source of truth:** only the Mermaid text is saved, so editing a label or adding a node takes a single line change with no shape alignment.
 - **Zero external egress:** bundled Mermaid renders directly in your browser on Atlassian Forge with zero declared outbound network permissions.
 - **Reader view & export:** published pages show the diagram cleanly with **Zoom**, **Fit**, **Full screen**, **SVG**, and **4× PNG** export (up to 3,840 × 4,096 px).
-- **Theme, drafts & page copies:** follows Confluence's light or dark theme automatically, saves on drafts, and carries diagrams over automatically when a page is copied.
+- **Theme, drafts & page copies:** follows Confluence's light or dark theme automatically, saves on drafts, and copies the diagram to a copied page once someone who can edit that page opens it.
 - **Limits:** up to 50,000 characters per diagram; Confluence's export view shows the Mermaid source text.
 
 [Read the full Mermaid Diagram Studio guide](/MERMAID_STUDIO_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3600170643/mermaid-diagram-studio?hosting=cloud&tab=overview)
