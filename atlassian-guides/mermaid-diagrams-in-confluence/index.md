@@ -70,7 +70,7 @@ flowchart LR
       "name": "What happens to a Mermaid diagram when I copy a Confluence page?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With Mermaid Diagram Studio, a copied page gets its diagram once someone who can edit it opens the page so readers see the diagram right away without re-pasting the source text."
+        "text": "With Mermaid Diagram Studio, a copied page gets its diagram once someone who can edit it opens the page, with no need to paste the source text again."
       }
     },
     {
