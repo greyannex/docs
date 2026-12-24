@@ -7,22 +7,11 @@ description: "How to build a searchable company glossary and acronym dictionary 
 
 **Published by Grey Annex (`https://greyannex.com`) · December 2026**
 
-Every growing team collects acronyms and internal terms (`SLA`, `SLO`, `CSP`, `MTTR`) that new hires have to look up repeatedly. Here are two clean ways to keep one glossary in Confluence Cloud.
+You can keep one shared A–Z glossary across an entire Confluence space with a Forge macro, or maintain a single built-in Confluence table page by hand.
 
 ---
 
-## Option 1: Built-in Confluence table (free, zero apps)
-
-1. Create a top-level page named **Glossary** (or **Acronyms**) in your main space.
-2. Add a 4-column table: **Term**, **Acronym**, **Category**, **Definition**.
-3. Pin a link to the page in your space sidebar shortcuts so anyone can reach it in one click.
-4. Keep entries sorted alphabetically so readers can press `Ctrl+F` / `Cmd+F` quickly.
-
-**Trade-off:** each other page that wants to show the glossary needs either a link back or a manual copy (which quickly drifts out of date).
-
----
-
-## Option 2: One shared A–Z glossary across the whole space
+## One shared A–Z glossary across the whole space
 
 **Glossary & Acronym Dictionary** keeps one searchable dictionary for each Confluence space (or Jira project). Add the macro to any page in that space and everyone sees the exact same list — update a term once and every page updates.
 
@@ -69,9 +58,18 @@ Service Level Objective,SLO,Reliability,The target value set for a Service Level
 - **Copied pages:** copying a page into another space prompts before copying its glossary (`"This page was copied from another space. Copy its glossary (N terms) into this space?"`).
 - **Drafts & export view:** saves on Confluence drafts and includes the term table in Confluence's export view.
 - **Current limit:** terms are **not automatically highlighted inline** inside regular page prose. One glossary is stored per Confluence space or Jira project.
-- **Price:** free for up to 10 users, then $0.55/user/month. Runs on Atlassian Forge with zero external egress.
+- Runs on Atlassian Forge with zero external egress.
 
 [Read the full Glossary & Acronym Dictionary guide](/GLOSSARY_STUDIO_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/914155324?hosting=cloud&tab=overview)
+
+---
+
+## Without an app
+
+1. Create a top-level **Glossary** page in your main space with a 4-column table: **Term**, **Acronym**, **Category**, **Definition**.
+2. Pin a link to it in your space sidebar shortcuts and keep entries sorted alphabetically so readers can use `Ctrl+F` / `Cmd+F`.
+
+**Trade-off:** each other page that wants to show the glossary needs either a link back or a manual copy (which quickly drifts out of date).
 
 <script type="application/ld+json">
 {

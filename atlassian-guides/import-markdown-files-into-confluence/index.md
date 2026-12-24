@@ -7,25 +7,11 @@ description: "How to move single Markdown files or whole folders of .md docs int
 
 **Published by Grey Annex (`https://greyannex.com`) · December 2026**
 
-Confluence Cloud does not have a built-in bulk importer for `.md` files or nested documentation folders. Depending on how many files you have, there are three practical ways to move Markdown into Confluence.
+Confluence Cloud has no built-in bulk Markdown folder importer — you can import a whole `.md` folder as a page tree inside Confluence with a Forge app, or copy rendered previews or script the Confluence REST API by hand.
 
 ---
 
-## Option 1: Copy rendered preview (best for 1–5 files)
-
-1. Open the `.md` file in VS Code, GitHub, or another Markdown previewer.
-2. Copy the **rendered preview** (not the raw `#` / `**` source text).
-3. Paste into a new Confluence page. Confluence usually keeps headings, bold text, links, lists and basic tables intact.
-
----
-
-## Option 2: Script the Confluence REST API (best for custom pipelines)
-
-For automated publishing from a Git repository, convert each `.md` file to HTML/storage format with a Markdown library (for example Python `markdown`) and `POST` pages via the Confluence REST API under a target parent page ID.
-
----
-
-## Option 3: Import a whole folder inside Confluence
+## Import a whole folder inside Confluence
 
 If you want a non-scripted upload that preserves folder nesting, **Markdown Tree Studio** lets you select a local folder of `.md` files, preview the exact Confluence page tree it will create, and create every page in one run without overwriting existing pages.
 
@@ -67,9 +53,18 @@ Handbook
 - **Local images** sitting beside your `.md` files are **not uploaded yet** (`https://` image URLs display).
 - **Links between imported `.md` files** stay as plain text until updated manually.
 - Existing Confluence pages are never overwritten.
-- **Price:** free for up to 10 users, then $0.39/user/month. Runs on Atlassian Forge with zero external egress.
+- Runs on Atlassian Forge with zero external egress.
 
 [Read the full Markdown Tree Studio guide](/MARKDOWN_TREE_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919?hosting=cloud&tab=overview)
+
+---
+
+## Without an app
+
+- **For 1–5 files:** open each `.md` file in VS Code or GitHub, copy the **rendered preview** (not the raw `#` / `**` source), and paste it into a Confluence page.
+- **For automated Git pipelines:** convert each `.md` file to HTML/storage format (for example with Python `markdown`) and `POST` pages via the Confluence REST API under a target parent page ID.
+
+**Trade-off:** pasting works only file by file, while a REST API script requires maintaining code and managing API credentials.
 
 <script type="application/ld+json">
 {
@@ -81,7 +76,7 @@ Handbook
       "name": "Can Confluence Cloud import a folder of Markdown files natively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. You can copy rendered previews one file at a time, write a Confluence REST API script, or use a Marketplace app like Markdown Tree Studio to preview and import a folder as a nested Confluence page tree."
+        "text": "No. You can use a Marketplace app like Markdown Tree Studio to preview and import a folder as a nested Confluence page tree, or copy rendered previews one file at a time or write a Confluence REST API script."
       }
     },
     {

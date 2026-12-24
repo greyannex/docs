@@ -7,25 +7,11 @@ description: "Why Mermaid diagrams imported as shapes stop being editable as tex
 
 **Published by Grey Annex (`https://greyannex.com`) · December 2026**
 
-Some diagram tools let you import Mermaid syntax once and convert it into visual shapes on a canvas. That makes it easy to drag boxes around, but once the diagram is stored as shapes you are editing the shapes rather than the original Mermaid text.
-
-Here are two ways to keep diagrams cleanly editable as Mermaid source.
+Shape-based diagram tools convert Mermaid syntax into canvas shapes — you can keep diagrams editable as plain text with a text-based Mermaid macro, or keep a separate copy of the source text alongside the diagram by hand.
 
 ---
 
-## Option 1: Keep the source text alongside the diagram (no extra app needed)
-
-If you use a shape-based diagram tool or static exported images:
-
-1. Save a copy of the original Mermaid source text inside a collapsed **Expand** macro directly beneath the diagram (or attach a `.mmd` file to the same page).
-2. Whenever the diagram needs an update, edit the saved Mermaid text in one place and re-import or re-export the updated diagram.
-3. Put a short note next to the diagram naming which copy is authoritative so teammates don't edit the shapes in one place and the text in another.
-
-**Trade-off:** you keep the source safe, but you still maintain two copies (the diagram and its text source) and re-import manually after edits.
-
----
-
-## Option 2: Store the diagram strictly as editable Mermaid text
+## Store the diagram strictly as editable Mermaid text
 
 **Mermaid Diagram Studio** stores the plain Mermaid source directly on Atlassian Forge instead of converting it to static shapes. Every time you open **Edit**, you change the exact Mermaid text and see the rendered vector diagram update live.
 
@@ -41,6 +27,17 @@ If you use a shape-based diagram tool or static exported images:
 
 [Read the full Mermaid Diagram Studio guide](/MERMAID_STUDIO_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3600170643/mermaid-diagram-studio?hosting=cloud&tab=overview)
 
+---
+
+## Without an app
+
+If you use a shape-based diagram tool or static exported images:
+
+1. Save the original Mermaid source text inside a collapsed **Expand** macro beneath the diagram (or attach a `.mmd` file to the page).
+2. Add a short note marking the saved text copy authoritative, and re-import or re-export after edits.
+
+**Trade-off:** you keep the source safe, but you still maintain two copies (the diagram and its text source) and re-import manually after edits.
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,7 +48,7 @@ If you use a shape-based diagram tool or static exported images:
       "name": "Why can't I re-edit Mermaid syntax after importing it into a shape-based diagram?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When a tool converts Mermaid text into canvas shapes, the diagram is stored as shapes rather than Mermaid source code. Keep the original Mermaid text in a collapsed Expand macro or .mmd attachment so you can revise and re-import it, or use a text-based Mermaid macro that stores the Mermaid source directly."
+        "text": "When a tool converts Mermaid text into canvas shapes, the diagram is stored as shapes rather than Mermaid source code. Use a text-based Mermaid macro such as Mermaid Diagram Studio that stores the Mermaid source directly, or keep the original Mermaid text in a collapsed Expand macro or .mmd attachment so you can revise and re-import it."
       }
     },
     {

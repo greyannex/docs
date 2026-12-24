@@ -7,23 +7,11 @@ description: "How to add flowcharts, sequence diagrams and Gantt charts to Confl
 
 **Published by Grey Annex (`https://greyannex.com`) · December 2026**
 
-Mermaid lets you write flowcharts, sequence diagrams, ER diagrams, state diagrams and Gantt charts as plain text. Confluence Cloud stores Mermaid text inside a normal code block, **but does not draw the diagram natively**.
-
-Here are two ways to show Mermaid diagrams on a Confluence Cloud page.
+Confluence Cloud stores Mermaid text in a code block but does not draw the diagram natively — you can render and edit diagrams directly on the page with a Forge macro, or export static images by hand.
 
 ---
 
-## Option 1: Without an app (free, static image)
-
-1. Paste your Mermaid code into the official [Mermaid Live Editor](https://mermaid.live) in your browser.
-2. Export the result as **PNG** or **SVG** and upload the image onto your Confluence page.
-3. Optional: paste the raw Mermaid text into a collapsed **Expand** macro underneath so the next editor can copy, change, and re-export the image later.
-
-**Trade-off:** every change requires leaving Confluence, re-exporting, and replacing the image.
-
----
-
-## Option 2: Render and edit directly on the page
+## Render and edit directly on the page
 
 If your team updates diagrams often, **Mermaid Diagram Studio** renders Mermaid inside Confluence Cloud pages (and Jira Cloud issues) with live preview as you type. It runs on Atlassian Forge with **zero declared outbound network permissions**, so the bundled Mermaid library renders directly in the browser and diagram text stays on your Atlassian site.
 
@@ -46,15 +34,23 @@ flowchart LR
 
 - **Reader view:** published pages show the clean vector diagram at full width with no editor box. Hover or focus the diagram for **Zoom**, **Fit**, **Full screen**, **SVG** and **4× PNG** export (capped at 3,840 × 4,096 px).
 - **Existing code blocks:** if a page already contains Mermaid code blocks, the editor lists them in page order so you can load any block in one click.
-- **Drafts & copied pages:** diagrams save on Confluence drafts and carry over automatically when a page is copied.
+- **Drafts & copied pages:** diagrams save on Confluence drafts and copy to a copied page once someone who can edit that page opens it.
 
 ![Copied Confluence page dialog showing a diagram preserved automatically](/assets/mermaid_copy_page.png)
 
 - **Export view:** Confluence's export view includes the diagram's Mermaid source text.
 - **Theme:** follows Confluence's light or dark theme automatically.
-- **Price:** free for up to 10 users, then $0.29/user/month.
 
 [Read the full Mermaid Diagram Studio guide](/MERMAID_STUDIO_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3600170643?hosting=cloud&tab=overview) · [Read the zero-egress security overview](/atlassian-guides/zero-egress-mermaid-diagrams-confluence/)
+
+---
+
+## Without an app
+
+1. Paste your Mermaid code into the official [Mermaid Live Editor](https://mermaid.live), export it as **PNG** or **SVG**, and upload the image onto your Confluence page.
+2. Optional: paste the raw Mermaid text into a collapsed **Expand** macro underneath so the next editor can update and re-export it later.
+
+**Trade-off:** every change requires leaving Confluence, re-exporting, and replacing the image.
 
 <script type="application/ld+json">
 {
@@ -66,7 +62,7 @@ flowchart LR
       "name": "Does Confluence Cloud render Mermaid code blocks natively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Confluence Cloud stores Mermaid syntax as plain text inside a code block. You can either export an image from an external editor like mermaid.live or use a Marketplace app such as Mermaid Diagram Studio."
+        "text": "No. Confluence Cloud stores Mermaid syntax as plain text inside a code block. You can use a Marketplace app such as Mermaid Diagram Studio to render and edit diagrams on the page, or export a static image from an external editor like mermaid.live."
       }
     },
     {
@@ -74,7 +70,7 @@ flowchart LR
       "name": "What happens to a Mermaid diagram when I copy a Confluence page?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With Mermaid Diagram Studio, diagrams are carried over automatically when a page is copied so readers see the diagram right away without re-pasting the source text."
+        "text": "With Mermaid Diagram Studio, a copied page gets its diagram once someone who can edit it opens the page, with no need to paste the source text again."
       }
     },
     {

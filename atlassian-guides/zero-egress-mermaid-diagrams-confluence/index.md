@@ -7,13 +7,7 @@ description: "How to render Mermaid diagrams in Confluence Cloud and Jira Cloud 
 
 **Published by Grey Annex (`https://greyannex.com`) · December 2026**
 
-Engineering teams use Mermaid syntax to keep architecture flowcharts, sequence diagrams, ER diagrams, and Gantt charts as plain text alongside their documentation. Confluence Cloud does not render Mermaid code blocks natively, so teams turn to Marketplace apps—where enterprise security reviews often stall over one question: **does the diagram text leave our Atlassian site?**
-
----
-
-## Why security reviews flag many diagram apps
-
-Traditional Atlassian Connect apps—and some hybrid Forge apps—run on vendor-hosted servers or call external rendering APIs, external CDNs, or telemetry endpoints. During procurement or infosec review, that triggers vendor risk assessments, Data Processing Agreements, and data-residency questions for architecture diagrams that often contain internal service names and workflows.
+Confluence Cloud does not render Mermaid diagrams natively — you can keep diagram text on your Atlassian site with a zero-egress Forge macro, or render static images locally by hand.
 
 ---
 
@@ -38,6 +32,21 @@ Traditional Atlassian Connect apps—and some hybrid Forge apps—run on vendor-
 - [Read the full Mermaid Diagram Studio User Guide](../../MERMAID_STUDIO_GUIDE.md)
 - [View and install Mermaid Diagram Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3600170643)
 
+---
+
+## Why security reviews flag many diagram apps
+
+Traditional Atlassian Connect apps—and some hybrid Forge apps—run on vendor-hosted servers or call external rendering APIs, external CDNs, or telemetry endpoints. During procurement or infosec review, that triggers vendor risk assessments, Data Processing Agreements, and data-residency questions for architecture diagrams that often contain internal service names and workflows.
+
+---
+
+## Without an app
+
+1. Render Mermaid locally on your own machine (for example with `mermaid-cli` / `mmdc`) so diagram text stays off third-party servers, then upload the resulting **PNG** or **SVG** to Confluence.
+2. Keep the raw Mermaid text inside a collapsed **Expand** macro underneath so teammates can edit and re-export it locally.
+
+**Trade-off:** diagram text stays off external rendering servers, but every edit requires re-exporting locally and replacing the image on the page.
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,7 +57,7 @@ Traditional Atlassian Connect apps—and some hybrid Forge apps—run on vendor-
       "name": "Does Confluence Cloud render Mermaid diagrams natively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Confluence Cloud stores Mermaid text inside standard code blocks without rendering a diagram. A Marketplace macro such as Mermaid Diagram Studio is required to render interactive diagrams inline."
+        "text": "No. Confluence Cloud stores Mermaid text inside standard code blocks without rendering a diagram. Use a zero-egress Marketplace macro such as Mermaid Diagram Studio to render interactive diagrams inline on your Atlassian site, or render static PNG/SVG images locally on your own machine and upload them."
       }
     },
     {
