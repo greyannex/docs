@@ -10,7 +10,11 @@ description: "Set up and use Grey Annex apps, and fix common Jira and Confluence
 ## Fix a problem, with or without an app
 
 - [Mermaid diagrams in Confluence](/atlassian-guides/mermaid-diagrams-in-confluence/)
+- [Auto-convert pasted Mermaid code blocks in Confluence Cloud](/atlassian-guides/auto-convert-pasted-mermaid-code-blocks-confluence/)
+- [Keep Mermaid diagrams editable as text in Confluence Cloud](/atlassian-guides/edit-mermaid-diagram-text-vs-shapes-confluence/)
+- [Paste Markdown with embedded Mermaid blocks into Confluence Cloud](/atlassian-guides/paste-markdown-with-mermaid-into-confluence/)
 - [Import Markdown files into Confluence](/atlassian-guides/import-markdown-files-into-confluence/)
+- [Authenticate automated Markdown imports to Confluence Cloud safely](/atlassian-guides/secure-auth-import-markdown-confluence-api/)
 - [Create a glossary in Confluence](/atlassian-guides/create-a-glossary-in-confluence/)
 - [Rename, merge or delete Jira labels in bulk](/atlassian-guides/bulk-rename-merge-jira-labels/)
 - [Add text, links or notes to a Jira dashboard](/atlassian-guides/text-gadget-jira-cloud-dashboard/)
