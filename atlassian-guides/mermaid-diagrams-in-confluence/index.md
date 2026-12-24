@@ -34,7 +34,7 @@ flowchart LR
 
 - **Reader view:** published pages show the clean vector diagram at full width with no editor box. Hover or focus the diagram for **Zoom**, **Fit**, **Full screen**, **SVG** and **4× PNG** export (capped at 3,840 × 4,096 px).
 - **Existing code blocks:** if a page already contains Mermaid code blocks, the editor lists them in page order so you can load any block in one click.
-- **Drafts & copied pages:** diagrams save on Confluence drafts and carry over automatically when a page is copied.
+- **Drafts & copied pages:** diagrams save on Confluence drafts and copy to a copied page once someone who can edit that page opens it.
 
 ![Copied Confluence page dialog showing a diagram preserved automatically](/assets/mermaid_copy_page.png)
 
@@ -70,7 +70,7 @@ flowchart LR
       "name": "What happens to a Mermaid diagram when I copy a Confluence page?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With Mermaid Diagram Studio, diagrams are carried over automatically when a page is copied so readers see the diagram right away without re-pasting the source text."
+        "text": "With Mermaid Diagram Studio, a copied page gets its diagram once someone who can edit it opens the page so readers see the diagram right away without re-pasting the source text."
       }
     },
     {
