@@ -1,6 +1,6 @@
 ---
-title: "Glossary & Acronym Dictionary: one shared glossary for your Confluence space"
-description: "Keep one searchable A to Z list of terms and acronyms for a whole Confluence space or Jira project, and show it on any page."
+title: "Glossary for Confluence — Glossary & Acronym Dictionary (Confluence glossary app)"
+description: "Confluence glossary app for a shared A to Z glossary for Confluence spaces and Jira projects. Search terms, import CSV or JSON, and show the same list on any page."
 ---
 
 # Glossary & Acronym Dictionary — User Guide
@@ -109,7 +109,7 @@ The app works in Confluence as soon as it's installed. To add it to Jira on the 
       "operatingSystem": "Atlassian Confluence Cloud, Atlassian Jira Cloud",
       "url": "https://greyannex.com/GLOSSARY_STUDIO_GUIDE.html",
       "installUrl": "https://marketplace.atlassian.com/apps/914155324",
-      "description": "Keep one searchable A to Z list of terms and acronyms for a whole Confluence space or Jira project, and show it on any page.",
+      "description": "Confluence glossary app for a shared A to Z glossary for Confluence spaces and Jira projects. Search terms, import CSV or JSON, and show the same list on any page.",
       "publisher": {
         "@type": "Organization",
         "name": "Grey Annex",
