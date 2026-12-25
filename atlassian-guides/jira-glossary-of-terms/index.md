@@ -15,7 +15,7 @@ You can keep one searchable Jira glossary inside every issue in a Jira project w
 
 **Glossary & Acronym Dictionary** stores one searchable A–Z glossary per Jira project (or Confluence space). Open the **Glossary & Acronym Dictionary** panel on any issue in that project and everyone sees the same list — update a term once and every issue in that project reflects the change.
 
-![Glossary & Acronym Dictionary panel rendered on Jira issue MC-62 in light mode](/assets/glossary_jira_mc62_live.png)
+![Glossary & Acronym Dictionary panel rendered on Jira issue MC-53 in light mode](/assets/glossary_jira_mc53_live.png)
 
 ### How to enable it in Jira
 
