@@ -41,6 +41,7 @@ The result lists dormant users with days inactive and the monthly and yearly sav
 
 - The minimum dormancy threshold is 14 days, so people back from a short holiday are never flagged.
 - Nothing is changed in your organisation. Confirm each user in admin.atlassian.com before removing access.
+- The user CSV and any side-by-side comparison run **strictly in your browser**. Nothing in the CSV is uploaded to external servers or stored in Forge storage.
 - The "never flag" list and column preferences are kept in your browser only.
 
 ## What is stored
