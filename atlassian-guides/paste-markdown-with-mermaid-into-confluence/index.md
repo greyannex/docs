@@ -16,16 +16,16 @@ When you paste Markdown containing fenced ```` ```mermaid ```` blocks into Confl
 If you prefer keeping both prose and diagrams editable as text on Confluence Cloud, our two Forge apps handle each part separately with zero declared outbound network permissions:
 
 - **Mermaid Diagram Studio** lists any standard `mermaid` code blocks already on a Confluence page in page order, so you can load and render each diagram directly in the browser without re-pasting from scratch (up to 50,000 characters per diagram; SVG and 4× PNG export up to 3,840 × 4,096 px).
-- **Markdown Tree Studio** renders live Markdown (headings, checklists, callouts, footnotes, tables, and code blocks) inside a page macro, or imports a folder of `.md` files into Confluence as a page tree. *(Honest limit: fenced `mermaid` blocks inside a Markdown Tree Studio macro stay displayed as code blocks — render diagrams separately with Mermaid Diagram Studio.)*
+- **Markdown Importer & Viewer for Confluence** renders live Markdown (headings, checklists, callouts, footnotes, tables, and code blocks) inside a page macro, or imports a folder of `.md` files into Confluence as a page tree. *(Honest limit: fenced `mermaid` blocks inside a Markdown Importer & Viewer for Confluence macro stay displayed as code blocks — render diagrams separately with Mermaid Diagram Studio.)*
 
-![Published Confluence Cloud page displaying headings, checklist items, a table, and a dark-mode code block rendered by Markdown Tree Studio](/assets/markdown_reader_live.png)
+![Published Confluence Cloud page displaying headings, checklist items, a table, and a dark-mode code block rendered by Markdown Importer & Viewer for Confluence](/assets/markdown_reader_live.png)
 
 ### Limits to know up front
 
-- **Markdown Tree Studio:** up to 300 pages and 2 MB per import; up to 500 pages per `.zip` export; local images are not uploaded automatically yet (`https` image URLs display); links between imported files stay plain text.
+- **Markdown Importer & Viewer for Confluence:** up to 300 pages and 2 MB per import; up to 500 pages per `.zip` export; local images are not uploaded automatically yet (`https` image URLs display); links between imported files stay plain text.
 - **Mermaid Diagram Studio:** up to 50,000 characters per diagram; Confluence's export view includes the diagram's Mermaid source text.
 
-[Mermaid Diagram Studio guide](/MERMAID_STUDIO_GUIDE.html) · [Markdown Tree Studio guide](/MARKDOWN_TREE_GUIDE.html) · [Mermaid on Marketplace](https://marketplace.atlassian.com/apps/3600170643/mermaid-diagram-studio?hosting=cloud&tab=overview) · [Markdown on Marketplace](https://marketplace.atlassian.com/apps/888871919/markdown-tree-studio?hosting=cloud&tab=overview)
+[Mermaid Diagram Studio guide](/MERMAID_STUDIO_GUIDE.html) · [Markdown Importer & Viewer for Confluence guide](/MARKDOWN_TREE_GUIDE.html) · [Mermaid on Marketplace](https://marketplace.atlassian.com/apps/3600170643/mermaid-diagram-studio?hosting=cloud&tab=overview) · [Markdown on Marketplace](https://marketplace.atlassian.com/apps/888871919/markdown-importer-viewer-for-confluence?hosting=cloud&tab=overview)
 
 ---
 
@@ -51,10 +51,10 @@ If you prefer keeping both prose and diagrams editable as text on Confluence Clo
     },
     {
       "@type": "Question",
-      "name": "Does Markdown Tree Studio render embedded Mermaid diagrams automatically?",
+      "name": "Does Markdown Importer & Viewer for Confluence render embedded Mermaid diagrams automatically?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Inside Markdown Tree Studio's live macro, Mermaid code blocks stay as code blocks. Leave the mermaid block as a standard Confluence code block on the page and load it with Mermaid Diagram Studio to render it as an interactive vector diagram."
+        "text": "No. Inside Markdown Importer & Viewer for Confluence's live macro, Mermaid code blocks stay as code blocks. Leave the mermaid block as a standard Confluence code block on the page and load it with Mermaid Diagram Studio to render it as an interactive vector diagram."
       }
     }
   ]

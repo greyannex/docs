@@ -1,9 +1,9 @@
 ---
-title: "Markdown Tree Studio: import a folder of Markdown into Confluence"
+title: "Markdown Importer & Viewer for Confluence: import a folder of Markdown into Confluence"
 description: "Turn a folder of Markdown files into a Confluence page tree, export pages back to Markdown, and show Markdown on any page. Preview before anything is created."
 ---
 
-# Markdown Tree Studio — User Guide
+# Markdown Importer & Viewer for Confluence — User Guide
 
 **Move a folder of Markdown into Confluence without copying pages one at a time.** Choose the folder, check the page tree it will make, and create every page in one go.
 
@@ -11,9 +11,9 @@ description: "Turn a folder of Markdown files into a Confluence page tree, expor
 - **Export** a page and everything under it as a `.zip` of Markdown files
 - **Show Markdown** on any page with a macro
 
-[View Markdown Tree Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919). No charge for up to 10 users, then $0.39 per user a month.
+[View Markdown Importer & Viewer for Confluence on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919/markdown-importer-viewer-for-confluence). No charge for up to 10 users, then $0.39 per user a month.
 
-![Markdown Tree Studio](./assets/markdown_tree_prod_clean.png)
+![Markdown Importer & Viewer for Confluence](./assets/markdown_tree_prod_clean.png)
 
 **Works in:** Confluence.
 
@@ -63,9 +63,9 @@ The `.zip` mirrors the page tree. A page with children becomes a folder with an 
 
 ## Live Markdown macro
 
-Edit a page, type `/`, and choose **Markdown Tree Studio**. Click **Edit Markdown**, write or paste Markdown, then **Save**. You can save on an unpublished draft page and publish later. Headings, lists, checklists (`- [ ]`, `- [x]`), callouts, footnotes, tables, clickable links, code blocks (readable in dark mode) and images are supported. Each macro keeps its own content, and the app follows your site's light or dark theme automatically.
+Edit a page, type `/`, and choose **Markdown Tree Studio** (the macro keeps its in-app name). Click **Edit Markdown**, write or paste Markdown, then **Save**. You can save on an unpublished draft page and publish later. Headings, lists, checklists (`- [ ]`, `- [x]`), callouts, footnotes, tables, clickable links, code blocks (readable in dark mode) and images are supported. Each macro keeps its own content, and the app follows your site's light or dark theme automatically.
 
-![Markdown Tree Studio macro on a published Confluence page](./assets/markdown_reader_live.png)
+![Markdown Importer & Viewer for Confluence macro on a published Confluence page](./assets/markdown_reader_live.png)
 
 ## What converts, and how
 
@@ -119,7 +119,7 @@ You can only import into spaces where you can create pages, because the app acts
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      "name": "Markdown Tree Studio",
+      "name": "Markdown Importer & Viewer for Confluence",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Atlassian Confluence Cloud",
       "url": "https://greyannex.com/MARKDOWN_TREE_GUIDE.html",

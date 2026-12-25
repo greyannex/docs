@@ -1,9 +1,9 @@
 ---
-title: "Alert Dispatch Studio: turn alerts into Jira issues, without the repeats"
+title: "Inbound Webhook & Alert Router for Jira: turn alerts into Jira issues, without the repeats"
 description: "Give a monitoring tool or script a private web address and each alert becomes a Jira issue. Repeats of the same alert are skipped."
 ---
 
-# Alert Dispatch Studio — User Guide
+# Inbound Webhook & Alert Router for Jira — User Guide
 
 **One outage, one Jira issue.** Give your monitoring tool or script a private web address. Each alert it sends becomes a Jira issue, and repeats of the same alert are skipped instead of filling your backlog.
 
@@ -11,9 +11,9 @@ description: "Give a monitoring tool or script a private web address and each al
 - Skip repeats for up to 7 days
 - See the last 50 deliveries, and why each was accepted or refused
 
-[View Alert Dispatch Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/1292132725). No charge for up to 10 users, then $0.69 per user a month.
+[View Inbound Webhook & Alert Router for Jira on Atlassian Marketplace](https://marketplace.atlassian.com/apps/1292132725/inbound-webhook-alert-router-for-jira). No charge for up to 10 users, then $0.69 per user a month.
 
-![Alert Dispatch Studio](./assets/webhook_router_prod_clean.png)
+![Inbound Webhook & Alert Router for Jira](./assets/webhook_router_prod_clean.png)
 
 **Works in:** Jira (admin page).
 
@@ -23,7 +23,7 @@ The tool must be able to send JSON over HTTPS. Each site has one address, one Ji
 
 ## Set it up
 
-1. Go to **Jira settings → Apps → Alert Dispatch Studio**.
+1. Go to **Jira settings → Apps → Alert Dispatch Studio** (the in-app menu name is still **Alert Dispatch Studio**).
 2. Under **Settings**:
    - **Jira project key** (for example `OPS`), then **Find issue types** and pick the **Issue type to create**.
    - **Summary field**: the dot path to the issue summary in your JSON, for example `alert.title`. Required.
@@ -35,7 +35,7 @@ The tool must be able to send JSON over HTTPS. Each site has one address, one Ji
 4. Under **Try a payload**, click **Load example** and **Preview mapping** to check the result, then **Send test event** to create a real test issue.
 5. Copy the **Webhook address** into your sending tool. The app follows Jira's light or dark theme automatically.
 
-![Alert Dispatch Studio settings and field mappings](./assets/webhook_setup_light.png)
+![Inbound Webhook & Alert Router for Jira settings and field mappings](./assets/webhook_setup_light.png)
 
 ![Trying a sample payload and checking recent deliveries](./assets/webhook_test_deliveries_light.png)
 
