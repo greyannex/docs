@@ -1,9 +1,9 @@
 ---
-title: "Create a glossary in Confluence"
-description: "How to build a searchable company glossary and acronym dictionary in Confluence Cloud, with and without a Marketplace app."
+title: "Glossary for Confluence: create a searchable Confluence glossary"
+description: "Build a shared glossary for Confluence Cloud with a Confluence glossary app or a built-in table page. One searchable A–Z list per space, CSV/JSON import, zero egress."
 ---
 
-# Create a glossary in Confluence
+# Glossary for Confluence: create a searchable team glossary
 
 **Published by Grey Annex (`https://greyannex.com`) · December 2026**
 

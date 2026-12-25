@@ -16,6 +16,8 @@ description: "Set up and use Grey Annex apps, and fix common Jira and Confluence
 - [Import Markdown files into Confluence](/atlassian-guides/import-markdown-files-into-confluence/)
 - [Authenticate automated Markdown imports to Confluence Cloud safely](/atlassian-guides/secure-auth-import-markdown-confluence-api/)
 - [Create a glossary in Confluence](/atlassian-guides/create-a-glossary-in-confluence/)
+- [Entity relationship diagrams in Confluence](/atlassian-guides/entity-relationship-diagrams-in-confluence/)
+- [Import CSV into a Confluence table](/atlassian-guides/import-csv-into-confluence-table/)
 - [Rename, merge or delete Jira labels in bulk](/atlassian-guides/bulk-rename-merge-jira-labels/)
 - [Add text, links or notes to a Jira dashboard](/atlassian-guides/text-gadget-jira-cloud-dashboard/)
 - [Put Mermaid diagrams in Confluence with no outbound network access](/atlassian-guides/zero-egress-mermaid-diagrams-confluence/)
