@@ -35,7 +35,7 @@ Feature flags,Platform,Production,180,2.6
 
 - **Sort & filter:** click any column header to sort (dates sort chronologically; ambiguous `01/02/2026` dates ask whether to use `DMY` or `MDY`) and type in **Filter rows** to narrow the view.
 - **Optional totals & filtered export:** tick **Column totals** on numeric columns for **Sum** and **Avg**, save one shared default view for everyone, and use **Export CSV** inside the macro to download the currently filtered and sorted rows.
-- **Safety & limits:** up to **5,000 rows** per table (**500 shown at once**; filter to inspect others), ~**240 KB** Forge storage limit per item, spreadsheet formula protection on exported cells, draft saving, automatic carry-over on copied pages, and full table rows included in Confluence's export view.
+- **Safety & limits:** up to **5,000 rows** per table (**500 shown at once**; filter to inspect others), ~**240 KB** Forge storage limit per item, spreadsheet formula protection on exported cells, draft saving, copied pages that get the table once an editor opens the copy, and full table rows included in Confluence's export view.
 - **Scope note:** this app turns a CSV or JSON source into its own interactive table macro — it does **not** convert or export an existing native Confluence table into CSV.
 
 [Read the full CSV & JSON Table Studio guide](/CSV_JSON_TABLE_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3191391252?hosting=cloud&tab=overview)
