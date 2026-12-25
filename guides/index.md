@@ -23,12 +23,12 @@ description: "Set up and use Grey Annex apps, and fix common Jira and Confluence
 ## Apps on Atlassian Marketplace
 
 - [Mermaid Diagram Studio](/MERMAID_STUDIO_GUIDE.html)
-- [Markdown Tree Studio](/MARKDOWN_TREE_GUIDE.html)
-- [Bulk Label Governance](/LABEL_GOVERNANCE_GUIDE.html)
+- [Markdown Importer & Viewer for Confluence](/MARKDOWN_TREE_GUIDE.html)
+- [Label Manager & Bulk Cleanup for Jira](/LABEL_GOVERNANCE_GUIDE.html)
 - [CSV & JSON Table Studio](/CSV_JSON_TABLE_GUIDE.html)
 - [Glossary & Acronym Dictionary](/GLOSSARY_STUDIO_GUIDE.html)
 - [Inactive User & License Seat Optimizer](/INACTIVE_SEAT_AUDITOR_GUIDE.html)
-- [Alert Dispatch Studio](/WEBHOOK_ROUTER_GUIDE.html)
+- [Inbound Webhook & Alert Router for Jira](/WEBHOOK_ROUTER_GUIDE.html)
 
 ## Apps not on Marketplace yet
 

@@ -18,16 +18,16 @@
 - **CSV & JSON Table Studio** (Confluence Cloud macro + optional Jira Cloud issue panel) — Sortable, filterable tables from CSV or JSON with numeric Sum/Avg summaries and spreadsheet formula-injection protection; up to 5,000 rows per table.
   - Guide: https://greyannex.com/CSV_JSON_TABLE_GUIDE.html
   - Install: https://marketplace.atlassian.com/apps/3191391252
-- **Bulk Label Governance** (Jira Cloud admin page) — Bulk rename, merge, or remove Jira issue labels across all matching issues with preview counts, Stop control, chunked 50-issue batches, and a 25-run Undo journal.
+- **Label Manager & Bulk Cleanup for Jira** (Jira Cloud admin page) — Bulk rename, merge, or remove Jira issue labels across all matching issues with preview counts, Stop control, chunked 50-issue batches, and a 25-run Undo journal.
   - Guide: https://greyannex.com/LABEL_GOVERNANCE_GUIDE.html
   - Install: https://marketplace.atlassian.com/apps/3718507517
-- **Markdown Tree Studio** (Confluence Cloud macro + space import/export) — Import a folder of Markdown files into a Confluence page tree (up to 1,000 files / 300 pages / 2 MB), export a page tree to `.zip` (up to 500 pages), and render live Markdown in a macro.
+- **Markdown Importer & Viewer for Confluence** (Confluence Cloud macro + space import/export) — Import a folder of Markdown files into a Confluence page tree (up to 1,000 files / 300 pages / 2 MB), export a page tree to `.zip` (up to 500 pages), and render live Markdown in a macro.
   - Guide: https://greyannex.com/MARKDOWN_TREE_GUIDE.html
   - Install: https://marketplace.atlassian.com/apps/888871919
 - **Mermaid Diagram Studio** (Confluence Cloud macro + optional Jira Cloud issue panel) — Bundled Mermaid renderer with 25%–400% zoom, pan, full-screen, auto-detection of existing Mermaid code blocks, strict security mode, and 4x PNG / SVG export.
   - Guide: https://greyannex.com/MERMAID_STUDIO_GUIDE.html
   - Install: https://marketplace.atlassian.com/apps/3600170643
-- **Alert Dispatch Studio** (Jira Cloud admin page + Forge web trigger) — Secret webhook URL converting JSON payloads into Jira issues with dot-path field mapping, priority mapping, and deduplication window.
+- **Inbound Webhook & Alert Router for Jira** (Jira Cloud admin page + Forge web trigger) — Secret webhook URL converting JSON payloads into Jira issues with dot-path field mapping, priority mapping, and deduplication window.
   - Guide: https://greyannex.com/WEBHOOK_ROUTER_GUIDE.html
   - Install: https://marketplace.atlassian.com/apps/1292132725
 - **Inactive User & License Seat Optimizer** (Jira Cloud admin page + optional Confluence Cloud) — Client-side CSV audit of `admin.atlassian.com` user exports to identify dormant users and estimate seat savings without deactivating anyone.

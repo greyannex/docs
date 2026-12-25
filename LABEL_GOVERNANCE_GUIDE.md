@@ -1,9 +1,9 @@
 ---
-title: "Bulk Label Governance: rename, merge and remove Jira labels, with undo"
+title: "Label Manager & Bulk Cleanup for Jira: rename, merge and remove Jira labels, with undo"
 description: "Clean up duplicate Jira labels across every issue from one admin page. See how many issues will change first, stop partway, and undo recent runs."
 ---
 
-# Bulk Label Governance — User Guide
+# Label Manager & Bulk Cleanup for Jira — User Guide
 
 **Turn `front-end`, `FrontEnd` and `frontent` into one label.** Jira has no button to rename or merge a label, so spellings pile up and reports miss issues. This app changes the label on every issue that has it.
 
@@ -13,9 +13,9 @@ description: "Clean up duplicate Jira labels across every issue from one admin p
 - Stop partway and carry on later
 - Undo any of the last 25 runs
 
-[View Bulk Label Governance on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3718507517). No charge for up to 10 users, then $0.39 per user a month.
+[View Label Manager & Bulk Cleanup for Jira on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3718507517/label-manager-bulk-cleanup-for-jira). No charge for up to 10 users, then $0.39 per user a month.
 
-![Bulk Label Governance](./assets/label_governance_prod_clean.png)
+![Label Manager & Bulk Cleanup for Jira](./assets/label_governance_prod_clean.png)
 
 **Works in:** Jira (admin page).
 
@@ -25,7 +25,7 @@ Changes are made with your own Jira permissions, so the app can't touch an issue
 
 ## Open the app
 
-Go to **Jira settings → Apps → Bulk Label Governance**. Only people who can open Jira's app admin pages see it.
+Go to **Jira settings → Apps → Bulk Label Governance** (the in-app menu name is still **Bulk Label Governance**). Only people who can open Jira's app admin pages see it.
 
 ## Quick start
 
@@ -99,7 +99,7 @@ The app acts as the admin who starts the run, so it can only change issues that 
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      "name": "Bulk Label Governance",
+      "name": "Label Manager & Bulk Cleanup for Jira",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Atlassian Jira Cloud",
       "url": "https://greyannex.com/LABEL_GOVERNANCE_GUIDE.html",

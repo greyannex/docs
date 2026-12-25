@@ -13,7 +13,7 @@ Confluence Cloud has no built-in bulk Markdown folder importer — you can impor
 
 ## Import a whole folder inside Confluence
 
-If you want a non-scripted upload that preserves folder nesting, **Markdown Tree Studio** lets you select a local folder of `.md` files, preview the exact Confluence page tree it will create, and create every page in one run without overwriting existing pages.
+If you want a non-scripted upload that preserves folder nesting, **Markdown Importer & Viewer for Confluence** lets you select a local folder of `.md` files, preview the exact Confluence page tree it will create, and create every page in one run without overwriting existing pages.
 
 ### Working folder structure example
 
@@ -35,7 +35,7 @@ Handbook
     └── Escalation
 ```
 
-![Markdown Tree Studio import preview showing a nested folder mapped to a Confluence page tree](/assets/markdown_import_preview.png)
+![Markdown Importer & Viewer for Confluence import preview showing a nested folder mapped to a Confluence page tree](/assets/markdown_import_preview.png)
 
 ### Live Markdown macro & `.zip` export
 
@@ -55,7 +55,7 @@ Handbook
 - Existing Confluence pages are never overwritten.
 - Runs on Atlassian Forge with zero external egress.
 
-[Read the full Markdown Tree Studio guide](/MARKDOWN_TREE_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919?hosting=cloud&tab=overview)
+[Read the full Markdown Importer & Viewer for Confluence guide](/MARKDOWN_TREE_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919/markdown-importer-viewer-for-confluence?hosting=cloud&tab=overview)
 
 ---
 
@@ -76,12 +76,12 @@ Handbook
       "name": "Can Confluence Cloud import a folder of Markdown files natively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. You can use a Marketplace app like Markdown Tree Studio to preview and import a folder as a nested Confluence page tree, or copy rendered previews one file at a time or write a Confluence REST API script."
+        "text": "No. You can use a Marketplace app like Markdown Importer & Viewer for Confluence to preview and import a folder as a nested Confluence page tree, or copy rendered previews one file at a time or write a Confluence REST API script."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Markdown Tree Studio overwrite existing Confluence pages?",
+      "name": "Does Markdown Importer & Viewer for Confluence overwrite existing Confluence pages?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. The import previews the page tree first and never overwrites pages that already exist in the target space."

@@ -13,9 +13,9 @@ You can skip Confluence API tokens altogether by importing Markdown folders insi
 
 ## Manual folder imports inside Confluence (no API token needed)
 
-When teammates who don't manage CI pipelines or API tokens need to move a folder of `.md` files into Confluence, **Markdown Tree Studio** runs directly inside Confluence Cloud on Atlassian Forge with **zero declared outbound network permissions** — no external server, scripts, or API tokens required.
+When teammates who don't manage CI pipelines or API tokens need to move a folder of `.md` files into Confluence, **Markdown Importer & Viewer for Confluence** runs directly inside Confluence Cloud on Atlassian Forge with **zero declared outbound network permissions** — no external server, scripts, or API tokens required.
 
-![Markdown Tree Studio previewing a Confluence page tree from a folder of Markdown files before creating any pages](/assets/markdown_import_preview.png)
+![Markdown Importer & Viewer for Confluence previewing a Confluence page tree from a folder of Markdown files before creating any pages](/assets/markdown_import_preview.png)
 
 ### What to expect
 
@@ -24,7 +24,7 @@ When teammates who don't manage CI pipelines or API tokens need to move a folder
 - **Export back out:** exports a page tree as a `.zip` of Markdown files (up to 500 pages).
 - **Limits:** up to 300 pages and 2 MB per import; local images are not uploaded automatically yet (`https` image URLs display); links between imported files stay plain text.
 
-[Read the full Markdown Tree Studio guide](/MARKDOWN_TREE_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919/markdown-tree-studio?hosting=cloud&tab=overview)
+[Read the full Markdown Importer & Viewer for Confluence guide](/MARKDOWN_TREE_GUIDE.html) · [View on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919/markdown-importer-viewer-for-confluence?hosting=cloud&tab=overview)
 
 ---
 
@@ -50,7 +50,7 @@ For unattended REST API imports from CI:
       "name": "Can non-technical teammates import Markdown folders into Confluence without API tokens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Markdown Tree Studio runs inside Confluence Cloud on Atlassian Forge, previews the page tree before creating pages, and needs no API tokens or external scripts."
+        "text": "Yes. Markdown Importer & Viewer for Confluence runs inside Confluence Cloud on Atlassian Forge, previews the page tree before creating pages, and needs no API tokens or external scripts."
       }
     },
     {
