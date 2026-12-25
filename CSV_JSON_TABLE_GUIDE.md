@@ -13,7 +13,7 @@ description: "Paste or import CSV or JSON and get a table on the page that peopl
 - One saved view for everyone who opens the page
 - Export just the rows you filtered
 
-[View CSV & JSON Table Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3191391252). No charge for up to 10 users, then $0.49 per user a month.
+[View CSV & JSON Table Studio on Atlassian Marketplace](https://marketplace.atlassian.com/apps/3191391252). No charge for up to 10 users, then $0.29 per user a month.
 
 ![CSV & JSON Table Studio](./assets/table_studio_prod_clean.png)
 
