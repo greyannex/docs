@@ -11,7 +11,7 @@ description: "Upload the user export from your Atlassian admin site to see who h
 - Names and emails are read in your browser and never stored
 - It never removes anyone: you act on the list yourself
 
-[View Inactive User & License Seat Optimizer on Atlassian Marketplace](https://marketplace.atlassian.com/apps/1585311534). No charge for up to 10 users, then $0.59 per user a month.
+[View Inactive User & License Seat Optimizer on Atlassian Marketplace](https://marketplace.atlassian.com/apps/1585311534). No charge for up to 10 users, then $0.39 per user a month.
 
 ![Inactive User & License Seat Optimizer](./assets/seat_auditor_prod_clean.png)
 

@@ -11,7 +11,7 @@ description: "Give a monitoring tool or script a private web address and each al
 - Skip repeats for up to 7 days
 - See the last 50 deliveries, and why each was accepted or refused
 
-[View Inbound Webhook & Alert Router for Jira on Atlassian Marketplace](https://marketplace.atlassian.com/apps/1292132725/inbound-webhook-alert-router-for-jira). No charge for up to 10 users, then $0.69 per user a month.
+[View Inbound Webhook & Alert Router for Jira on Atlassian Marketplace](https://marketplace.atlassian.com/apps/1292132725/inbound-webhook-alert-router-for-jira). No charge for up to 10 users, then $0.39 per user a month.
 
 ![Inbound Webhook & Alert Router for Jira](./assets/webhook_router_prod_clean.png)
 

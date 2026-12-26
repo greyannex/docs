@@ -1,6 +1,6 @@
 # Privacy Policy — Grey Annex
 
-**Effective:** December 18, 2026
+**Effective:** December 25, 2026
 **Publisher:** Grey Annex
 
 Our apps run entirely on Atlassian's Forge platform. They keep their data in your Atlassian site's app storage and send nothing to us or to anyone else. We cannot see your data.
@@ -85,7 +85,7 @@ Each app's user guide explains why it needs each scope.
 - **Your rights.** You control your data through the apps and your Atlassian site. Edit or delete it in the app, or uninstall the app to remove all of it. We hold no copy, so you or your site admin handle any request to see or delete data; email us if you'd like help.
 - **Security.** See our [Security Policy](./SECURITY.md).
 - **Children.** The apps are business tools and are not meant for children.
-- **Changes.** If we change this policy we will update the effective date. Before any change to what the apps store, we will post a notice here at least 30 days in advance.
+- **Changes.** If we change this policy we will update the effective date. Before we change what an app stores, we will post a notice here at least 30 days in advance if any customer has that app installed.
 
 ## Contact
 
