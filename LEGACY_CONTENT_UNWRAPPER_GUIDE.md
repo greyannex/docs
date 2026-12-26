@@ -18,7 +18,7 @@ Legacy Content Unwrapper scans a Confluence space for pages holding the migratio
 
 ## Safe undo & Page History
 
-Every unwrap runs an `expectedVersion` conflict check and writes **one** page version with `minorEdit: true` so page watchers are not emailed. To undo an unwrap, open the page's **Page history** and restore the previous version.
+Every unwrap runs an `expectedVersion` conflict check and writes **one** page version, sent as a minor edit. To undo an unwrap, open the page's **Page history** and restore the previous version.
 
 ## Exporting scan results
 

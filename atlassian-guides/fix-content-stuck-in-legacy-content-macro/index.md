@@ -44,5 +44,5 @@ For larger spaces, unwrapping via ADF preserves nested macros without re-wrappin
 2. Lift each valid `attrs.parameters.nestedContent.content` array out of the `legacy-content` extension node.
 3. If the wrapper sat inside a `panel` and a lifted block cannot sit inside a panel, split that enclosing `panel` into before/after sibling panels around the lifted block so the resulting ADF obeys Cloud's nesting rules. (Blocks allowed inside panels can stay in the same panel.)
 4. Never drop a wrapper that lacks valid `nestedContent.content` or contains an unknown node type — leave it untouched inside the macro for manual review.
-5. Save with `PUT /wiki/api/v2/pages/{pageId}` using the next `version.number` and `"minorEdit": true` so watchers aren't emailed and Confluence **Page history** can restore the previous version in one click.
+5. Save with `PUT /wiki/api/v2/pages/{pageId}` using the next `version.number` and `"minorEdit": true`, so Confluence **Page history** can restore the previous version in one click.
 6. Re-open the page in the editor, make a no-op edit, and publish once to confirm Confluence does not re-wrap the content.
