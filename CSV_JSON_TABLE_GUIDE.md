@@ -68,7 +68,8 @@ Anyone who can see the page or issue can view the table. Saving needs permission
 
 **Public pages:** If your site lets people open this space without signing in (anonymous access), they can see this too, but can't change it. On a page shared with a Confluence public link, Confluence hides all Marketplace apps, including this one.
 
-Restoring an older version of the page doesn't bring back older content in this app. To keep a copy, export it first.
+- On Confluence **page templates**, the macro displays a clean message (*"Add a table here. It is saved with this template."*) with no error. Confluence **Search text** config indexes table headers and sample text; the Confluence Search text hint is automatically hidden inside Jira issue panels.
+- Restoring an older version of the page doesn't bring back older content in this app. To keep a copy, export it first.
 
 ## Use it in Jira
 

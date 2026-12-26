@@ -7,13 +7,13 @@ description: "How to turn existing Mermaid code blocks on a Confluence Cloud pag
 
 **Published by Grey Annex (`https://greyannex.com`) · December 2026**
 
-Confluence doesn't render pasted `mermaid` code blocks on its own — you can load existing blocks into a diagram macro in one click, or export static images by hand.
+Confluence doesn't render pasted `mermaid` code blocks on its own — you can convert selected Mermaid code blocks into rendered diagram macros in one click (in a single minor-edit page version), or export static images by hand.
 
 ---
 
-## Load existing code blocks directly on the page
+## One-click batch conversion on Confluence pages
 
-If you already have pages with Mermaid code blocks and don't want to delete them or export images by hand, **Mermaid Diagram Studio** detects existing `mermaid` code blocks on the current Confluence page and lists them in page order inside the editor. You can load any block in one click and render it directly in the browser.
+If you already have pages with Mermaid code blocks and don't want to delete them or export images by hand, **Mermaid Diagram Studio** detects existing `mermaid` code blocks on the current Confluence page and lists them in page order inside the editor. You can load a single block or click **Convert all Mermaid code blocks on this page** to preview every valid Mermaid block (non-Mermaid blocks such as Python are excluded), tick the blocks you want, and convert them in one `minorEdit` page update with version-conflict protection. *(Hold until Mermaid Diagram Studio 4.x is released to production.)*
 
 ![Mermaid Diagram Studio editor on a light Confluence page showing the Mermaid code blocks panel, editable source, and live vector preview](/assets/mermaid_editor_light.png)
 

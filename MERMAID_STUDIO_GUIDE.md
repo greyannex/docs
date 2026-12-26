@@ -44,6 +44,9 @@ flowchart LR
 
 When the studio opens, it reads the page or issue it sits on and lists its Mermaid code blocks in page order, including blocks inside panels and expands. A code block counts if its language is `mermaid`, or if it starts with a Mermaid header such as `flowchart`, `sequenceDiagram` or `gantt`. Click a block to load it into the editor.
 
+- **Follow a code block safely:** On Confluence pages, ticking **Follow this code block** tracks that block when the page is edited. If blocks are inserted, reordered, or deleted so the page structure no longer matches, the macro keeps your last good diagram, unticks follow mode, and shows: *"The code blocks on this page changed. Choose the block to follow again."*
+- **One-click batch conversion (Confluence):** Click **Convert all Mermaid code blocks on this page** to preview every valid Mermaid code block (non-Mermaid blocks such as Python are excluded). Tick the blocks you want and convert them in a single minor-edit page version (`minorEdit: true`), with a version-conflict check so concurrent edits are never overwritten. In Jira issue panels, the Confluence **Search text** hint and batch conversion button are hidden.
+
 ## View, zoom and export
 
 - **Zoom** from 25% to 400%, click **Fit** to show the whole diagram, drag to pan, and use **Full screen** for large diagrams. Normal scrolling scrolls the page; hold **Ctrl** (or **Cmd** on Mac) and scroll to zoom. On a phone at 100%, one finger scrolls the page.
@@ -94,7 +97,8 @@ The app works in Confluence as soon as it's installed. To add it to Jira on the 
 | Scope | Why |
 | --- | --- |
 | `storage:app` | Save each diagram on your site. |
-| `read:page:confluence`, `read:jira-work` | Read the page or issue the app sits on to find Mermaid code blocks. The app never edits them. |
+| `read:page:confluence`, `read:jira-work` | Read the page or issue the app sits on to find Mermaid code blocks. |
+| `write:page:confluence` | Replace selected Mermaid code blocks with Mermaid Studio macros when you explicitly run one-click conversion on a Confluence page. |
 
 ## FAQ
 
