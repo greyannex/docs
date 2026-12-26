@@ -75,7 +75,8 @@ Edit a page, type `/`, and choose **Markdown Tree Studio** (the macro keeps its 
 | Task list items (`- [ ]`, `- [x]`) | Checkboxes in the live macro; plain list items with brackets in Confluence export view |
 | Callouts, footnotes, collapsible `<details>` | Rendered in the live macro |
 | Links | `http`, `https` and `mailto` links only; others become plain text |
-| Images | `https` images display; `http` images become links; relative paths such as `./img.png` become plain text, because the image files are not uploaded |
+| Images | Local PNG, JPEG, GIF, and WebP images referenced by imported Markdown (including Obsidian `![[image.png\|300]]` embeds) are verified by file header bytes and uploaded directly as Confluence page attachments with zero external network access. `https` images continue to display via Confluence URL; `http` images become links; missing local images fall back cleanly to alt text. |
+| Internal links | Relative links to other imported `.md` files (and Obsidian `[[Page]]` links) become Confluence `<ac:link>` page links. |
 | Raw HTML | Shown as text, never run (only safe inline formatting tags such as `<br>`, `<sub>`, `<sup>`, `<kbd>` and `<details>`/`<summary>`) |
 
 ## Copied pages and export view
@@ -95,7 +96,8 @@ Edit a page, type `/`, and choose **Markdown Tree Studio** (the macro keeps its 
 
 **Public pages:** If your site lets people open this space without signing in (anonymous access), they can see this too, but can't change it. On a page shared with a Confluence public link, Confluence hides all Marketplace apps, including this one.
 
-Restoring an older version of the page doesn't bring back older content in this app. For the live Markdown macro, copy the Markdown text from the editor to keep a backup (Export .zip exports Confluence pages, not macro storage).
+- Confluence **Search text** config indexes headings and opening text from the live Markdown macro. On Confluence page templates, the macro shows a clean template placeholder message instead of an error.
+- Restoring an older version of the page doesn't bring back older content in this app. For the live Markdown macro, copy the Markdown text from the editor to keep a backup (Export .zip exports Confluence pages, not macro storage).
 
 ## Permissions
 
@@ -103,7 +105,8 @@ Restoring an older version of the page doesn't bring back older content in this 
 | --- | --- |
 | `storage:app` | Save macro content and the progress of imports and exports. |
 | `read:space:confluence`, `read:page:confluence` | List a space's pages for the page picker, and read the pages you export. |
-| `write:page:confluence` | Create the pages you import. |
+| `write:page:confluence` | Create the pages you import and update newly created pages (only while at version 1) to link uploaded attachments and imported pages. |
+| `read:content-details:confluence`, `write:attachment:confluence` | Upload local images from your Markdown folder as Confluence page attachments with zero external egress (preserving Runs on Atlassian). |
 
 You can only import into spaces where you can create pages, because the app acts with your Confluence permissions.
 

@@ -11,7 +11,7 @@ description: "Upload the user export from your Atlassian admin site to see who h
 - Names and emails are read in your browser and never stored
 - It never removes anyone: you act on the list yourself
 
-[View Inactive User & License Seat Optimizer on Atlassian Marketplace](https://marketplace.atlassian.com/apps/1585311534). No charge for up to 10 users, then $0.59 per user a month.
+[View Inactive User & License Seat Optimizer on Atlassian Marketplace](https://marketplace.atlassian.com/apps/1585311534). No charge for up to 10 users, then $0.39 per user a month.
 
 ![Inactive User & License Seat Optimizer](./assets/seat_auditor_prod_clean.png)
 
@@ -41,6 +41,7 @@ The result lists dormant users with days inactive and the monthly and yearly sav
 
 - The minimum dormancy threshold is 14 days, so people back from a short holiday are never flagged.
 - Nothing is changed in your organisation. Confirm each user in admin.atlassian.com before removing access.
+- The user CSV and any side-by-side comparison run **strictly in your browser**. Nothing in the CSV is uploaded to external servers or stored in Forge storage.
 - The "never flag" list and column preferences are kept in your browser only.
 
 ## What is stored

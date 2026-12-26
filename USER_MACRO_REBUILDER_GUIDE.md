@@ -1,5 +1,7 @@
 # User Macro Rebuilder — User Guide
 
+![User Macro Rebuilder rendering on a Confluence Cloud page](assets/user_macro_rebuilder_prod_clean.png)
+
 **Works in:** Confluence Cloud (a page in Confluence settings, and a macro you can put on any page)
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. Rebuilt macros are kept in your site's Forge app storage.
 **Cloud:** commercial Confluence Cloud only. Not offered for Atlassian Government Cloud.

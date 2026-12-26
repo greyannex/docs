@@ -11,7 +11,7 @@ description: "Confluence glossary app for a shared A to Z glossary for Confluenc
 - Filter by letter or category
 - Find out straight away if a term is already taken, or if an acronym is shared
 
-[View Glossary & Acronym Dictionary on Atlassian Marketplace](https://marketplace.atlassian.com/apps/914155324). No charge for up to 10 users, then $0.55 per user a month.
+[View Glossary & Acronym Dictionary on Atlassian Marketplace](https://marketplace.atlassian.com/apps/914155324). No charge for up to 10 users, then $0.29 per user a month.
 
 ![Glossary & Acronym Dictionary](./assets/glossary_studio_prod_clean.png)
 
@@ -29,7 +29,7 @@ The glossary is saved on your own Atlassian site. The app runs on Atlassian's ow
 3. Add terms with the form (**Term**, **Acronym**, **Category**, **Definition**, then **Add term to draft**), or edit the glossary under **Advanced (JSON)**.
 4. Click **Save** (works on unpublished draft pages too). The app follows your site's light or dark theme automatically.
 
-**One glossary per space or project.** Every Glossary macro in the same Confluence space shows the same glossary, and every issue in a Jira project shares that project's glossary. A different space or project starts empty.
+**One glossary per space or project, plus an optional company-wide glossary.** Every Glossary macro in the same Confluence space shows the same glossary, and every issue in a Jira project shares that project's glossary. Optionally, a space admin of the source space can link one shared Confluence space (not a personal space) as a **company-wide glossary** shown read-only across every other space and Jira project. Before returning any company-wide terms, the app verifies with Confluence that the viewing user can read that source space — failing closed (showing zero terms) on 403/404, missing spaces, or API errors so restricted spaces never leak. Existing per-space and per-project glossaries stay unchanged.
 
 ![Glossary & Acronym Dictionary on a published Confluence page](./assets/glossary_reader_live.png)
 
@@ -89,8 +89,9 @@ The app works in Confluence as soon as it's installed. To add it to Jira on the 
 
 | Scope | Why |
 | --- | --- |
-| `storage:app` | Save one glossary per space or project. |
+| `storage:app` | Save one glossary per space or project (and the optional company-wide source space pointer). |
 | `read:page:confluence`, `read:jira-work` | Check that you can edit the page or issue before saving. |
+| `read:space:confluence` | Verify that the viewing user can read the configured company-wide source space (and that an admin holds `administer` permission when linking/unlinking it; fail-closed, zero write scopes). |
 
 ## FAQ
 
