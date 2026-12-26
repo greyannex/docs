@@ -13,7 +13,7 @@ Confluence doesn't render pasted `mermaid` code blocks on its own — you can co
 
 ## One-click batch conversion on Confluence pages
 
-If you already have pages with Mermaid code blocks and don't want to delete them or export images by hand, **Mermaid Diagram Studio** detects existing `mermaid` code blocks on the current Confluence page and lists them in page order inside the editor. You can load a single block or click **Convert all Mermaid code blocks on this page** to preview every valid Mermaid block (non-Mermaid blocks such as Python are excluded), tick the blocks you want, and convert them in one `minorEdit` page update with version-conflict protection. *(Hold until Mermaid Diagram Studio 4.x is released to production.)*
+If you already have pages with Mermaid code blocks and don't want to delete them or export images by hand, **Mermaid Diagram Studio** detects existing `mermaid` code blocks on the current Confluence page and lists them in page order inside the editor. You can load a single block or click **Convert all Mermaid code blocks on this page** to preview every valid Mermaid block (non-Mermaid blocks such as Python are excluded), tick the blocks you want, and convert them in one `minorEdit` page update with version-conflict protection.
 
 ![Mermaid Diagram Studio editor on a light Confluence page showing the Mermaid code blocks panel, editable source, and live vector preview](/assets/mermaid_editor_light.png)
 

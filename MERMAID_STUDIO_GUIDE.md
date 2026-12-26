@@ -47,6 +47,23 @@ When the studio opens, it reads the page or issue it sits on and lists its Merma
 - **Follow a code block safely:** On Confluence pages, ticking **Follow this code block** tracks that block when the page is edited. If blocks are inserted, reordered, or deleted so the page structure no longer matches, the macro keeps your last good diagram, unticks follow mode, and shows: *"The code blocks on this page changed. Choose the block to follow again."*
 - **One-click batch conversion (Confluence):** Click **Convert all Mermaid code blocks on this page** to preview every valid Mermaid code block (non-Mermaid blocks such as Python are excluded). Tick the blocks you want and convert them in a single minor-edit page version (`minorEdit: true`), with a version-conflict check so concurrent edits are never overwritten. In Jira issue panels, the Confluence **Search text** hint and batch conversion button are hidden.
 
+## Find diagrams in Confluence search
+
+Confluence search indexes text stored in a macro's **Search text** setting, not the SVG drawn inside the macro iframe. To make a diagram findable in Confluence search:
+
+1. Save your diagram inside the macro.
+2. Edit the Confluence page, select the Mermaid diagram macro, and choose **Search text**.
+3. Review the prefilled labels extracted from your diagram (up to 2,000 characters), edit them if you like, and click **Save**.
+4. Publish the page. Confluence indexes the saved text when you publish.
+
+![Mermaid Diagram Studio Search text panel showing the changed-diagram notice](./assets/mermaid_search_text_panel.png)
+
+If you later edit the diagram, open **Search text** again — the panel shows *"The diagram has changed since this was saved. Save to update search."* Click **Save** and republish the page to refresh what Confluence search finds.
+
+**Limits:**
+- The app can't update Confluence search automatically in the background; you open **Search text** and click **Save** after changing a diagram.
+- Diagrams saved inside page templates before this version start empty in that template (templates now get their own diagram).
+
 ## View, zoom and export
 
 - **Zoom** from 25% to 400%, click **Fit** to show the whole diagram, drag to pan, and use **Full screen** for large diagrams. Normal scrolling scrolls the page; hold **Ctrl** (or **Cmd** on Mac) and scroll to zoom. On a phone at 100%, one finger scrolls the page.
