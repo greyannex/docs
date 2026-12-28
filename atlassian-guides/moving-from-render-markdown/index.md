@@ -9,7 +9,7 @@ description: "How to find, preview, and convert Render Markdown macros in Conflu
 
 *Grey Annex is not affiliated with StreamlineSoft or the Render Markdown app.*
 
-**Render Markdown** for Confluence Cloud runs on Atlassian Connect. Atlassian has announced that **Atlassian Connect reaches end of support on January 31, 2027** (Confluence Cloud already displays a deprecation notice on Connect macros). Atlassian has not announced that Connect apps stop working on that date, so your pages will not suddenly disappear on January 31, 2027 — but migrating ahead of end of support avoids running on an unsupported platform and lets you regain Confluence search indexing and dark-mode rendering.
+**Render Markdown** for Confluence Cloud runs on Atlassian Connect. Atlassian has announced that **Atlassian Connect reaches end of support on January 31, 2027**, and Confluence Cloud already displays a deprecation banner on Render Markdown's macro. Atlassian has not announced that Connect apps stop working on that date, so your pages will not suddenly disappear on January 31, 2027 — but migrating ahead of end of support avoids running on an unsupported platform, and after converting, your Markdown is indexed by Confluence search and follows light and dark mode.
 
 You can move pages one at a time by hand, or convert a space with preview using **[Markdown Importer & Viewer for Confluence](https://marketplace.atlassian.com/apps/888871919/markdown-importer-viewer-for-confluence?hosting=cloud&tab=overview)** — a 100% Atlassian Forge app with **no outbound network access**.
 
