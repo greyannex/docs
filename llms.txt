@@ -39,6 +39,7 @@
 - [How to bulk rename, merge, or delete Jira Cloud labels safely](https://greyannex.com/atlassian-guides/bulk-rename-merge-jira-labels/)
 - [How to add text, links or notes to a Jira Cloud dashboard](https://greyannex.com/atlassian-guides/text-gadget-jira-cloud-dashboard/)
 - [Mermaid diagrams in Confluence Cloud with zero outbound network access](https://greyannex.com/atlassian-guides/zero-egress-mermaid-diagrams-confluence/)
+- [Moving from Render Markdown in Confluence Cloud](https://greyannex.com/atlassian-guides/moving-from-render-markdown/)
 - [Shopify script tags stop on March 1, 2027: how to check which apps on a store will break](https://greyannex.com/shopify-script-tags/)
 - [Which Shopify apps still load through script tags? 278 stores tracked to the March 1, 2027 cutoff](https://greyannex.com/shopify-script-tags/which-apps-still-use-script-tags/)
 - [Which AI crawlers do news sites block? 57 major publishers' robots.txt](https://greyannex.com/ai-crawlers/news-sites/)

@@ -14,6 +14,7 @@ description: "Set up and use Grey Annex apps, and fix common Jira and Confluence
 - [Keep Mermaid diagrams editable as text in Confluence Cloud](/atlassian-guides/edit-mermaid-diagram-text-vs-shapes-confluence/)
 - [Paste Markdown with embedded Mermaid blocks into Confluence Cloud](/atlassian-guides/paste-markdown-with-mermaid-into-confluence/)
 - [Import Markdown files into Confluence](/atlassian-guides/import-markdown-files-into-confluence/)
+- [Moving from Render Markdown in Confluence Cloud](/atlassian-guides/moving-from-render-markdown/)
 - [Authenticate automated Markdown imports to Confluence Cloud safely](/atlassian-guides/secure-auth-import-markdown-confluence-api/)
 - [Create a glossary in Confluence](/atlassian-guides/create-a-glossary-in-confluence/)
 - [Jira glossary of terms](/atlassian-guides/jira-glossary-of-terms/)
