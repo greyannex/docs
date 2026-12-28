@@ -10,6 +10,7 @@ description: "Turn a folder of Markdown files into a Confluence page tree, expor
 - **Import** a folder: folders become parent pages, and pages you already have are never overwritten
 - **Export** a page and everything under it as a `.zip` of Markdown files
 - **Show Markdown** on any page with a macro
+- **Convert** existing Render Markdown macros in a space with preview and Confluence search indexing ([Moving from Render Markdown](/atlassian-guides/moving-from-render-markdown/))
 
 [View Markdown Importer & Viewer for Confluence on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919/markdown-importer-viewer-for-confluence). No charge for up to 10 users, then $0.39 per user a month.
 
@@ -66,6 +67,14 @@ The `.zip` mirrors the page tree. A page with children becomes a folder with an 
 Edit a page, type `/`, and choose **Markdown Tree Studio** (the macro keeps its in-app name). Click **Edit Markdown**, write or paste Markdown, then **Save**. You can save on an unpublished draft page and publish later. Headings, lists, checklists (`- [ ]`, `- [x]`), callouts, footnotes, tables, clickable links, code blocks (readable in dark mode) and images are supported. Each macro keeps its own content, and the app follows your site's light or dark theme automatically.
 
 ![Markdown Importer & Viewer for Confluence macro on a published Confluence page](./assets/markdown_reader_live.png)
+
+## Convert Render Markdown macros
+
+On the same space page, under **Convert Render Markdown macros**, click **Find Render Markdown macros** to scan the space, preview every macro before anything changes, and convert selected pages to our live Forge macro in a single minor version per page (with Confluence search indexing enabled automatically and undo via page history). Other Markdown apps are left alone. Pages containing external web images start unticked because this app runs with no outbound network access (external images show as links).
+
+See the step-by-step guide: **[Moving from Render Markdown](/atlassian-guides/moving-from-render-markdown/)**. *(Grey Annex is not affiliated with StreamlineSoft.)*
+
+![Convert Render Markdown macros with preview before saving](./assets/markdown_convert_render_markdown.png)
 
 ## What converts, and how
 
