@@ -10,7 +10,7 @@ description: "Turn a folder of Markdown files into a Confluence page tree, expor
 - **Import** a folder: folders become parent pages, and pages you already have are never overwritten
 - **Export** a page and everything under it as a `.zip` of Markdown files
 - **Show Markdown** on any page with a macro
-- **Convert** existing Render Markdown macros in a space with preview and Confluence search indexing ([Moving from Render Markdown](/atlassian-guides/moving-from-render-markdown/))
+- **Convert** existing Render Markdown macros in a space with a preview before anything changes ([Moving from Render Markdown](/atlassian-guides/moving-from-render-markdown/))
 
 [View Markdown Importer & Viewer for Confluence on Atlassian Marketplace](https://marketplace.atlassian.com/apps/888871919/markdown-importer-viewer-for-confluence). No charge for up to 10 users, then $0.39 per user a month.
 
@@ -24,7 +24,7 @@ Files are read in your browser, and pages are created with your own Confluence p
 
 ## Import a folder of Markdown files
 
-1. In the space, open **Markdown Import & Export** from the space sidebar.
+1. In the space, open **Markdown Tree Studio** from the space sidebar.
 2. Click **Choose folder…** (or **Choose .md files…**).
 3. Pick the parent page with **Change…**. The default is the space homepage.
 4. Choose what happens if a page title already exists in the space:
@@ -64,13 +64,13 @@ The `.zip` mirrors the page tree. A page with children becomes a folder with an 
 
 ## Live Markdown macro
 
-Edit a page, type `/`, and choose **Markdown Tree Studio** (the macro keeps its in-app name). Click **Edit Markdown**, write or paste Markdown, then **Save**. You can save on an unpublished draft page and publish later. Headings, lists, checklists (`- [ ]`, `- [x]`), callouts, footnotes, tables, clickable links, code blocks (readable in dark mode) and images are supported. Each macro keeps its own content, and the app follows your site's light or dark theme automatically.
+Edit a page, type `/`, and choose **Markdown Tree Studio** (the macro keeps its in-app name). Click **Edit Markdown**, write or paste Markdown, then **Save**. You can save on an unpublished draft page and publish later. Headings, lists, checklists (`- [ ]`, `- [x]`), callouts, footnotes, tables, clickable links and code blocks (readable in dark mode) are supported. Images in the macro show as links, because the app has no outbound network access. Each macro keeps its own content, and the app follows your site's light or dark theme automatically.
 
 ![Markdown Importer & Viewer for Confluence macro on a published Confluence page](./assets/markdown_reader_live.png)
 
 ## Convert Render Markdown macros
 
-On the same space page, under **Convert Render Markdown macros**, click **Find Render Markdown macros** to scan the space, preview every macro before anything changes, and convert selected pages to our live Forge macro in a single minor version per page (with Confluence search indexing enabled automatically and undo via page history). Other Markdown apps are left alone. Pages containing external web images start unticked because this app runs with no outbound network access (external images show as links).
+On the same space page, under **Convert Render Markdown macros**, click **Find Render Markdown macros** to scan the space, preview every macro before anything changes, and convert selected pages to our live Forge macro in a single minor version per page (headings and the first paragraph are added to Confluence search automatically, and you can undo from page history). Other Markdown apps are left alone. Pages containing external web images start unticked because this app runs with no outbound network access (external images show as links).
 
 See the step-by-step guide: **[Moving from Render Markdown](/atlassian-guides/moving-from-render-markdown/)**. *(Grey Annex is not affiliated with StreamlineSoft.)*
 
@@ -113,8 +113,8 @@ See the step-by-step guide: **[Moving from Render Markdown](/atlassian-guides/mo
 | Scope | Why |
 | --- | --- |
 | `storage:app` | Save macro content and the progress of imports and exports. |
-| `read:space:confluence`, `read:page:confluence` | List a space's pages for the page picker, and read the pages you export. |
-| `write:page:confluence` | Create the pages you import and update newly created pages (only while at version 1) to link uploaded attachments and imported pages. |
+| `read:space:confluence`, `read:page:confluence` | List a space's pages for the page picker, read the pages you export, and find Render Markdown macros in a space when you start a scan. |
+| `write:page:confluence` | Create the pages you import, and update them (only while at version 1) to link uploaded attachments and imported pages. Replace Render Markdown macros on existing pages, only on the pages you tick and convert. |
 | `read:content-details:confluence`, `write:attachment:confluence` | Upload local images from your Markdown folder as Confluence page attachments with zero external egress (preserving Runs on Atlassian). |
 
 You can only import into spaces where you can create pages, because the app acts with your Confluence permissions.
@@ -123,7 +123,7 @@ You can only import into spaces where you can create pages, because the app acts
 
 **Are my files uploaded anywhere?** No. They are read in your browser and sent only to Confluence, as new pages.
 
-**What happens if the licence lapses?** Macro content still displays. Importing, exporting and saving need an active licence or trial.
+**What happens if the licence lapses?** Macro content still displays. Importing, exporting, converting and saving need an active licence or trial.
 
 <script type="application/ld+json">
 {
@@ -159,7 +159,7 @@ You can only import into spaces where you can create pages, because the app acts
           "name": "What happens if the licence lapses?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Macro content still displays. Importing, exporting and saving need an active licence or trial."
+            "text": "Macro content still displays. Importing, exporting, converting and saving need an active licence or trial."
           }
         }
       ]
