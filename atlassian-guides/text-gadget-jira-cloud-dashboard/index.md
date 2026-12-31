@@ -13,15 +13,24 @@ Jira Cloud has no built-in text gadget (Atlassian closed [JRACLOUD-21965](https:
 
 ## Our gadget
 
-We make **Rich Text Notes, Links & Countdown Gadget**. It is in Atlassian's Marketplace review, so you can't install it yet. When it is approved, [our Marketplace page](https://marketplace.atlassian.com/vendors/94319890) will list it.
+We make **Rich Text Notes, Links & Countdown Gadget**, available on the Atlassian Marketplace ([install on Atlassian Marketplace](https://marketplace.atlassian.com/apps/2696200831)). Each gadget instance shows one of three modes — **Notes**, **Links**, or **Countdown** — with live preview, Jira light/dark theme matching, and zero raw HTML execution.
 
-- **Notes** with headings, tables, checklists and up to 6 uploaded images, **links** in groups, or a **countdown** to a date or a project's next release.
-- **Pasting from another gadget** keeps headings, lists, emphasis, links and tables, and shows what was dropped before you save. Images need uploading again.
-- **Only people who can edit the dashboard** can change it. The last 5 versions are kept.
-- **Content stays in Atlassian's cloud** with your site. The app has no outbound network access.
-- **It doesn't do** raw HTML, embeds, or images by web address.
+![Rich Text Notes, Links & Countdown Gadget](/assets/dashboard_notes_prod_clean.png)
 
-[Read the user guide](../../DASHBOARD_NOTES_GUIDE.md)
+### Three modes
+
+- **Notes:** write headings (`#`–`###`), bold/italic/strikethrough, inline code, fenced code blocks, lists, tickable `- [ ]` task lists, block quotes, horizontal rules, safe links (`https://`, `http://`, `mailto:`, `/`), tables (up to 50 rows × 8 columns), and up to 6 uploaded PNG/JPEG/WebP/GIF images (resized to at most 1,600 px and 150 KiB in Forge storage). Optional **Show until** expiry date and **Accent** border (info, success, warning, danger).
+- **Links:** up to 60 links in up to 12 groups as a **list** or **tiles**, with keyboard-accessible **Move up** / **Move down** ordering.
+- **Countdown:** count down to a date and time in a chosen time zone, or to a Jira project's next unreleased version date. Updates every minute without reloading.
+
+### What to expect
+
+- **Pasting from another gadget** keeps headings, lists, emphasis, links and tables, and shows what was kept and dropped before you save. Images need uploading again.
+- **Permissions, history & conflict protection:** only people who can edit the dashboard can save, restore, or tick tasks directly from the dashboard. Keeps the last 5 saved versions (**Restore** creates a new save), and concurrent saves are refused rather than silently overwriting someone else's edit.
+- **Content stays in Atlassian's cloud** with your site. The app runs entirely on Atlassian Forge with no outbound network access.
+- **No raw HTML or scripts:** raw HTML, embeds, frames, custom CSS, SVG uploads, and external image URLs are intentionally unsupported for dashboard safety.
+
+[Install Rich Text Notes, Links & Countdown Gadget on Atlassian Marketplace](https://marketplace.atlassian.com/apps/2696200831) · [Watch the 70-second demo](https://youtu.be/ph39mofkj3Q) · [Read the full user guide](/DASHBOARD_NOTES_GUIDE.html)
 
 ---
 
@@ -68,7 +77,7 @@ Raw HTML rarely survives a move, and that is usually deliberate: HTML in a gadge
       "name": "Does Jira Cloud have a text gadget for dashboards?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Atlassian closed the request for a supported text gadget (JRACLOUD-21965) as Won't Do. You can install a Marketplace text gadget (our Rich Text Notes, Links & Countdown Gadget is in Marketplace review), show a work item in a Filter Results gadget, or use a Confluence page."
+        "text": "No. Atlassian closed the request for a supported text gadget (JRACLOUD-21965) as Won't Do. You can install a Marketplace text gadget such as Rich Text Notes, Links & Countdown Gadget (https://marketplace.atlassian.com/apps/2696200831), show a work item in a Filter Results gadget, or use a Confluence page."
       }
     },
     {
@@ -77,6 +86,30 @@ Raw HTML rarely survives a move, and that is usually deliberate: HTML in a gadge
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep a copy of each note, add the new gadget beside the old one, copy and paste the text, upload the images again, check it as someone with view access, then remove the old gadget."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Rich Text Notes, Links & Countdown Gadget allow raw HTML or script tags?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Raw HTML, embeds, frames, and custom CSS are intentionally unsupported so a gadget cannot run scripts on the dashboard. Markdown formatting renders safely instead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a countdown follow a Jira project's next release date?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Countdown mode can track the earliest unreleased version with a release date of today or later, respecting each viewer's project access."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I switch a gadget between Notes, Links, and Countdown later?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The mode is fixed once saved; to display a different mode, add another gadget to the dashboard."
       }
     }
   ]
