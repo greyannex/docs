@@ -5,7 +5,7 @@ description: "Add formatted Markdown notes with uploaded images, grouped quick l
 
 # Rich Text Notes, Links & Countdown Gadget — User Guide
 
-[View Rich Text Notes, Links & Countdown Gadget on Atlassian Marketplace](https://marketplace.atlassian.com/apps/2696200831). No charge for up to 10 users, then $0.50 per user a month.
+[View Rich Text Notes, Links & Countdown Gadget on Atlassian Marketplace](https://marketplace.atlassian.com/apps/2696200831) · [Watch the 70-second demo](https://youtu.be/ph39mofkj3Q). No charge for up to 10 users, then $0.50 per user a month.
 
 **Works in:** Jira (dashboard gadget)
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. There is no remote server and no outside file of any kind: no fonts, scripts or images are loaded from the internet.

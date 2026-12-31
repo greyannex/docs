@@ -30,7 +30,7 @@ We make **Rich Text Notes, Links & Countdown Gadget**, available on the Atlassia
 - **Content stays in Atlassian's cloud** with your site. The app runs entirely on Atlassian Forge with no outbound network access.
 - **No raw HTML or scripts:** raw HTML, embeds, frames, custom CSS, SVG uploads, and external image URLs are intentionally unsupported for dashboard safety.
 
-[Install Rich Text Notes, Links & Countdown Gadget on Atlassian Marketplace](https://marketplace.atlassian.com/apps/2696200831) · [Read the full user guide](/DASHBOARD_NOTES_GUIDE.html)
+[Install Rich Text Notes, Links & Countdown Gadget on Atlassian Marketplace](https://marketplace.atlassian.com/apps/2696200831) · [Watch the 70-second demo](https://youtu.be/ph39mofkj3Q) · [Read the full user guide](/DASHBOARD_NOTES_GUIDE.html)
 
 ---
 
