@@ -1,4 +1,11 @@
+---
+title: "Rich Text Notes, Links & Countdown Gadget: notes, quick links and countdowns on a Jira dashboard"
+description: "Add formatted Markdown notes with uploaded images, grouped quick links, or a release countdown to any Jira Cloud dashboard, with zero outbound network access."
+---
+
 # Rich Text Notes, Links & Countdown Gadget — User Guide
+
+[View Rich Text Notes, Links & Countdown Gadget on Atlassian Marketplace](https://marketplace.atlassian.com/apps/2696200831). No charge for up to 10 users, then $0.50 per user a month.
 
 **Works in:** Jira (dashboard gadget)
 **Hosting:** runs entirely on Atlassian Forge, with no outbound network access. There is no remote server and no outside file of any kind: no fonts, scripts or images are loaded from the internet.

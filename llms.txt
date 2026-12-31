@@ -33,6 +33,9 @@
 - **Inactive User & License Seat Optimizer** (Jira Cloud admin page + optional Confluence Cloud) — Client-side CSV audit of `admin.atlassian.com` user exports to identify dormant users and estimate seat savings without deactivating anyone.
   - Guide: https://greyannex.com/INACTIVE_SEAT_AUDITOR_GUIDE.html
   - Install: https://marketplace.atlassian.com/apps/1585311534
+- **Rich Text Notes, Links & Countdown Gadget** (Jira Cloud dashboard gadget) — Formatted Markdown notes (with checklists, tables, and up to 6 uploaded images), grouped quick links (list or tiles), or a date/release countdown on any Jira Cloud dashboard, with 5-version history and zero outbound network access.
+  - Guide: https://greyannex.com/DASHBOARD_NOTES_GUIDE.html
+  - Install: https://marketplace.atlassian.com/apps/2696200831
 
 ## Technical Guides
 

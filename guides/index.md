@@ -33,10 +33,10 @@ description: "Set up and use Grey Annex apps, and fix common Jira and Confluence
 - [Glossary & Acronym Dictionary](/GLOSSARY_STUDIO_GUIDE.html)
 - [Inactive User & License Seat Optimizer](/INACTIVE_SEAT_AUDITOR_GUIDE.html)
 - [Inbound Webhook & Alert Router for Jira](/WEBHOOK_ROUTER_GUIDE.html)
+- [Rich Text Notes, Links & Countdown Gadget](/DASHBOARD_NOTES_GUIDE.html)
 
 ## Apps not on Marketplace yet
 
-- [Rich Text Notes, Links & Countdown Gadget](/DASHBOARD_NOTES_GUIDE.html)
 - [Team Calendar & Leave Planner](/TEAM_CALENDAR_GUIDE.html)
 - [Table Grid Field](/TABLE_GRID_FIELD_GUIDE.html)
 - [Field Data Dictionary](/FIELD_DATA_DICTIONARY_GUIDE.html)
